@@ -1,0 +1,473 @@
+Linux version 2.6.22-rc4 (vvs@vvs.work.ve) (gcc version 3.4.6 20060404 (Red Hat 3.4.6-3)) #1 SMP Fri Jun 8 14:32:01 MSD 2007
+Command line: ro root=LABEL=/1 console=ttyS0,115200 console=tty debug silencelevel=8
+BIOS-provided physical RAM map:
+ BIOS-e820: 0000000000000000 - 000000000009d800 (usable)
+ BIOS-e820: 000000000009d800 - 00000000000a0000 (reserved)
+ BIOS-e820: 00000000000f0000 - 0000000000100000 (reserved)
+ BIOS-e820: 0000000000100000 - 00000000dfee0000 (usable)
+ BIOS-e820: 00000000dfee0000 - 00000000dfee3000 (ACPI NVS)
+ BIOS-e820: 00000000dfee3000 - 00000000dfef0000 (ACPI data)
+ BIOS-e820: 00000000dfef0000 - 00000000dff00000 (reserved)
+ BIOS-e820: 00000000fec00000 - 0000000100000000 (reserved)
+Entering add_active_range(0, 0, 157) 0 entries of 3200 used
+Entering add_active_range(0, 256, 917216) 1 entries of 3200 used
+end_pfn_map = 1048576
+DMI 2.3 present.
+ACPI: RSDP 000F6980, 0014 (r0 VIAK8 )
+ACPI: RSDT DFEE3000, 002C (r1 VIAK8  AWRDACPI 42302E31 AWRD        0)
+ACPI: FACP DFEE3040, 0074 (r1 VIAK8  AWRDACPI 42302E31 AWRD        0)
+ACPI: DSDT DFEE30C0, 4A4C (r1 VIAK8  AWRDACPI     1000 MSFT  100000E)
+ACPI: FACS DFEE0000, 0040
+ACPI: APIC DFEE7B40, 0068 (r1 VIAK8  AWRDACPI 42302E31 AWRD        0)
+Scanning NUMA topology in Northbridge 24
+Number of nodes 2
+Node 0 MemBase 0000000000000000 Limit 00000000dfee0000
+Entering add_active_range(0, 0, 157) 0 entries of 3200 used
+Entering add_active_range(0, 256, 917216) 1 entries of 3200 used
+Skipping disabled node 1
+NUMA: Using 63 for the hash shift.
+Using node hash shift of 63
+Bootmem setup node 0 0000000000000000-00000000dfee0000
+Zone PFN ranges:
+  DMA             0 ->     4096
+  DMA32        4096 ->  1048576
+  Normal    1048576 ->  1048576
+early_node_map[2] active PFN ranges
+    0:        0 ->      157
+    0:      256 ->   917216
+On node 0 totalpages: 917117
+  DMA zone: 56 pages used for memmap
+  DMA zone: 2012 pages reserved
+  DMA zone: 1929 pages, LIFO batch:0
+  DMA32 zone: 12484 pages used for memmap
+  DMA32 zone: 900636 pages, LIFO batch:31
+  Normal zone: 0 pages used for memmap
+ACPI: PM-Timer IO Port: 0x4008
+ACPI: Local APIC address 0xfee00000
+ACPI: LAPIC (acpi_id[0x00] lapic_id[0x00] enabled)
+Processor #0 (Bootup-CPU)
+ACPI: LAPIC (acpi_id[0x01] lapic_id[0x01] enabled)
+Processor #1
+ACPI: LAPIC_NMI (acpi_id[0x00] high edge lint[0x1])
+ACPI: LAPIC_NMI (acpi_id[0x01] high edge lint[0x1])
+ACPI: IOAPIC (id[0x02] address[0xfec00000] gsi_base[0])
+IOAPIC[0]: apic_id 2, address 0xfec00000, GSI 0-23
+ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 low level)
+ACPI: IRQ0 used by override.
+ACPI: IRQ2 used by override.
+ACPI: IRQ9 used by override.
+Setting APIC routing to flat
+Using ACPI (MADT) for SMP configuration information
+Allocating PCI resources starting at e0000000 (gap: dff00000:1ed00000)
+PERCPU: Allocating 68072 bytes of per cpu data
+Built 1 zonelists.  Total pages: 902565
+Kernel command line: ro root=LABEL=/1 console=ttyS0,115200 console=tty debug silencelevel=8
+Initializing CPU#0
+PID hash table entries: 4096 (order: 12, 32768 bytes)
+Marking TSC unstable due to TSCs unsynchronized
+time.c: Detected 2004.613 MHz processor.
+Console: colour VGA+ 80x25
+Checking aperture...
+CPU 0: aperture @ e8000000 size 128 MB
+CPU 1: aperture @ e8000000 size 128 MB
+Memory: 3608324k/3668864k available (2439k kernel code, 60144k reserved, 1400k data, 296k init)
+Calibrating delay using timer specific routine.. 4011.87 BogoMIPS (lpj=2005937)
+Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes)
+Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes)
+Mount-cache hash table entries: 256
+CPU: L1 I Cache: 64K (64 bytes/line), D cache 64K (64 bytes/line)
+CPU: L2 Cache: 1024K (64 bytes/line)
+CPU 0/0 -> Node 0
+Freeing SMP alternatives: 27k freed
+ACPI: Core revision 20070126
+Using local APIC timer interrupts.
+result 12528849
+Detected 12.528 MHz APIC timer.
+Booting processor 1/2 APIC 0x1
+Initializing CPU#1
+Calibrating delay using timer specific routine.. 4008.42 BogoMIPS (lpj=2004210)
+CPU: L1 I Cache: 64K (64 bytes/line), D cache 64K (64 bytes/line)
+CPU: L2 Cache: 1024K (64 bytes/line)
+CPU 1/1 -> Node 0
+AMD Opteron(tm) Processor 246 stepping 0a
+Brought up 2 CPUs
+migration_cost=472
+NET: Registered protocol family 16
+No dock devices found.
+ACPI: bus type pci registered
+PCI: Using configuration type 1
+ACPI: Interpreter enabled
+ACPI: Using IOAPIC for interrupt routing
+ACPI: PCI Root Bridge [PCI0] (0000:00)
+PCI: Probing PCI hardware (bus 00)
+ACPI: PCI Interrupt Routing Table [\_SB_.PCI0._PRT]
+ACPI: PCI Interrupt Link [LNKA] (IRQs 3 4 6 7 *10 11 12)
+ACPI: PCI Interrupt Link [LNKB] (IRQs 3 4 6 7 10 *11 12)
+ACPI: PCI Interrupt Link [LNKC] (IRQs 3 4 6 7 10 11 12) *5
+ACPI: PCI Interrupt Link [LNKD] (IRQs 3 4 6 7 10 11 12) *0, disabled.
+ACPI: PCI Interrupt Link [LNKE] (IRQs 3 4 6 7 10 11 12) *0, disabled.
+ACPI: PCI Interrupt Link [LNKF] (IRQs 3 4 6 7 10 11 12) *0, disabled.
+ACPI: PCI Interrupt Link [LNK0] (IRQs 3 4 6 7 10 11 12) *0, disabled.
+ACPI: PCI Interrupt Link [LNK1] (IRQs 3 4 6 7 10 11 12) *0, disabled.
+ACPI: PCI Interrupt Link [ALKA] (IRQs 20) *0
+ACPI: PCI Interrupt Link [ALKB] (IRQs 21) *0
+ACPI: PCI Interrupt Link [ALKC] (IRQs 22) *0
+ACPI: PCI Interrupt Link [ALKD] (IRQs 23) *0, disabled.
+Linux Plug and Play Support v0.97 (c) Adam Belay
+pnp: PnP ACPI init
+ACPI: bus type pnp registered
+pnp: PnP ACPI: found 14 devices
+ACPI: ACPI bus type pnp unregistered
+SCSI subsystem initialized
+libata version 2.21 loaded.
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+PCI: Using ACPI for IRQ routing
+PCI: If a device doesn't work, try "pci=routeirq".  If it helps, post a report
+PCI: Cannot allocate resource region 0 of device 0000:00:00.0
+agpgart: Detected AGP bridge 0
+agpgart: AGP aperture is 128M @ 0xe8000000
+pnp: 00:00: iomem range 0xd6000-0xd7fff has been reserved
+pnp: 00:00: iomem range 0xf0000-0xf7fff could not be reserved
+pnp: 00:00: iomem range 0xf8000-0xfbfff could not be reserved
+pnp: 00:00: iomem range 0xfc000-0xfffff could not be reserved
+pnp: 00:02: ioport range 0x4000-0x407f has been reserved
+pnp: 00:02: ioport range 0x5000-0x500f has been reserved
+PCI: Bridge: 0000:00:01.0
+  IO window: disabled.
+  MEM window: f8000000-f9ffffff
+Time: acpi_pm clocksource has been installed.
+  PREFETCH window: f0000000-f7ffffff
+PCI: Setting latency timer of device 0000:00:01.0 to 64
+NET: Registered protocol family 2
+IP route cache hash table entries: 131072 (order: 8, 1048576 bytes)
+TCP established hash table entries: 524288 (order: 11, 12582912 bytes)
+TCP bind hash table entries: 65536 (order: 8, 1048576 bytes)
+TCP: Hash tables configured (established 524288 bind 65536)
+TCP reno registered
+checking if image is initramfs... it is
+Freeing initrd memory: 1458k freed
+audit: initializing netlink socket (disabled)
+audit(1181911008.315:1): initialized
+Total HugeTLB memory allocated, 0
+VFS: Disk quotas dquot_6.5.1
+Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+io scheduler noop registered
+io scheduler anticipatory registered
+io scheduler deadline registered
+io scheduler cfq registered (default)
+Boot video device is 0000:01:00.0
+pci_hotplug: PCI Hot Plug PCI Core version: 0.5
+ACPI: Fan [FAN] (on)
+ACPI: Thermal Zone [THRM] (40 C)
+Real Time Clock Driver v1.12ac
+Non-volatile memory driver v1.2
+Linux agpgart interface v0.102 (c) Dave Jones
+Serial: 8250/16550 driver $Revision: 1.90 $ 4 ports, IRQ sharing enabled
+00:09: ttyS0 at I/O 0x3f8 (irq = 4) is a 16550A
+00:0a: ttyS1 at I/O 0x2f8 (irq = 3) is a 16550A
+RAMDISK driver initialized: 16 RAM disks of 16384K size 1024 blocksize
+Uniform Multi-Platform E-IDE driver Revision: 7.00alpha2
+ide: Assuming 33MHz system bus speed for PIO modes; override with idebus=xx
+VP_IDE: IDE controller at PCI slot 0000:00:0f.1
+ACPI: PCI Interrupt Link [ALKA] BIOS reported IRQ 0, using IRQ 20
+ACPI: PCI Interrupt Link [ALKA] enabled at IRQ 20
+ACPI: PCI Interrupt 0000:00:0f.1[A] -> Link [ALKA] -> GSI 20 (level, low) -> IRQ 20
+VP_IDE: chipset revision 6
+VP_IDE: not 100% native mode: will probe irqs later
+VP_IDE: VIA vt8237 (rev 00) IDE UDMA133 controller on pci0000:00:0f.1
+    ide0: BM-DMA at 0xd800-0xd807, BIOS settings: hda:DMA, hdb:pio
+    ide1: BM-DMA at 0xd808-0xd80f, BIOS settings: hdc:pio, hdd:pio
+Probing IDE interface ide0...
+hda: TEAC DV-516G, ATAPI CD/DVD-ROM drive
+ide0 at 0x1f0-0x1f7,0x3f6 on irq 14
+Probing IDE interface ide1...
+Probing IDE interface ide1...
+ide-floppy driver 0.99.newide
+sata_via 0000:00:0f.0: version 2.2
+ACPI: PCI Interrupt 0000:00:0f.0[B] -> Link [ALKA] -> GSI 20 (level, low) -> IRQ 20
+sata_via 0000:00:0f.0: routed to hard irq line 11
+scsi0 : sata_via
+scsi1 : sata_via
+ata1: SATA max UDMA/133 cmd 0x000000000001c000 ctl 0x000000000001c402 bmdma 0x000000000001d000 irq 0
+ata2: SATA max UDMA/133 cmd 0x000000000001c800 ctl 0x000000000001cc02 bmdma 0x000000000001d008 irq 0
+ata1: SATA link up 1.5 Gbps (SStatus 113 SControl 300)
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ata1.00: ata_hpa_resize 1: sectors = 156301488, hpa_sectors = 156301488
+ata1.00: ATA-7: ST380811AS, 3.AAE, max UDMA/133
+ata1.00: 156301488 sectors, multi 16: LBA48 NCQ (depth 0/32)
+ata1.00: ata_hpa_resize 1: sectors = 156301488, hpa_sectors = 156301488
+ata1.00: configured for UDMA/133
+ata2: SATA link down 1.5 Gbps (SStatus 0 SControl 300)
+ATA: abnormal status 0x7F on port 0x000000000001c807
+scsi 0:0:0:0: Direct-Access     ATA      ST380811AS       3.AA PQ: 0 ANSI: 5
+PNP: PS/2 Controller [PNP0303:PS2K,PNP0f13:PS2M] at 0x60,0x64 irq 1,12
+serio: i8042 KBD port at 0x60,0x64 irq 1
+serio: i8042 AUX port at 0x60,0x64 irq 12
+mice: PS/2 mouse device common for all mice
+input: AT Translated Set 2 keyboard as /class/input/input0
+usbcore: registered new interface driver hiddev
+usbcore: registered new interface driver usbhid
+drivers/hid/usbhid/hid-core.c: v2.6:USB HID core driver
+TCP bic registered
+Initializing XFRM netlink socket
+NET: Registered protocol family 1
+NET: Registered protocol family 17
+powernow-k8: Found 2 AMD Opteron(tm) Processor 246 processors (version 2.00.00)
+powernow-k8: MP systems not supported by PSB BIOS structure
+powernow-k8: MP systems not supported by PSB BIOS structure
+Freeing unused kernel memory: 296k freed
+Write protecting the kernel read-only data: 3284k
+input: ImPS/2 Generic Wheel Mouse as /class/input/input1
+USB Universal Host Controller Interface driver v3.0
+ACPI: PCI Interrupt Link [ALKB] BIOS reported IRQ 0, using IRQ 21
+ACPI: PCI Interrupt Link [ALKB] enabled at IRQ 21
+ACPI: PCI Interrupt 0000:00:10.0[A] -> Link [ALKB] -> GSI 21 (level, low) -> IRQ 21
+uhci_hcd 0000:00:10.0: UHCI Host Controller
+uhci_hcd 0000:00:10.0: new USB bus registered, assigned bus number 1
+uhci_hcd 0000:00:10.0: irq 21, io base 0x0000dc00
+usb usb1: configuration #1 chosen from 1 choice
+hub 1-0:1.0: USB hub found
+hub 1-0:1.0: 2 ports detected
+ACPI: PCI Interrupt 0000:00:10.1[A] -> Link [ALKB] -> GSI 21 (level, low) -> IRQ 21
+uhci_hcd 0000:00:10.1: UHCI Host Controller
+uhci_hcd 0000:00:10.1: new USB bus registered, assigned bus number 2
+uhci_hcd 0000:00:10.1: irq 21, io base 0x0000e000
+usb usb2: configuration #1 chosen from 1 choice
+hub 2-0:1.0: USB hub found
+hub 2-0:1.0: 2 ports detected
+ACPI: PCI Interrupt 0000:00:10.2[B] -> Link [ALKB] -> GSI 21 (level, low) -> IRQ 21
+uhci_hcd 0000:00:10.2: UHCI Host Controller
+uhci_hcd 0000:00:10.2: new USB bus registered, assigned bus number 3
+uhci_hcd 0000:00:10.2: irq 21, io base 0x0000e400
+usb usb3: configuration #1 chosen from 1 choice
+hub 3-0:1.0: USB hub found
+hub 3-0:1.0: 2 ports detected
+ohci_hcd: 2006 August 04 USB 1.1 'Open' Host Controller (OHCI) Driver
+ACPI: PCI Interrupt 0000:00:10.4[C] -> Link [ALKB] -> GSI 21 (level, low) -> IRQ 21
+ehci_hcd 0000:00:10.4: EHCI Host Controller
+ehci_hcd 0000:00:10.4: new USB bus registered, assigned bus number 4
+ehci_hcd 0000:00:10.4: irq 21, io mem 0xfa010000
+ehci_hcd 0000:00:10.4: USB 2.0 started, EHCI 1.00, driver 10 Dec 2004
+usb usb4: configuration #1 chosen from 1 choice
+hub 4-0:1.0: USB hub found
+hub 4-0:1.0: 6 ports detected
+device-mapper: ioctl: 4.11.0-ioctl (2006-10-12) initialised: dm-devel@redhat.com
+sd 0:0:0:0: [sda] 156301488 512-byte hardware sectors (80026 MB)
+sd 0:0:0:0: [sda] Write Protect is off
+sd 0:0:0:0: [sda] Mode Sense: 00 3a 00 00
+sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+sd 0:0:0:0: [sda] 156301488 512-byte hardware sectors (80026 MB)
+sd 0:0:0:0: [sda] Write Protect is off
+sd 0:0:0:0: [sda] Mode Sense: 00 3a 00 00
+sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ sda: sda1 sda2 sda3 sda4 < sda5 >
+sd 0:0:0:0: [sda] Attached SCSI disk
+EXT3-fs: INFO: recovery required on readonly filesystem.
+EXT3-fs: write access will be enabled during recovery.
+kjournald starting.  Commit interval 5 seconds
+EXT3-fs: sda2: orphan cleanup on readonly fs
+ext3_orphan_cleanup: deleting unreferenced inode 1037381
+EXT3-fs: sda2: 1 orphan inode deleted
+EXT3-fs: recovery complete.
+EXT3-fs: mounted filesystem with ordered data mode.
+parport_pc 00:0b: reported by Plug and Play ACPI
+parport0: PC-style at 0x378 (0x778), irq 7 [PCSPP,TRISTATE]
+hda: ATAPI 48X DVD-ROM drive, 254kB Cache, UDMA(33)
+Uniform CD-ROM driver Revision: 3.20
+shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+tg3.c:v3.77 (May 31, 2007)
+ACPI: PCI Interrupt 0000:00:0b.0[A] -> GSI 16 (level, low) -> IRQ 16
+eth0: Tigon3 [partno(BCM95705A50) rev 3003 PHY(5705)] (PCI:33MHz:32-bit) 10/100/1000Base-T Ethernet 00:13:d3:03:31:a9
+eth0: RXcsums[1] LinkChgREG[0] MIirq[0] ASF[0] WireSpeed[0] TSOcap[1]
+eth0: dma_rwctrl[763f0000] dma_mask[64-bit]
+sd 0:0:0:0: Attached scsi generic sg0 type 0
+Floppy drive(s): fd0 is 1.44M
+FDC 0 is a post-1991 82077
+lp0: using parport0 (interrupt-driven).
+lp0: console ready
+input: Power Button (FF) as /class/input/input2
+ACPI: Power Button (FF) [PWRF]
+input: Power Button (CM) as /class/input/input3
+ACPI: Power Button (CM) [PWRB]
+md: Autodetecting RAID arrays.
+md: autorun ...
+md: ... autorun DONE.
+EXT3 FS on sda2, internal journal
+kjournald starting.  Commit interval 5 seconds
+EXT3 FS on sda1, internal journal
+EXT3-fs: mounted filesystem with ordered data mode.
+kjournald starting.  Commit interval 5 seconds
+EXT3 FS on dm-0, internal journal
+EXT3-fs: mounted filesystem with ordered data mode.
+kjournald starting.  Commit interval 5 seconds
+EXT3 FS on dm-1, internal journal
+EXT3-fs: mounted filesystem with ordered data mode.
+Adding 2040244k swap on /dev/sda3.  Priority:-1 extents:1 across:2040244k
+NET: Registered protocol family 10
+lo: Disabled Privacy Extensions
+process `sysctl' is using deprecated sysctl (syscall) net.ipv6.neigh.default.retrans_time; Use net.ipv6.neigh.default.retrans_time_ms instead.
+PM: Writing back config space on device 0000:00:0b.0 at offset b (was 165314e4, writing 13001462)
+PM: Writing back config space on device 0000:00:0b.0 at offset 3 (was 0, writing 2008)
+PM: Writing back config space on device 0000:00:0b.0 at offset 2 (was 2000000, writing 2000003)
+PM: Writing back config space on device 0000:00:0b.0 at offset 1 (was 2b00000, writing 2b00006)
+ADDRCONF(NETDEV_UP): eth0: link is not ready
+tg3: eth0: Link is up at 100 Mbps, full duplex.
+tg3: eth0: Flow control is on for TX and on for RX.
+ADDRCONF(NETDEV_CHANGE): eth0: link becomes ready
+audit(1181911038.177:2): audit_pid=2131 old=0 by auid=4294967295
+Bluetooth: Core ver 2.11
+NET: Registered protocol family 31
+Bluetooth: HCI device and connection manager initialized
+Bluetooth: HCI socket layer initialized
+Bluetooth: L2CAP ver 2.8
+Bluetooth: L2CAP socket layer initialized
+Bluetooth: RFCOMM socket layer initialized
+Bluetooth: RFCOMM TTY layer initialized
+Bluetooth: RFCOMM ver 1.8
+Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+eth0: no IPv6 routers present
+hda: lost interrupt
+ata1.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata1.00: cmd ca/00:78:30:1a:24/00:00:00:00:00/e2 tag 0 cdb 0x0 data 61440 out
+         res 40/00:01:00:4f:c2/00:00:00:00:00/00 Emask 0x4 (timeout)
+ata1: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ata1.00: qc timeout (cmd 0x27)
+ata1.00: ata_hpa_resize 1: sectors = 156301488, hpa_sectors = 0
+ata1.00: failed to set xfermode (err_mask=0x40)
+ata1: failed to recover some devices, retrying in 5 secs
+ata1: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ata1.00: qc timeout (cmd 0x27)
+ata1.00: ata_hpa_resize 1: sectors = 156301488, hpa_sectors = 0
+ata1.00: failed to set xfermode (err_mask=0x40)
+ata1.00: limiting speed to UDMA/133:PIO3
+ata1: failed to recover some devices, retrying in 5 secs
+ata1: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ATA: abnormal status 0x7F on port 0x000000000001c007
+ata1.00: qc timeout (cmd 0x27)
+ata1.00: ata_hpa_resize 1: sectors = 156301488, hpa_sectors = 0
+ata1.00: failed to set xfermode (err_mask=0x40)
+ata1.00: disabled
+ata1: EH complete
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 35920432
+Buffer I/O error on device dm-1, logical block 4911
+lost page write due to I/O error on dm-1
+sd 0:0:0:0: [sda] <6>sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 9416768
+Buffer I/O error on device sda2, logical block 1048576
+lost page write due to I/O error on sda2
+Buffer I/O error on device sda2, logical block 1048577
+lost page write due to I/O error on sda2
+Buffer I/O error on device sda2, logical block 1048578
+lost page write due to I/O error on sda2
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 9416848
+Buffer I/O error on device sda2, logical block 1048586
+lost page write due to I/O error on sda2
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 9646144
+Buffer I/O error on device sda2, logical block 1077248
+lost page write due to I/O error on sda2
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 14659680
+Buffer I/O error on device sda2, logical block 1703940
+lost page write due to I/O error on sda2
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 14659720
+Buffer I/O error on device sda2, logical block 1703945
+lost page write due to I/O error on sda2
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 14659736
+Buffer I/O error on device sda2, logical block 1703947
+lost page write due to I/O error on sda2
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 15708240
+Buffer I/O error on device sda2, logical block 1835010
+lost page write due to I/O error on sda2
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 15970400
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 18069080
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 18069176
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 18069304
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 19378256
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 19641792
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 19642584
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 43843768
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 1028160
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 38248664
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 38248840
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 38248936
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 43745488
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+end_request: I/O error, dev sda, sector 43876600
+sd 0:0:0:0: [sda] READ CAPACITY failed
+sd 0:0:0:0: [sda] Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+sd 0:0:0:0: [sda] Sense not available.
+sd 0:0:0:0: [sda] Write Protect is off
+sd 0:0:0:0: [sda] Mode Sense: 00 00 00 00
+sd 0:0:0:0: [sda] Asking for cache data failed
+sd 0:0:0:0: [sda] Assuming drive cache: write through
+Result: hostbyte=DID_BAD_TARGET driverbyte=DRIVER_OK,SUGGEST_OK
+Aborting journal on device dm-1.
+EXT3-fs error (device sda2): ext3_get_inode_loc: unable to read inode block - inode=2269156, block=2293763
+EXT3-fs error (device sda2): ext3_get_inode_loc: unable to read inode block - inode=1847799, block=1867780
+EXT3-fs error (device sda2) in ext3_reserve_inode_write: IO failure
+EXT3-fs error (device sda2) in ext3_reserve_inode_write: IO failure
+EXT3-fs error (device sda2): ext3_get_inode_loc: unable to read inode block - inode=2307124, block=2326704
+EXT3-fs error (device sda2) in ext3_reserve_inode_write: IO failure
+end_request: I/O error, dev sda, sector 1134344
+Aborting journal on device sda2.
+EXT3-fs error (device sda2) in ext3_reserve_inode_write: Journal has aborted
+EXT3-fs error (device sda2) in ext3_dirty_inode: Journal has aborted
+ext3_abort called.
+EXT3-fs error (device sda2): ext3_journal_start_sb: <2>EXT3-fs error (device sda2) in ext3_reserve_inode_write: Journal has aborted
+EXT3-fs error (device sda2) in ext3_dirty_inode: Journal has aborted
+ext3_abort called.
+EXT3-fs error (device dm-1): ext3_journal_start_sb: Detected aborted journal
+Remounting filesystem read-only
+ext3_abort called.
+EXT3-fs error (device sda2): ext3_journal_start_sb: Detected aborted journal
+Remounting filesystem read-only
+Detected aborted journal
+EXT3-fs error (device sda2): ext3_find_entry: reading directory #1037313 offset 0
+printk: 32 messages suppressed.
+Buffer I/O error on device dm-1, logical block 0
+lost page write due to I/O error on dm-1
+Buffer I/O error on device dm-1, logical block 1
+lost page write due to I/O error on dm-1
+Buffer I/O error on device dm-1, logical block 295941
+lost page write due to I/O error on dm-1
+Buffer I/O error on device dm-1, logical block 295942
+lost page write due to I/O error on dm-1
+Buffer I/O error on device dm-1, logical block 295967
+lost page write due to I/O error on dm-1
+Buffer I/O error on device dm-1, logical block 295968
+lost page write due to I/O error on dm-1
+EXT3-fs error (device sda2): ext3_find_entry: reading directory #1037313 offset 0
+EXT3-fs error (device sda2): ext3_find_entry: reading directory #1037313 offset 0
+EXT3-fs error (device sda2): ext3_find_entry: reading directory #1037313 offset 0
+EXT3-fs error (device sda2): ext3_find_entry: reading directory #1037313 offset 0
+EXT3-fs error (device sda2): ext3_find_entry: reading directory #1037313 offset 0
+EXT3-fs error (device sda2): ext3_find_entry: reading directory #1037313 offset 0
+

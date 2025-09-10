@@ -1,0 +1,649 @@
+[    12.936] 
+X.Org X Server 1.20.6
+X Protocol Version 11, Revision 0
+[    12.936] Build Operating System:  5.0.6-200.fc29.x86_64 
+[    12.936] Current Operating System: Linux localhost.localdomain 5.5.10-200.fc31.x86_64 #1 SMP Wed Mar 18 14:21:38 UTC 2020 x86_64
+[    12.936] Kernel command line: BOOT_IMAGE=(hd0,msdos1)/vmlinuz-5.5.10-200.fc31.x86_64 root=UUID=c88d8861-3ad4-47d8-bb71-820872ee4414 ro rd.luks.uuid=luks-d2d17d26-71be-44a2-95cb-70b87eec651a quiet mitigations=off systemd.unified_cgroup_hierarchy=0 amdgpu.ppfeaturemask=0xfffd7fff
+[    12.936] Build Date: 25 November 2019  12:00:00AM
+[    12.936] Build ID: xorg-x11-server 1.20.6-1.fc31 
+[    12.936] Current version of pixman: 0.38.4
+[    12.936] 	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+[    12.936] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[    12.936] (==) Log file: "/var/log/Xorg.0.log", Time: Tue Mar 24 14:33:29 2020
+[    12.938] (==) Using config directory: "/etc/X11/xorg.conf.d"
+[    12.938] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[    12.938] (==) No Layout section.  Using the first Screen section.
+[    12.938] (==) No screen section available. Using defaults.
+[    12.938] (**) |-->Screen "Default Screen Section" (0)
+[    12.938] (**) |   |-->Monitor "<default monitor>"
+[    12.938] (==) No monitor specified for screen "Default Screen Section".
+	Using a default monitor configuration.
+[    12.938] (==) Automatically adding devices
+[    12.938] (==) Automatically enabling devices
+[    12.938] (==) Automatically adding GPU devices
+[    12.938] (==) Automatically binding GPU devices
+[    12.938] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[    12.938] (==) FontPath set to:
+	catalogue:/etc/X11/fontpath.d,
+	built-ins
+[    12.938] (==) ModulePath set to "/usr/lib64/xorg/modules"
+[    12.938] (II) The server relies on udev to provide the list of input devices.
+	If no devices become available, reconfigure udev or disable AutoAddDevices.
+[    12.938] (II) Loader magic: 0x564672e82e20
+[    12.938] (II) Module ABI versions:
+[    12.938] 	X.Org ANSI C Emulation: 0.4
+[    12.938] 	X.Org Video Driver: 24.0
+[    12.938] 	X.Org XInput driver : 24.1
+[    12.938] 	X.Org Server Extension : 10.0
+[    12.938] (++) using VT number 1
+
+[    12.938] (II) systemd-logind: logind integration requires -keeptty and -keeptty was not provided, disabling logind integration
+[    12.939] (II) xfree86: Adding drm device (/dev/dri/card0)
+[    12.954] (--) PCI:*(8@0:0:0) 1002:67df:1462:341b rev 239, Mem @ 0xe0000000/268435456, 0xf0000000/2097152, 0xfcf00000/262144, I/O @ 0x0000e000/256, BIOS @ 0x????????/131072
+[    12.954] (II) LoadModule: "glx"
+[    12.955] (II) Loading /usr/lib64/xorg/modules/extensions/libglx.so
+[    12.971] (II) Module glx: vendor="X.Org Foundation"
+[    12.971] 	compiled for 1.20.6, module version = 1.0.0
+[    12.971] 	ABI class: X.Org Server Extension, version 10.0
+[    12.971] (II) Applying OutputClass "AMDgpu" to /dev/dri/card0
+[    12.971] 	loading driver: amdgpu
+[    12.971] (==) Matched amdgpu as autoconfigured driver 0
+[    12.971] (==) Matched ati as autoconfigured driver 1
+[    12.971] (==) Matched modesetting as autoconfigured driver 2
+[    12.971] (==) Matched fbdev as autoconfigured driver 3
+[    12.971] (==) Matched vesa as autoconfigured driver 4
+[    12.971] (==) Assigned the driver to the xf86ConfigLayout
+[    12.972] (II) LoadModule: "amdgpu"
+[    12.972] (II) Loading /usr/lib64/xorg/modules/drivers/amdgpu_drv.so
+[    12.975] (II) Module amdgpu: vendor="X.Org Foundation"
+[    12.976] 	compiled for 1.20.5, module version = 19.1.0
+[    12.976] 	Module class: X.Org Video Driver
+[    12.976] 	ABI class: X.Org Video Driver, version 24.0
+[    12.976] (II) LoadModule: "ati"
+[    12.976] (II) Loading /usr/lib64/xorg/modules/drivers/ati_drv.so
+[    12.976] (II) Module ati: vendor="X.Org Foundation"
+[    12.976] 	compiled for 1.20.5, module version = 19.0.1
+[    12.976] 	Module class: X.Org Video Driver
+[    12.976] 	ABI class: X.Org Video Driver, version 24.0
+[    12.984] (II) LoadModule: "modesetting"
+[    12.984] (II) Loading /usr/lib64/xorg/modules/drivers/modesetting_drv.so
+[    12.985] (II) Module modesetting: vendor="X.Org Foundation"
+[    12.985] 	compiled for 1.20.6, module version = 1.20.6
+[    12.985] 	Module class: X.Org Video Driver
+[    12.985] 	ABI class: X.Org Video Driver, version 24.0
+[    12.985] (II) LoadModule: "fbdev"
+[    12.985] (II) Loading /usr/lib64/xorg/modules/drivers/fbdev_drv.so
+[    12.985] (II) Module fbdev: vendor="X.Org Foundation"
+[    12.985] 	compiled for 1.20.5, module version = 0.5.0
+[    12.985] 	Module class: X.Org Video Driver
+[    12.985] 	ABI class: X.Org Video Driver, version 24.0
+[    12.985] (II) LoadModule: "vesa"
+[    12.985] (II) Loading /usr/lib64/xorg/modules/drivers/vesa_drv.so
+[    12.986] (II) Module vesa: vendor="X.Org Foundation"
+[    12.986] 	compiled for 1.20.5, module version = 2.4.0
+[    12.986] 	Module class: X.Org Video Driver
+[    12.986] 	ABI class: X.Org Video Driver, version 24.0
+[    12.986] (II) AMDGPU: Driver for AMD Radeon:
+	All GPUs supported by the amdgpu kernel driver
+[    12.986] (II) modesetting: Driver for Modesetting Kernel Drivers: kms
+[    12.986] (II) FBDEV: driver for framebuffer: fbdev
+[    12.986] (II) VESA: driver for VESA chipsets: vesa
+[    12.986] (II) AMDGPU(0): [KMS] Kernel modesetting enabled.
+[    12.987] (WW) Falling back to old probe method for modesetting
+[    12.987] (WW) Falling back to old probe method for fbdev
+[    12.987] (II) Loading sub module "fbdevhw"
+[    12.987] (II) LoadModule: "fbdevhw"
+[    12.988] (II) Loading /usr/lib64/xorg/modules/libfbdevhw.so
+[    12.988] (II) Module fbdevhw: vendor="X.Org Foundation"
+[    12.988] 	compiled for 1.20.6, module version = 0.0.2
+[    12.988] 	ABI class: X.Org Video Driver, version 24.0
+[    12.988] (II) AMDGPU(0): Creating default Display subsection in Screen section
+	"Default Screen Section" for depth/fbbpp 24/32
+[    12.988] (==) AMDGPU(0): Depth 24, (--) framebuffer bpp 32
+[    12.988] (II) AMDGPU(0): Pixel depth = 24 bits stored in 4 bytes (32 bpp pixmaps)
+[    12.988] (==) AMDGPU(0): Default visual is TrueColor
+[    12.988] (==) AMDGPU(0): RGB weight 888
+[    12.988] (II) AMDGPU(0): Using 8 bits per RGB (8 bit DAC)
+[    12.988] (--) AMDGPU(0): Chipset: "Radeon RX 570 Series" (ChipID = 0x67df)
+[    12.988] (II) Loading sub module "fb"
+[    12.988] (II) LoadModule: "fb"
+[    12.988] (II) Loading /usr/lib64/xorg/modules/libfb.so
+[    12.989] (II) Module fb: vendor="X.Org Foundation"
+[    12.989] 	compiled for 1.20.6, module version = 1.0.0
+[    12.989] 	ABI class: X.Org ANSI C Emulation, version 0.4
+[    12.989] (II) Loading sub module "dri2"
+[    12.989] (II) LoadModule: "dri2"
+[    12.989] (II) Module "dri2" already built-in
+[    13.290] (II) Loading sub module "glamoregl"
+[    13.290] (II) LoadModule: "glamoregl"
+[    13.290] (II) Loading /usr/lib64/xorg/modules/libglamoregl.so
+[    13.299] (II) Module glamoregl: vendor="X.Org Foundation"
+[    13.299] 	compiled for 1.20.6, module version = 1.0.1
+[    13.299] 	ABI class: X.Org ANSI C Emulation, version 0.4
+[    13.335] (II) AMDGPU(0): glamor X acceleration enabled on Radeon RX 570 Series (POLARIS10, DRM 3.36.0, 5.5.10-200.fc31.x86_64, LLVM 9.0.0)
+[    13.335] (II) AMDGPU(0): glamor detected, initialising EGL layer.
+[    13.335] (==) AMDGPU(0): TearFree property default: auto
+[    13.335] (==) AMDGPU(0): VariableRefresh: disabled
+[    13.335] (II) AMDGPU(0): KMS Pageflipping: enabled
+[    13.335] (II) AMDGPU(0): Output DisplayPort-0 has no monitor section
+[    13.335] (II) AMDGPU(0): Output DisplayPort-1 has no monitor section
+[    13.335] (II) AMDGPU(0): Output DisplayPort-2 has no monitor section
+[    13.336] (II) AMDGPU(0): Output HDMI-A-0 has no monitor section
+[    13.336] (II) AMDGPU(0): Output DVI-D-0 has no monitor section
+[    13.350] (II) AMDGPU(0): EDID for output DisplayPort-0
+[    13.350] (II) AMDGPU(0): EDID for output DisplayPort-1
+[    13.351] (II) AMDGPU(0): EDID for output DisplayPort-2
+[    13.351] (II) AMDGPU(0): EDID for output HDMI-A-0
+[    13.351] (II) AMDGPU(0): Manufacturer: GSM  Model: 5b08  Serial#: 564647
+[    13.351] (II) AMDGPU(0): Year: 2017  Week: 8
+[    13.351] (II) AMDGPU(0): EDID Version: 1.3
+[    13.351] (II) AMDGPU(0): Digital Display Input
+[    13.351] (II) AMDGPU(0): Max Image Size [cm]: horiz.: 60  vert.: 34
+[    13.351] (II) AMDGPU(0): Gamma: 2.20
+[    13.351] (II) AMDGPU(0): DPMS capabilities: StandBy Suspend Off
+[    13.351] (II) AMDGPU(0): Supported color encodings: RGB 4:4:4 YCrCb 4:4:4 
+[    13.351] (II) AMDGPU(0): First detailed timing is preferred mode
+[    13.351] (II) AMDGPU(0): redX: 0.652 redY: 0.335   greenX: 0.305 greenY: 0.637
+[    13.351] (II) AMDGPU(0): blueX: 0.148 blueY: 0.062   whiteX: 0.313 whiteY: 0.329
+[    13.351] (II) AMDGPU(0): Supported established timings:
+[    13.351] (II) AMDGPU(0): 640x480@60Hz
+[    13.351] (II) AMDGPU(0): 800x600@60Hz
+[    13.351] (II) AMDGPU(0): 1024x768@60Hz
+[    13.351] (II) AMDGPU(0): Manufacturer's mask: 0
+[    13.351] (II) AMDGPU(0): Supported standard timings:
+[    13.351] (II) AMDGPU(0): #0: hsize: 1152  vsize 864  refresh: 60  vid: 16497
+[    13.351] (II) AMDGPU(0): #1: hsize: 1280  vsize 1024  refresh: 60  vid: 32897
+[    13.351] (II) AMDGPU(0): #2: hsize: 1280  vsize 720  refresh: 60  vid: 49281
+[    13.351] (II) AMDGPU(0): #3: hsize: 1600  vsize 900  refresh: 60  vid: 49321
+[    13.351] (II) AMDGPU(0): #4: hsize: 1920  vsize 1080  refresh: 60  vid: 49361
+[    13.351] (II) AMDGPU(0): #5: hsize: 1280  vsize 800  refresh: 60  vid: 129
+[    13.351] (II) AMDGPU(0): Supported detailed timing:
+[    13.351] (II) AMDGPU(0): clock: 594.0 MHz   Image Size:  600 x 340 mm
+[    13.351] (II) AMDGPU(0): h_active: 3840  h_sync: 4016  h_sync_end 4104 h_blank_end 4400 h_border: 0
+[    13.351] (II) AMDGPU(0): v_active: 2160  v_sync: 2168  v_sync_end 2178 v_blanking: 2250 v_border: 0
+[    13.351] (II) AMDGPU(0): Supported detailed timing:
+[    13.351] (II) AMDGPU(0): clock: 297.0 MHz   Image Size:  600 x 340 mm
+[    13.351] (II) AMDGPU(0): h_active: 3840  h_sync: 4016  h_sync_end 4104 h_blank_end 4400 h_border: 0
+[    13.352] (II) AMDGPU(0): v_active: 2160  v_sync: 2168  v_sync_end 2178 v_blanking: 2250 v_border: 0
+[    13.352] (II) AMDGPU(0): Ranges: V min: 56 V max: 61 Hz, H min: 30 H max: 135 kHz, PixClock max 605 MHz
+[    13.352] (II) AMDGPU(0): Monitor name: LG Ultra HD
+[    13.352] (II) AMDGPU(0): Supported detailed timing:
+[    13.352] (II) AMDGPU(0): clock: 148.5 MHz   Image Size:  600 x 340 mm
+[    13.352] (II) AMDGPU(0): h_active: 1920  h_sync: 2008  h_sync_end 2052 h_blank_end 2200 h_border: 0
+[    13.352] (II) AMDGPU(0): v_active: 1080  v_sync: 1084  v_sync_end 1089 v_blanking: 1125 v_border: 0
+[    13.352] (II) AMDGPU(0): Supported detailed timing:
+[    13.352] (II) AMDGPU(0): clock: 241.5 MHz   Image Size:  600 x 340 mm
+[    13.352] (II) AMDGPU(0): h_active: 2560  h_sync: 2608  h_sync_end 2640 h_blank_end 2720 h_border: 0
+[    13.352] (II) AMDGPU(0): v_active: 1440  v_sync: 1443  v_sync_end 1448 v_blanking: 1481 v_border: 0
+[    13.352] (II) AMDGPU(0): Number of EDID sections to follow: 1
+[    13.352] (II) AMDGPU(0): EDID (in hex):
+[    13.352] (II) AMDGPU(0): 	00ffffffffffff001e6d085ba79d0800
+[    13.352] (II) AMDGPU(0): 	081b0103803c2278ea3035a7554ea326
+[    13.352] (II) AMDGPU(0): 	0f50542108007140818081c0a9c0d1c0
+[    13.352] (II) AMDGPU(0): 	81000101010108e80030f2705a80b058
+[    13.352] (II) AMDGPU(0): 	8a0058542100001e04740030f2705a80
+[    13.352] (II) AMDGPU(0): 	b0588a0058542100001a000000fd0038
+[    13.352] (II) AMDGPU(0): 	3d1e873c000a202020202020000000fc
+[    13.352] (II) AMDGPU(0): 	004c4720556c7472612048440a2001be
+[    13.352] (II) AMDGPU(0): 	020330714d902220050403020161605d
+[    13.352] (II) AMDGPU(0): 	5e5f230907076d030c001000b83c2000
+[    13.352] (II) AMDGPU(0): 	6001020367d85dc401788003e30f0003
+[    13.352] (II) AMDGPU(0): 	023a801871382d40582c450058542100
+[    13.352] (II) AMDGPU(0): 	001a565e00a0a0a02950302035005854
+[    13.352] (II) AMDGPU(0): 	2100001a000000000000000000000000
+[    13.352] (II) AMDGPU(0): 	00000000000000000000000000000000
+[    13.352] (II) AMDGPU(0): 	000000000000000000000000000000ad
+[    13.352] (--) AMDGPU(0): HDMI max TMDS frequency 300000KHz
+[    13.352] (II) AMDGPU(0): Printing probed modes for output HDMI-A-0
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x60.0  594.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync +vsync (135.0 kHz eP)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x50.0  594.00  3840 4896 4984 5280  2160 2168 2178 2250 +hsync +vsync (112.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x59.9  593.41  3840 4016 4104 4400  2160 2168 2178 2250 +hsync +vsync (134.9 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x30.0  297.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync -vsync (67.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x30.0  297.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync +vsync (67.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x25.0  297.00  3840 4896 4984 5280  2160 2168 2178 2250 +hsync +vsync (56.2 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x24.0  297.00  3840 5116 5204 5500  2160 2168 2178 2250 +hsync +vsync (54.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x30.0  296.70  3840 4016 4104 4400  2160 2168 2178 2250 +hsync +vsync (67.4 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "3840x2160"x24.0  296.70  3840 5116 5204 5500  2160 2168 2178 2250 +hsync +vsync (53.9 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "2560x1440"x60.0  241.50  2560 2608 2640 2720  1440 1443 1448 1481 +hsync -vsync (88.8 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1200"x60.0  594.00  1920 4016 4104 4400  1200 2168 2178 2250 +hsync +vsync (135.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1080"x60.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync -vsync (67.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1080"x60.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1080"x59.9  148.35  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.4 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1080"x30.0   74.25  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (33.8 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1080"x24.0   74.25  1920 2558 2602 2750  1080 1084 1089 1125 +hsync +vsync (27.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1080"x30.0   74.18  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (33.7 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1920x1080"x24.0   74.18  1920 2558 2602 2750  1080 1084 1089 1125 +hsync +vsync (27.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1600x1200"x60.0  594.00  1600 4016 4104 4400  1200 2168 2178 2250 +hsync +vsync (135.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1680x1050"x60.0  594.00  1680 4016 4104 4400  1050 2168 2178 2250 +hsync +vsync (135.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1600x900"x60.0  108.00  1600 1624 1704 1800  900 901 904 1000 +hsync +vsync (60.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1280x1024"x60.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1440x900"x60.0  594.00  1440 4016 4104 4400  900 2168 2178 2250 +hsync +vsync (135.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1280x800"x59.9   71.00  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1280x720"x60.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1280x720"x59.9   74.18  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "1024x768"x60.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "800x600"x60.3   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "720x480"x60.0   27.03  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "720x480"x59.9   27.00  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "640x480"x60.0   25.20  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    13.352] (II) AMDGPU(0): Modeline "640x480"x59.9   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    13.352] (II) AMDGPU(0): EDID for output DVI-D-0
+[    13.352] (II) AMDGPU(0): Output DisplayPort-0 disconnected
+[    13.352] (II) AMDGPU(0): Output DisplayPort-1 disconnected
+[    13.352] (II) AMDGPU(0): Output DisplayPort-2 disconnected
+[    13.352] (II) AMDGPU(0): Output HDMI-A-0 connected
+[    13.352] (II) AMDGPU(0): Output DVI-D-0 disconnected
+[    13.352] (II) AMDGPU(0): Using exact sizes for initial modes
+[    13.352] (II) AMDGPU(0): Output HDMI-A-0 using initial mode 3840x2160 +0+0
+[    13.352] (II) AMDGPU(0): mem size init: gart size :ff972000 vram size: s:fd71c000 visible:db2c000
+[    13.352] (==) AMDGPU(0): DPI set to (96, 96)
+[    13.352] (==) AMDGPU(0): Using gamma correction (1.0, 1.0, 1.0)
+[    13.352] (II) Loading sub module "ramdac"
+[    13.352] (II) LoadModule: "ramdac"
+[    13.352] (II) Module "ramdac" already built-in
+[    13.352] (II) UnloadModule: "modesetting"
+[    13.352] (II) Unloading modesetting
+[    13.352] (II) UnloadModule: "fbdev"
+[    13.352] (II) Unloading fbdev
+[    13.352] (II) UnloadSubModule: "fbdevhw"
+[    13.352] (II) Unloading fbdevhw
+[    13.352] (II) UnloadModule: "vesa"
+[    13.352] (II) Unloading vesa
+[    13.353] (II) AMDGPU(0): [DRI2] Setup complete
+[    13.353] (II) AMDGPU(0): [DRI2]   DRI driver: radeonsi
+[    13.353] (II) AMDGPU(0): [DRI2]   VDPAU driver: radeonsi
+[    13.353] (II) AMDGPU(0): Front buffer pitch: 15360 bytes
+[    13.353] (II) AMDGPU(0): SYNC extension fences enabled
+[    13.353] (II) AMDGPU(0): Present extension enabled
+[    13.353] (==) AMDGPU(0): DRI3 enabled
+[    13.353] (==) AMDGPU(0): Backing store enabled
+[    13.353] (II) AMDGPU(0): Direct rendering enabled
+[    13.359] (II) AMDGPU(0): Use GLAMOR acceleration.
+[    13.359] (II) AMDGPU(0): Acceleration enabled
+[    13.359] (==) AMDGPU(0): DPMS enabled
+[    13.359] (==) AMDGPU(0): Silken mouse enabled
+[    13.359] (II) AMDGPU(0): Set up textured video (glamor)
+[    13.368] (II) Initializing extension Generic Event Extension
+[    13.368] (II) Initializing extension SHAPE
+[    13.368] (II) Initializing extension MIT-SHM
+[    13.368] (II) Initializing extension XInputExtension
+[    13.369] (II) Initializing extension XTEST
+[    13.369] (II) Initializing extension BIG-REQUESTS
+[    13.369] (II) Initializing extension SYNC
+[    13.369] (II) Initializing extension XKEYBOARD
+[    13.369] (II) Initializing extension XC-MISC
+[    13.369] (II) Initializing extension XFIXES
+[    13.369] (II) Initializing extension RENDER
+[    13.369] (II) Initializing extension RANDR
+[    13.370] (II) Initializing extension COMPOSITE
+[    13.370] (II) Initializing extension DAMAGE
+[    13.370] (II) Initializing extension MIT-SCREEN-SAVER
+[    13.370] (II) Initializing extension DOUBLE-BUFFER
+[    13.370] (II) Initializing extension RECORD
+[    13.370] (II) Initializing extension DPMS
+[    13.370] (II) Initializing extension Present
+[    13.370] (II) Initializing extension DRI3
+[    13.370] (II) Initializing extension X-Resource
+[    13.371] (II) Initializing extension XVideo
+[    13.371] (II) Initializing extension XVideo-MotionCompensation
+[    13.371] (II) Initializing extension SELinux
+[    13.371] (II) SELinux: Disabled on system
+[    13.371] (II) Initializing extension GLX
+[    13.389] (II) AIGLX: Loaded and initialized radeonsi
+[    13.389] (II) GLX: Initialized DRI2 GL provider for screen 0
+[    13.389] (II) Initializing extension XFree86-VidModeExtension
+[    13.389] (II) Initializing extension XFree86-DGA
+[    13.389] (II) Initializing extension XFree86-DRI
+[    13.389] (II) Initializing extension DRI2
+[    13.390] (II) AMDGPU(0): Setting screen physical size to 1016 x 571
+[    13.471] (II) config/udev: Adding input device Power Button (/dev/input/event1)
+[    13.471] (**) Power Button: Applying InputClass "evdev keyboard catchall"
+[    13.471] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[    13.471] (**) Power Button: Applying InputClass "system-keyboard"
+[    13.471] (II) LoadModule: "libinput"
+[    13.471] (II) Loading /usr/lib64/xorg/modules/input/libinput_drv.so
+[    13.479] (II) Module libinput: vendor="X.Org Foundation"
+[    13.479] 	compiled for 1.20.5, module version = 0.29.0
+[    13.479] 	Module class: X.Org XInput Driver
+[    13.479] 	ABI class: X.Org XInput driver, version 24.1
+[    13.479] (II) Using input driver 'libinput' for 'Power Button'
+[    13.479] (**) Power Button: always reports core events
+[    13.479] (**) Option "Device" "/dev/input/event1"
+[    13.479] (**) Option "_source" "server/udev"
+[    13.481] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[    13.481] (II) event1  - Power Button: device is a keyboard
+[    13.481] (II) event1  - Power Button: device removed
+[    13.491] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXPWRBN:00/input/input1/event1"
+[    13.491] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 6)
+[    13.491] (**) Option "xkb_layout" "at"
+[    13.491] (**) Option "xkb_variant" "nodeadkeys"
+[    13.504] (II) event1  - Power Button: is tagged by udev as: Keyboard
+[    13.504] (II) event1  - Power Button: device is a keyboard
+[    13.504] (II) config/udev: Adding input device Power Button (/dev/input/event0)
+[    13.504] (**) Power Button: Applying InputClass "evdev keyboard catchall"
+[    13.504] (**) Power Button: Applying InputClass "libinput keyboard catchall"
+[    13.504] (**) Power Button: Applying InputClass "system-keyboard"
+[    13.504] (II) Using input driver 'libinput' for 'Power Button'
+[    13.504] (**) Power Button: always reports core events
+[    13.504] (**) Option "Device" "/dev/input/event0"
+[    13.504] (**) Option "_source" "server/udev"
+[    13.504] (II) event0  - Power Button: is tagged by udev as: Keyboard
+[    13.504] (II) event0  - Power Button: device is a keyboard
+[    13.504] (II) event0  - Power Button: device removed
+[    13.515] (**) Option "config_info" "udev:/sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0C0C:00/input/input0/event0"
+[    13.515] (II) XINPUT: Adding extended input device "Power Button" (type: KEYBOARD, id 7)
+[    13.515] (**) Option "xkb_layout" "at"
+[    13.515] (**) Option "xkb_variant" "nodeadkeys"
+[    13.515] (II) event0  - Power Button: is tagged by udev as: Keyboard
+[    13.515] (II) event0  - Power Button: device is a keyboard
+[    13.516] (II) config/udev: Adding input device C-Media Electronics Inc. USB Audio Device (/dev/input/event2)
+[    13.516] (**) C-Media Electronics Inc. USB Audio Device: Applying InputClass "evdev keyboard catchall"
+[    13.516] (**) C-Media Electronics Inc. USB Audio Device: Applying InputClass "libinput keyboard catchall"
+[    13.516] (**) C-Media Electronics Inc. USB Audio Device: Applying InputClass "system-keyboard"
+[    13.516] (II) Using input driver 'libinput' for 'C-Media Electronics Inc. USB Audio Device'
+[    13.516] (**) C-Media Electronics Inc. USB Audio Device: always reports core events
+[    13.516] (**) Option "Device" "/dev/input/event2"
+[    13.516] (**) Option "_source" "server/udev"
+[    13.518] (II) event2  - C-Media Electronics Inc. USB Audio Device: is tagged by udev as: Keyboard
+[    13.518] (II) event2  - C-Media Electronics Inc. USB Audio Device: device is a keyboard
+[    13.518] (II) event2  - C-Media Electronics Inc. USB Audio Device: device removed
+[    13.536] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.1/3-5.1:1.3/0003:0D8C:0014.0001/input/input2/event2"
+[    13.536] (II) XINPUT: Adding extended input device "C-Media Electronics Inc. USB Audio Device" (type: KEYBOARD, id 8)
+[    13.536] (**) Option "xkb_layout" "at"
+[    13.536] (**) Option "xkb_variant" "nodeadkeys"
+[    13.537] (II) event2  - C-Media Electronics Inc. USB Audio Device: is tagged by udev as: Keyboard
+[    13.537] (II) event2  - C-Media Electronics Inc. USB Audio Device: device is a keyboard
+[    13.538] (II) config/udev: Adding input device Gaming Keyboard (/dev/input/event3)
+[    13.538] (**) Gaming Keyboard: Applying InputClass "evdev keyboard catchall"
+[    13.538] (**) Gaming Keyboard: Applying InputClass "libinput keyboard catchall"
+[    13.538] (**) Gaming Keyboard: Applying InputClass "system-keyboard"
+[    13.538] (II) Using input driver 'libinput' for 'Gaming Keyboard'
+[    13.538] (**) Gaming Keyboard: always reports core events
+[    13.539] (**) Option "Device" "/dev/input/event3"
+[    13.539] (**) Option "_source" "server/udev"
+[    13.540] (II) event3  - Gaming Keyboard: is tagged by udev as: Keyboard
+[    13.540] (II) event3  - Gaming Keyboard: device is a keyboard
+[    13.541] (II) event3  - Gaming Keyboard: device removed
+[    13.556] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.2/3-5.2:1.0/0003:1017:1010.0002/input/input3/event3"
+[    13.556] (II) XINPUT: Adding extended input device "Gaming Keyboard" (type: KEYBOARD, id 9)
+[    13.556] (**) Option "xkb_layout" "at"
+[    13.556] (**) Option "xkb_variant" "nodeadkeys"
+[    13.557] (II) event3  - Gaming Keyboard: is tagged by udev as: Keyboard
+[    13.557] (II) event3  - Gaming Keyboard: device is a keyboard
+[    13.558] (II) config/udev: Adding input device Gaming Keyboard Mouse (/dev/input/event4)
+[    13.558] (**) Gaming Keyboard Mouse: Applying InputClass "evdev pointer catchall"
+[    13.558] (**) Gaming Keyboard Mouse: Applying InputClass "libinput pointer catchall"
+[    13.558] (II) Using input driver 'libinput' for 'Gaming Keyboard Mouse'
+[    13.558] (**) Gaming Keyboard Mouse: always reports core events
+[    13.558] (**) Option "Device" "/dev/input/event4"
+[    13.559] (**) Option "_source" "server/udev"
+[    13.560] (II) event4  - Gaming Keyboard Mouse: is tagged by udev as: Mouse
+[    13.560] (II) event4  - Gaming Keyboard Mouse: device is a pointer
+[    13.560] (II) event4  - Gaming Keyboard Mouse: device removed
+[    13.577] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.2/3-5.2:1.1/0003:1017:1010.0003/input/input4/event4"
+[    13.577] (II) XINPUT: Adding extended input device "Gaming Keyboard Mouse" (type: MOUSE, id 10)
+[    13.577] (**) Option "AccelerationScheme" "none"
+[    13.577] (**) Gaming Keyboard Mouse: (accel) selected scheme none/0
+[    13.577] (**) Gaming Keyboard Mouse: (accel) acceleration factor: 2.000
+[    13.577] (**) Gaming Keyboard Mouse: (accel) acceleration threshold: 4
+[    13.577] (II) event4  - Gaming Keyboard Mouse: is tagged by udev as: Mouse
+[    13.577] (II) event4  - Gaming Keyboard Mouse: device is a pointer
+[    13.578] (II) config/udev: Adding input device Gaming Keyboard Mouse (/dev/input/mouse0)
+[    13.578] (II) No input driver specified, ignoring this device.
+[    13.578] (II) This device may have been added with another device file.
+[    13.578] (II) config/udev: Adding input device Gaming Keyboard Consumer Control (/dev/input/event5)
+[    13.578] (**) Gaming Keyboard Consumer Control: Applying InputClass "evdev keyboard catchall"
+[    13.578] (**) Gaming Keyboard Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    13.578] (**) Gaming Keyboard Consumer Control: Applying InputClass "system-keyboard"
+[    13.578] (II) Using input driver 'libinput' for 'Gaming Keyboard Consumer Control'
+[    13.578] (**) Gaming Keyboard Consumer Control: always reports core events
+[    13.578] (**) Option "Device" "/dev/input/event5"
+[    13.578] (**) Option "_source" "server/udev"
+[    13.580] (II) event5  - Gaming Keyboard Consumer Control: is tagged by udev as: Keyboard
+[    13.580] (II) event5  - Gaming Keyboard Consumer Control: device is a keyboard
+[    13.580] (II) event5  - Gaming Keyboard Consumer Control: device removed
+[    13.590] (II) libinput: Gaming Keyboard Consumer Control: needs a virtual subdevice
+[    13.590] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.2/3-5.2:1.1/0003:1017:1010.0003/input/input5/event5"
+[    13.590] (II) XINPUT: Adding extended input device "Gaming Keyboard Consumer Control" (type: MOUSE, id 11)
+[    13.590] (**) Option "AccelerationScheme" "none"
+[    13.590] (**) Gaming Keyboard Consumer Control: (accel) selected scheme none/0
+[    13.590] (**) Gaming Keyboard Consumer Control: (accel) acceleration factor: 2.000
+[    13.590] (**) Gaming Keyboard Consumer Control: (accel) acceleration threshold: 4
+[    13.590] (II) event5  - Gaming Keyboard Consumer Control: is tagged by udev as: Keyboard
+[    13.591] (II) event5  - Gaming Keyboard Consumer Control: device is a keyboard
+[    13.591] (II) config/udev: Adding input device Gaming Keyboard System Control (/dev/input/event6)
+[    13.591] (**) Gaming Keyboard System Control: Applying InputClass "evdev keyboard catchall"
+[    13.591] (**) Gaming Keyboard System Control: Applying InputClass "libinput keyboard catchall"
+[    13.591] (**) Gaming Keyboard System Control: Applying InputClass "system-keyboard"
+[    13.591] (II) Using input driver 'libinput' for 'Gaming Keyboard System Control'
+[    13.591] (**) Gaming Keyboard System Control: always reports core events
+[    13.591] (**) Option "Device" "/dev/input/event6"
+[    13.591] (**) Option "_source" "server/udev"
+[    13.593] (II) event6  - Gaming Keyboard System Control: is tagged by udev as: Keyboard
+[    13.593] (II) event6  - Gaming Keyboard System Control: device is a keyboard
+[    13.593] (II) event6  - Gaming Keyboard System Control: device removed
+[    13.608] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.2/3-5.2:1.1/0003:1017:1010.0003/input/input6/event6"
+[    13.608] (II) XINPUT: Adding extended input device "Gaming Keyboard System Control" (type: KEYBOARD, id 12)
+[    13.608] (**) Option "xkb_layout" "at"
+[    13.608] (**) Option "xkb_variant" "nodeadkeys"
+[    13.608] (II) event6  - Gaming Keyboard System Control: is tagged by udev as: Keyboard
+[    13.609] (II) event6  - Gaming Keyboard System Control: device is a keyboard
+[    13.609] (II) config/udev: Adding input device Gaming Keyboard (/dev/input/event7)
+[    13.609] (**) Gaming Keyboard: Applying InputClass "evdev keyboard catchall"
+[    13.609] (**) Gaming Keyboard: Applying InputClass "libinput keyboard catchall"
+[    13.609] (**) Gaming Keyboard: Applying InputClass "system-keyboard"
+[    13.609] (II) Using input driver 'libinput' for 'Gaming Keyboard'
+[    13.609] (**) Gaming Keyboard: always reports core events
+[    13.609] (**) Option "Device" "/dev/input/event7"
+[    13.609] (**) Option "_source" "server/udev"
+[    13.611] (II) event7  - Gaming Keyboard: is tagged by udev as: Keyboard
+[    13.611] (II) event7  - Gaming Keyboard: device is a keyboard
+[    13.611] (II) event7  - Gaming Keyboard: device removed
+[    13.621] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.2/3-5.2:1.1/0003:1017:1010.0003/input/input7/event7"
+[    13.621] (II) XINPUT: Adding extended input device "Gaming Keyboard" (type: KEYBOARD, id 13)
+[    13.621] (**) Option "xkb_layout" "at"
+[    13.621] (**) Option "xkb_variant" "nodeadkeys"
+[    13.621] (II) event7  - Gaming Keyboard: is tagged by udev as: Keyboard
+[    13.622] (II) event7  - Gaming Keyboard: device is a keyboard
+[    13.622] (II) config/udev: Adding input device Compx Trust Ergo Mouse (/dev/input/event8)
+[    13.622] (**) Compx Trust Ergo Mouse: Applying InputClass "evdev keyboard catchall"
+[    13.622] (**) Compx Trust Ergo Mouse: Applying InputClass "libinput keyboard catchall"
+[    13.622] (**) Compx Trust Ergo Mouse: Applying InputClass "system-keyboard"
+[    13.622] (II) Using input driver 'libinput' for 'Compx Trust Ergo Mouse'
+[    13.623] (**) Compx Trust Ergo Mouse: always reports core events
+[    13.623] (**) Option "Device" "/dev/input/event8"
+[    13.623] (**) Option "_source" "server/udev"
+[    13.624] (II) event8  - Compx Trust Ergo Mouse: is tagged by udev as: Keyboard
+[    13.624] (II) event8  - Compx Trust Ergo Mouse: device is a keyboard
+[    13.625] (II) event8  - Compx Trust Ergo Mouse: device removed
+[    13.634] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.4/3-5.4:1.0/0003:145F:020C.0004/input/input9/event8"
+[    13.634] (II) XINPUT: Adding extended input device "Compx Trust Ergo Mouse" (type: KEYBOARD, id 14)
+[    13.634] (**) Option "xkb_layout" "at"
+[    13.634] (**) Option "xkb_variant" "nodeadkeys"
+[    13.634] (II) event8  - Compx Trust Ergo Mouse: is tagged by udev as: Keyboard
+[    13.635] (II) event8  - Compx Trust Ergo Mouse: device is a keyboard
+[    13.635] (II) config/udev: Adding input device Compx Trust Ergo Mouse (/dev/input/event9)
+[    13.635] (**) Compx Trust Ergo Mouse: Applying InputClass "evdev pointer catchall"
+[    13.635] (**) Compx Trust Ergo Mouse: Applying InputClass "libinput pointer catchall"
+[    13.635] (II) Using input driver 'libinput' for 'Compx Trust Ergo Mouse'
+[    13.635] (**) Compx Trust Ergo Mouse: always reports core events
+[    13.635] (**) Option "Device" "/dev/input/event9"
+[    13.635] (**) Option "_source" "server/udev"
+[    13.636] (II) event9  - Compx Trust Ergo Mouse: is tagged by udev as: Mouse
+[    13.636] (II) event9  - Compx Trust Ergo Mouse: device is a pointer
+[    13.636] (II) event9  - Compx Trust Ergo Mouse: device removed
+[    13.655] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.4/3-5.4:1.1/0003:145F:020C.0005/input/input10/event9"
+[    13.655] (II) XINPUT: Adding extended input device "Compx Trust Ergo Mouse" (type: MOUSE, id 15)
+[    13.655] (**) Option "AccelerationScheme" "none"
+[    13.655] (**) Compx Trust Ergo Mouse: (accel) selected scheme none/0
+[    13.655] (**) Compx Trust Ergo Mouse: (accel) acceleration factor: 2.000
+[    13.655] (**) Compx Trust Ergo Mouse: (accel) acceleration threshold: 4
+[    13.656] (II) event9  - Compx Trust Ergo Mouse: is tagged by udev as: Mouse
+[    13.656] (II) event9  - Compx Trust Ergo Mouse: device is a pointer
+[    13.657] (II) config/udev: Adding input device Compx Trust Ergo Mouse (/dev/input/mouse1)
+[    13.657] (II) No input driver specified, ignoring this device.
+[    13.657] (II) This device may have been added with another device file.
+[    13.658] (II) config/udev: Adding input device Compx Trust Ergo Mouse (/dev/input/event10)
+[    13.658] (II) No input driver specified, ignoring this device.
+[    13.658] (II) This device may have been added with another device file.
+[    13.658] (II) config/udev: Adding input device Compx Trust Ergo Mouse Consumer Control (/dev/input/event11)
+[    13.658] (**) Compx Trust Ergo Mouse Consumer Control: Applying InputClass "evdev keyboard catchall"
+[    13.658] (**) Compx Trust Ergo Mouse Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    13.659] (**) Compx Trust Ergo Mouse Consumer Control: Applying InputClass "system-keyboard"
+[    13.659] (II) Using input driver 'libinput' for 'Compx Trust Ergo Mouse Consumer Control'
+[    13.659] (**) Compx Trust Ergo Mouse Consumer Control: always reports core events
+[    13.659] (**) Option "Device" "/dev/input/event11"
+[    13.659] (**) Option "_source" "server/udev"
+[    13.659] (II) event11 - Compx Trust Ergo Mouse Consumer Control: is tagged by udev as: Keyboard
+[    13.659] (II) event11 - Compx Trust Ergo Mouse Consumer Control: device is a keyboard
+[    13.660] (II) event11 - Compx Trust Ergo Mouse Consumer Control: device removed
+[    13.671] (II) libinput: Compx Trust Ergo Mouse Consumer Control: needs a virtual subdevice
+[    13.671] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.4/3-5.4:1.1/0003:145F:020C.0005/input/input12/event11"
+[    13.671] (II) XINPUT: Adding extended input device "Compx Trust Ergo Mouse Consumer Control" (type: MOUSE, id 16)
+[    13.671] (**) Option "AccelerationScheme" "none"
+[    13.671] (**) Compx Trust Ergo Mouse Consumer Control: (accel) selected scheme none/0
+[    13.671] (**) Compx Trust Ergo Mouse Consumer Control: (accel) acceleration factor: 2.000
+[    13.671] (**) Compx Trust Ergo Mouse Consumer Control: (accel) acceleration threshold: 4
+[    13.672] (II) event11 - Compx Trust Ergo Mouse Consumer Control: is tagged by udev as: Keyboard
+[    13.672] (II) event11 - Compx Trust Ergo Mouse Consumer Control: device is a keyboard
+[    13.673] (II) config/udev: Adding input device Compx Trust Ergo Mouse System Control (/dev/input/event12)
+[    13.673] (**) Compx Trust Ergo Mouse System Control: Applying InputClass "evdev keyboard catchall"
+[    13.673] (**) Compx Trust Ergo Mouse System Control: Applying InputClass "libinput keyboard catchall"
+[    13.673] (**) Compx Trust Ergo Mouse System Control: Applying InputClass "system-keyboard"
+[    13.673] (II) Using input driver 'libinput' for 'Compx Trust Ergo Mouse System Control'
+[    13.673] (**) Compx Trust Ergo Mouse System Control: always reports core events
+[    13.673] (**) Option "Device" "/dev/input/event12"
+[    13.673] (**) Option "_source" "server/udev"
+[    13.674] (II) event12 - Compx Trust Ergo Mouse System Control: is tagged by udev as: Keyboard
+[    13.674] (II) event12 - Compx Trust Ergo Mouse System Control: device is a keyboard
+[    13.674] (II) event12 - Compx Trust Ergo Mouse System Control: device removed
+[    13.687] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.4/3-5.4:1.1/0003:145F:020C.0005/input/input13/event12"
+[    13.687] (II) XINPUT: Adding extended input device "Compx Trust Ergo Mouse System Control" (type: KEYBOARD, id 17)
+[    13.687] (**) Option "xkb_layout" "at"
+[    13.687] (**) Option "xkb_variant" "nodeadkeys"
+[    13.687] (II) event12 - Compx Trust Ergo Mouse System Control: is tagged by udev as: Keyboard
+[    13.687] (II) event12 - Compx Trust Ergo Mouse System Control: device is a keyboard
+[    13.688] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=3 (/dev/input/event14)
+[    13.688] (II) No input driver specified, ignoring this device.
+[    13.688] (II) This device may have been added with another device file.
+[    13.688] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=7 (/dev/input/event15)
+[    13.688] (II) No input driver specified, ignoring this device.
+[    13.688] (II) This device may have been added with another device file.
+[    13.689] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=8 (/dev/input/event16)
+[    13.689] (II) No input driver specified, ignoring this device.
+[    13.689] (II) This device may have been added with another device file.
+[    13.689] (II) config/udev: Adding input device HDA ATI HDMI HDMI/DP,pcm=9 (/dev/input/event17)
+[    13.689] (II) No input driver specified, ignoring this device.
+[    13.689] (II) This device may have been added with another device file.
+[    13.689] (II) config/udev: Adding input device HD-Audio Generic Front Mic (/dev/input/event18)
+[    13.689] (II) No input driver specified, ignoring this device.
+[    13.689] (II) This device may have been added with another device file.
+[    13.689] (II) config/udev: Adding input device HD-Audio Generic Rear Mic (/dev/input/event19)
+[    13.690] (II) No input driver specified, ignoring this device.
+[    13.690] (II) This device may have been added with another device file.
+[    13.690] (II) config/udev: Adding input device HD-Audio Generic Line (/dev/input/event20)
+[    13.690] (II) No input driver specified, ignoring this device.
+[    13.690] (II) This device may have been added with another device file.
+[    13.690] (II) config/udev: Adding input device HD-Audio Generic Line Out (/dev/input/event21)
+[    13.690] (II) No input driver specified, ignoring this device.
+[    13.690] (II) This device may have been added with another device file.
+[    13.690] (II) config/udev: Adding input device HD-Audio Generic Front Headphone (/dev/input/event22)
+[    13.690] (II) No input driver specified, ignoring this device.
+[    13.690] (II) This device may have been added with another device file.
+[    13.691] (II) config/udev: Adding input device PC Speaker (/dev/input/event13)
+[    13.691] (II) No input driver specified, ignoring this device.
+[    13.691] (II) This device may have been added with another device file.
+[    13.693] (**) Gaming Keyboard Consumer Control: Applying InputClass "evdev keyboard catchall"
+[    13.693] (**) Gaming Keyboard Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    13.693] (**) Gaming Keyboard Consumer Control: Applying InputClass "system-keyboard"
+[    13.693] (II) Using input driver 'libinput' for 'Gaming Keyboard Consumer Control'
+[    13.693] (**) Gaming Keyboard Consumer Control: always reports core events
+[    13.693] (**) Option "Device" "/dev/input/event5"
+[    13.693] (**) Option "_source" "_driver/libinput"
+[    13.693] (II) libinput: Gaming Keyboard Consumer Control: is a virtual subdevice
+[    13.693] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.2/3-5.2:1.1/0003:1017:1010.0003/input/input5/event5"
+[    13.693] (II) XINPUT: Adding extended input device "Gaming Keyboard Consumer Control" (type: KEYBOARD, id 18)
+[    13.693] (**) Option "xkb_layout" "at"
+[    13.693] (**) Option "xkb_variant" "nodeadkeys"
+[    13.693] (**) Compx Trust Ergo Mouse Consumer Control: Applying InputClass "evdev keyboard catchall"
+[    13.693] (**) Compx Trust Ergo Mouse Consumer Control: Applying InputClass "libinput keyboard catchall"
+[    13.693] (**) Compx Trust Ergo Mouse Consumer Control: Applying InputClass "system-keyboard"
+[    13.693] (II) Using input driver 'libinput' for 'Compx Trust Ergo Mouse Consumer Control'
+[    13.693] (**) Compx Trust Ergo Mouse Consumer Control: always reports core events
+[    13.693] (**) Option "Device" "/dev/input/event11"
+[    13.693] (**) Option "_source" "_driver/libinput"
+[    13.693] (II) libinput: Compx Trust Ergo Mouse Consumer Control: is a virtual subdevice
+[    13.693] (**) Option "config_info" "udev:/sys/devices/pci0000:00/0000:00:01.2/0000:01:00.0/0000:02:08.0/0000:05:00.3/usb3/3-5/3-5.4/3-5.4:1.1/0003:145F:020C.0005/input/input12/event11"
+[    13.693] (II) XINPUT: Adding extended input device "Compx Trust Ergo Mouse Consumer Control" (type: KEYBOARD, id 19)
+[    13.693] (**) Option "xkb_layout" "at"
+[    13.693] (**) Option "xkb_variant" "nodeadkeys"
+[    15.111] (II) AMDGPU(0): EDID vendor "GSM", prod id 23304
+[    15.111] (II) AMDGPU(0): Using EDID range info for horizontal sync
+[    15.111] (II) AMDGPU(0): Using EDID range info for vertical refresh
+[    15.111] (II) AMDGPU(0): Printing DDC gathered Modelines:
+[    15.111] (II) AMDGPU(0): Modeline "3840x2160"x0.0  594.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync +vsync (135.0 kHz eP)
+[    15.111] (II) AMDGPU(0): Modeline "3840x2160"x0.0  297.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync -vsync (67.5 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync -vsync (67.5 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "2560x1440"x0.0  241.50  2560 2608 2640 2720  1440 1443 1448 1481 +hsync -vsync (88.8 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1920x1080"x0.0   74.25  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (33.8 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1920x1080"x0.0   74.25  1920 2558 2602 2750  1080 1084 1089 1125 +hsync +vsync (27.0 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   74.25  1920 2008 2052 2200  1080 1084 1094 1125 interlace +hsync +vsync (33.8 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "720x480"x0.0   27.00  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1152x864"x60.0   81.62  1152 1216 1336 1520  864 865 868 895 -hsync +vsync (53.7 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1600x900"x60.0  119.00  1600 1696 1864 2128  900 901 904 932 -hsync +vsync (55.9 kHz e)
+[    15.111] (II) AMDGPU(0): Modeline "1280x800"x0.0   71.00  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz e)
+[    15.111] (--) AMDGPU(0): HDMI max TMDS frequency 300000KHz
+[    15.775] (II) AMDGPU(0): EDID vendor "GSM", prod id 23304
+[    15.775] (II) AMDGPU(0): Using hsync ranges from config file
+[    15.775] (II) AMDGPU(0): Using vrefresh ranges from config file
+[    15.775] (II) AMDGPU(0): Printing DDC gathered Modelines:
+[    15.775] (II) AMDGPU(0): Modeline "3840x2160"x0.0  594.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync +vsync (135.0 kHz eP)
+[    15.775] (II) AMDGPU(0): Modeline "3840x2160"x0.0  297.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync -vsync (67.5 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync -vsync (67.5 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "2560x1440"x0.0  241.50  2560 2608 2640 2720  1440 1443 1448 1481 +hsync -vsync (88.8 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "1920x1080"x0.0   74.25  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (33.8 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "1920x1080"x0.0   74.25  1920 2558 2602 2750  1080 1084 1089 1125 +hsync +vsync (27.0 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   74.25  1920 2008 2052 2200  1080 1084 1094 1125 interlace +hsync +vsync (33.8 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "720x480"x0.0   27.00  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[    15.775] (II) AMDGPU(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[    15.776] (II) AMDGPU(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[    15.776] (II) AMDGPU(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[    15.776] (II) AMDGPU(0): Modeline "1152x864"x60.0   81.62  1152 1216 1336 1520  864 865 868 895 -hsync +vsync (53.7 kHz e)
+[    15.776] (II) AMDGPU(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+[    15.776] (II) AMDGPU(0): Modeline "1600x900"x60.0  119.00  1600 1696 1864 2128  900 901 904 932 -hsync +vsync (55.9 kHz e)
+[    15.776] (II) AMDGPU(0): Modeline "1280x800"x0.0   71.00  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz e)
+[    15.776] (--) AMDGPU(0): HDMI max TMDS frequency 300000KHz
+[  2427.837] (EE) AMDGPU(0): drmmode_do_crtc_dpms cannot get last vblank counter
+[  2427.839] (II) AMDGPU(0): EDID vendor "GSM", prod id 23304
+[  2427.839] (II) AMDGPU(0): Using hsync ranges from config file
+[  2427.839] (II) AMDGPU(0): Using vrefresh ranges from config file
+[  2427.839] (II) AMDGPU(0): Printing DDC gathered Modelines:
+[  2427.839] (II) AMDGPU(0): Modeline "3840x2160"x0.0  594.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync +vsync (135.0 kHz eP)
+[  2427.839] (II) AMDGPU(0): Modeline "3840x2160"x0.0  297.00  3840 4016 4104 4400  2160 2168 2178 2250 +hsync -vsync (67.5 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync -vsync (67.5 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "2560x1440"x0.0  241.50  2560 2608 2640 2720  1440 1443 1448 1481 +hsync -vsync (88.8 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1920x1080"x0.0  148.50  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (67.5 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1920x1080"x0.0   74.25  1920 2008 2052 2200  1080 1084 1089 1125 +hsync +vsync (33.8 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1920x1080"x0.0   74.25  1920 2558 2602 2750  1080 1084 1089 1125 +hsync +vsync (27.0 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1920x1080i"x0.0   74.25  1920 2008 2052 2200  1080 1084 1094 1125 interlace +hsync +vsync (33.8 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1280x720"x0.0   74.25  1280 1390 1430 1650  720 725 730 750 +hsync +vsync (45.0 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "720x480"x0.0   27.00  720 736 798 858  480 489 495 525 -hsync -vsync (31.5 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "640x480"x0.0   25.18  640 656 752 800  480 490 492 525 -hsync -vsync (31.5 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "800x600"x0.0   40.00  800 840 968 1056  600 601 605 628 +hsync +vsync (37.9 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1024x768"x0.0   65.00  1024 1048 1184 1344  768 771 777 806 -hsync -vsync (48.4 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1152x864"x60.0   81.62  1152 1216 1336 1520  864 865 868 895 -hsync +vsync (53.7 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1280x1024"x0.0  108.00  1280 1328 1440 1688  1024 1025 1028 1066 +hsync +vsync (64.0 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1600x900"x60.0  119.00  1600 1696 1864 2128  900 901 904 932 -hsync +vsync (55.9 kHz e)
+[  2427.839] (II) AMDGPU(0): Modeline "1280x800"x0.0   71.00  1280 1328 1360 1440  800 803 809 823 +hsync -vsync (49.3 kHz e)
+[  2427.839] (--) AMDGPU(0): HDMI max TMDS frequency 300000KHz

@@ -1,0 +1,619 @@
+ in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:64:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:64:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:66:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:66:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:67:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:69:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:6b:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:6c:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:6d:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:6f:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:6f:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:71:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:72:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:72:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:74:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:76:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:78:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:7a:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:7a:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:7a:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:7a:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:7b:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:7b:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:82:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:82:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:84:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:84:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:27:88:a2/00:00:00:00:00/e6 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd 25/00:00:77:08:3e/00:01:12:00:00/e0 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd 25/00:00:77:14:3e/00:01:12:00:00/e0 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:80:d7:c2:a6/00:00:00:00:00/e8 tag 0 cdb 0x0 data 65536 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:57:c4:a6/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:57:da:a6/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:57:db:a6/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:08:c7:d1:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 4096 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:08:bf:72:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 4096 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:40:e7:72:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 32768 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:a7:73:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:a7:74:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:a7:76:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:a7:78:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd c8/00:00:a7:78:a7/00:00:00:00:00/e8 tag 0 cdb 0x0 data 131072 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: port is slow to respond, please be patient (Status 0xd0)
+ata4: port failed to respond (30 secs, Status 0xd0)
+ata4: soft resetting port
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ATA: abnormal status 0xD0 on port 0x000000000001d007
+ata4.00: revalidation failed (errno=-2)
+ata4: failed to recover some devices, retrying in 5 secs
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+emerald-theme-m[2585]: segfault at 0000000000000000 rip 000000000040716e rsp 00007fff81972d90 error 4
+emerald-theme-m[4299]: segfault at 0000000000000000 rip 000000000040716e rsp 00007fff9cc13ce0 error 4
+emerald-theme-m[4300]: segfault at 0000000000000000 rip 000000000040716e rsp 00007ffffe08e520 error 4
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd 25/00:08:8f:66:76/00:00:10:00:00/e0 tag 0 cdb 0x0 data 4096 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA
+usb 1-6: USB disconnect, address 4
+ata4.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x2 frozen
+ata4.00: cmd 25/00:08:4f:00:00/00:00:19:00:00/e0 tag 0 cdb 0x0 data 4096 in
+         res 40/00:00:00:00:00/00:00:00:00:00/40 Emask 0x4 (timeout)
+ata4: soft resetting port
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ATA: abnormal status 0x7F on port 0x000000000001d007
+ata4.00: configured for UDMA/33
+ata4: EH complete
+SCSI device sdc: 625142448 512-byte hdwr sectors (320073 MB)
+sdc: Write Protect is off
+sdc: Mode Sense: 00 3a 00 00
+SCSI device sdc: write cache: enabled, read cache: enabled, doesn't support DPO or FUA

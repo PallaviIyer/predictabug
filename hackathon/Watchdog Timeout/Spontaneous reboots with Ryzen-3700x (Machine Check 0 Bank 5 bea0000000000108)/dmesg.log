@@ -1,0 +1,65 @@
+[ 3651.626595] perf: interrupt took too long (2531 > 2500), lowering kernel.perf_event_max_sample_rate to 79000
+[ 3835.792577] perf: interrupt took too long (3172 > 3163), lowering kernel.perf_event_max_sample_rate to 63000
+[ 4104.938215] perf: interrupt took too long (3983 > 3965), lowering kernel.perf_event_max_sample_rate to 50000
+[ 4461.660419] perf: interrupt took too long (4985 > 4978), lowering kernel.perf_event_max_sample_rate to 40000
+[ 6425.291354] [drm] REG_WAIT timeout 10us * 3000 tries - dce110_stream_encoder_dp_blank line:955
+[ 6425.291389] ------------[ cut here ]------------
+[ 6425.291468] WARNING: CPU: 13 PID: 2268 at drivers/gpu/drm/amd/amdgpu/../display/dc/dc_helper.c:526 generic_reg_wait.cold+0x26/0x2d [amdgpu]
+[ 6425.291468] Modules linked in: snd_seq_dummy snd_hrtimer lp parport nf_nat_tftp nft_objref nf_conntrack_tftp ipt_REJECT xt_conntrack xt_MASQUERADE xt_CHECKSUM nft_fib_inet nft_fib_ipv4 nft_fib_ipv6 nft_fib nft_reject_inet nf_reject_ipv4 nf_reject_ipv6 nft_reject nft_ct nft_chain_nat ip6table_nat ip6table_mangle ip6table_raw ip6table_security iptable_nat nf_nat nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 iptable_mangle iptable_raw iptable_security nf_tables ip6table_filter ip6_tables iptable_filter ip_tables rfcomm tun bridge stp llc libcrc32c ip_set nfnetlink cmac bnep sunrpc vfat fat uvcvideo videobuf2_vmalloc videobuf2_memops edac_mce_amd videobuf2_v4l2 kvm_amd videobuf2_common joydev videodev kvm iwlmvm snd_hda_codec_realtek snd_hda_codec_generic eeepc_wmi irqbypass asus_wmi ledtrig_audio sparse_keymap snd_hda_codec_hdmi snd_usb_audio btusb video snd_hda_intel btrtl wmi_bmof btbcm snd_intel_dspcfg mac80211 snd_usbmidi_lib btintel snd_hda_codec snd_rawmidi mxm_wmi pcspkr bluetooth mc
+[ 6425.291487]  cp210x snd_seq snd_hda_core libarc4 snd_hwdep snd_seq_device snd_pcm iwlwifi k10temp ecdh_generic sp5100_tco ecc i2c_piix4 snd_timer snd soundcore cfg80211 rfkill acpi_cpufreq dm_crypt amdgpu amd_iommu_v2 ccp gpu_sched ttm crct10dif_pclmul igb crc32_pclmul crc32c_intel drm_kms_helper ghash_clmulni_intel dca r8169 i2c_algo_bit drm nvme nvme_core wmi pinctrl_amd fuse [last unloaded: ip_tables]
+[ 6425.291498] CPU: 13 PID: 2268 Comm: Xorg Not tainted 5.7.6-201.fc32.x86_64 #1
+[ 6425.291499] Hardware name: System manufacturer System Product Name/ROG STRIX X570-E GAMING, BIOS 1409 05/12/2020
+[ 6425.291569] RIP: 0010:generic_reg_wait.cold+0x26/0x2d [amdgpu]
+[ 6425.291570] Code: 12 4f fd ff 44 8b 44 24 24 48 8b 4c 24 18 89 ee 48 c7 c7 c0 0a a3 c0 8b 54 24 20 e8 75 89 80 cf 83 7b 20 01 0f 84 9e 5f fd ff <0f> 0b e9 97 5f fd ff 48 c7 c7 9d 43 9e c0 e8 de a5 c3 cf e8 a5 05
+[ 6425.291571] RSP: 0018:ffff9abf420ab6b8 EFLAGS: 00010297
+[ 6425.291572] RAX: 0000000000000052 RBX: ffff8e6ec1dac6c0 RCX: 0000000000000000
+[ 6425.291572] RDX: ffff8e6eded67cc0 RSI: ffff8e6eded59cc8 RDI: ffff8e6eded59cc8
+[ 6425.291573] RBP: 000000000000000a R08: 000000000000061f R09: 0000000000000003
+[ 6425.291573] R10: 0000000000000000 R11: 0000000000000001 R12: 0000000000000000
+[ 6425.291574] R13: 0000000000010000 R14: 0000000000004fa4 R15: 0000000000000bb9
+[ 6425.291575] FS:  00007f0c2e683f00(0000) GS:ffff8e6eded40000(0000) knlGS:0000000000000000
+[ 6425.291575] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[ 6425.291576] CR2: 00007f24c03f7da0 CR3: 0000000fd0464000 CR4: 0000000000340ee0
+[ 6425.291576] Call Trace:
+[ 6425.291653]  dce110_stream_encoder_dp_blank+0xda/0x120 [amdgpu]
+[ 6425.291721]  core_link_disable_stream+0x65/0x1b0 [amdgpu]
+[ 6425.291786]  dce110_reset_hw_ctx_wrap+0xbe/0x240 [amdgpu]
+[ 6425.291847]  ? generic_reg_get4+0x30/0x80 [amdgpu]
+[ 6425.291907]  dce110_apply_ctx_to_hw+0x3f/0x530 [amdgpu]
+[ 6425.291968]  dc_commit_state+0x2f7/0x930 [amdgpu]
+[ 6425.291982]  ? drm_calc_timestamping_constants+0xe1/0x150 [drm]
+[ 6425.292047]  amdgpu_dm_atomic_commit_tail+0x33c/0x2220 [amdgpu]
+[ 6425.292050]  ? kfree+0x1bb/0x200
+[ 6425.292113]  ? dce110_timing_generator_get_position+0x55/0x60 [amdgpu]
+[ 6425.292165]  ? dce110_timing_generator_get_crtc_scanoutpos+0x5d/0x80 [amdgpu]
+[ 6425.292209]  ? dm_read_reg_func+0x39/0xb0 [amdgpu]
+[ 6425.292253]  ? dce110_timing_generator_get_position+0x55/0x60 [amdgpu]
+[ 6425.292296]  ? dce110_timing_generator_get_crtc_scanoutpos+0x5d/0x80 [amdgpu]
+[ 6425.292338]  ? dc_stream_get_scanoutpos+0x5f/0x70 [amdgpu]
+[ 6425.292387]  ? dm_crtc_get_scanoutpos+0x56/0xa0 [amdgpu]
+[ 6425.292441]  ? dm_plane_helper_prepare_fb+0x199/0x230 [amdgpu]
+[ 6425.292444]  ? _cond_resched+0x16/0x40
+[ 6425.292444]  ? _cond_resched+0x16/0x40
+[ 6425.292445]  ? __wait_for_common+0x2b/0x130
+[ 6425.292452]  commit_tail+0x94/0x130 [drm_kms_helper]
+[ 6425.292457]  drm_atomic_helper_commit+0x113/0x140 [drm_kms_helper]
+[ 6425.292461]  drm_atomic_helper_set_config+0x70/0xb0 [drm_kms_helper]
+[ 6425.292469]  drm_mode_setcrtc+0x1cf/0x6c0 [drm]
+[ 6425.292477]  ? drm_mode_getcrtc+0x180/0x180 [drm]
+[ 6425.292485]  drm_ioctl_kernel+0x86/0xd0 [drm]
+[ 6425.292494]  drm_ioctl+0x206/0x390 [drm]
+[ 6425.292502]  ? drm_mode_getcrtc+0x180/0x180 [drm]
+[ 6425.292538]  amdgpu_drm_ioctl+0x49/0x80 [amdgpu]
+[ 6425.292540]  ksys_ioctl+0x82/0xc0
+[ 6425.292542]  __x64_sys_ioctl+0x16/0x20
+[ 6425.292543]  do_syscall_64+0x5b/0xf0
+[ 6425.292545]  entry_SYSCALL_64_after_hwframe+0x44/0xa9
+[ 6425.292546] RIP: 0033:0x7f0c2eb0c47b
+[ 6425.292547] Code: 0f 1e fa 48 8b 05 1d aa 0c 00 64 c7 00 26 00 00 00 48 c7 c0 ff ff ff ff c3 66 0f 1f 44 00 00 f3 0f 1e fa b8 10 00 00 00 0f 05 <48> 3d 01 f0 ff ff 73 01 c3 48 8b 0d ed a9 0c 00 f7 d8 64 89 01 48
+[ 6425.292548] RSP: 002b:00007ffe73dfbb88 EFLAGS: 00000246 ORIG_RAX: 0000000000000010
+[ 6425.292549] RAX: ffffffffffffffda RBX: 00007ffe73dfbbc0 RCX: 00007f0c2eb0c47b
+[ 6425.292549] RDX: 00007ffe73dfbbc0 RSI: 00000000c06864a2 RDI: 0000000000000010
+[ 6425.292549] RBP: 00000000c06864a2 R08: 0000000000000000 R09: 000055fe4df8e0b0
+[ 6425.292550] R10: 0000000000000000 R11: 0000000000000246 R12: 000055fe4df82190
+[ 6425.292550] R13: 0000000000000010 R14: 000055fe4de0e6b0 R15: 0000000000000001
+[ 6425.292551] ---[ end trace 28ca4280c1b319df ]---

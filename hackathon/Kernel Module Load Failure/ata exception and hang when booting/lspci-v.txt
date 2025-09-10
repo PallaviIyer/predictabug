@@ -1,0 +1,180 @@
+00:00.0 Host bridge: Intel Corporation Mobile 915GM/PM/GMS/910GML Express Processor to DRAM Controller (rev 03)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, fast devsel, latency 0
+	Capabilities: <access denied>
+	Kernel modules: intel-agp
+
+00:01.0 PCI bridge: Intel Corporation Mobile 915GM/PM Express PCI Express Root Port (rev 03)
+	Flags: bus master, fast devsel, latency 0
+	Bus: primary=00, secondary=01, subordinate=01, sec-latency=0
+	I/O behind bridge: 00002000-00002fff
+	Memory behind bridge: c8100000-c81fffff
+	Prefetchable memory behind bridge: d0000000-d7ffffff
+	Capabilities: <access denied>
+	Kernel driver in use: pcieport-driver
+	Kernel modules: shpchp
+
+00:1b.0 Audio device: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) High Definition Audio Controller (rev 04)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, fast devsel, latency 0, IRQ 16
+	Memory at c8000000 (64-bit, non-prefetchable) [size=16K]
+	Capabilities: <access denied>
+	Kernel driver in use: HDA Intel
+	Kernel modules: snd-hda-intel
+
+00:1c.0 PCI bridge: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) PCI Express Port 1 (rev 04)
+	Flags: bus master, fast devsel, latency 0
+	Bus: primary=00, secondary=09, subordinate=09, sec-latency=0
+	Capabilities: <access denied>
+	Kernel driver in use: pcieport-driver
+	Kernel modules: shpchp
+
+00:1c.1 PCI bridge: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) PCI Express Port 2 (rev 04)
+	Flags: bus master, fast devsel, latency 0
+	Bus: primary=00, secondary=0a, subordinate=0a, sec-latency=0
+	Capabilities: <access denied>
+	Kernel driver in use: pcieport-driver
+	Kernel modules: shpchp
+
+00:1c.2 PCI bridge: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) PCI Express Port 3 (rev 04)
+	Flags: bus master, fast devsel, latency 0
+	Bus: primary=00, secondary=02, subordinate=04, sec-latency=0
+	Capabilities: <access denied>
+	Kernel driver in use: pcieport-driver
+	Kernel modules: shpchp
+
+00:1d.0 USB Controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB UHCI #1 (rev 04)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, medium devsel, latency 0, IRQ 23
+	I/O ports at 1800 [size=32]
+	Kernel driver in use: uhci_hcd
+
+00:1d.1 USB Controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB UHCI #2 (rev 04)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, medium devsel, latency 0, IRQ 19
+	I/O ports at 1820 [size=32]
+	Kernel driver in use: uhci_hcd
+
+00:1d.2 USB Controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB UHCI #3 (rev 04)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, medium devsel, latency 0, IRQ 18
+	I/O ports at 1840 [size=32]
+	Kernel driver in use: uhci_hcd
+
+00:1d.3 USB Controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB UHCI #4 (rev 04)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, medium devsel, latency 0, IRQ 16
+	I/O ports at 1860 [size=32]
+	Kernel driver in use: uhci_hcd
+
+00:1d.7 USB Controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB2 EHCI Controller (rev 04) (prog-if 20)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, medium devsel, latency 0, IRQ 23
+	Memory at c8004000 (32-bit, non-prefetchable) [size=1K]
+	Capabilities: <access denied>
+	Kernel driver in use: ehci_hcd
+
+00:1e.0 PCI bridge: Intel Corporation 82801 Mobile PCI Bridge (rev d4) (prog-if 01)
+	Flags: bus master, fast devsel, latency 0
+	Bus: primary=00, secondary=06, subordinate=08, sec-latency=32
+	I/O behind bridge: 00003000-00003fff
+	Memory behind bridge: c8200000-c82fffff
+	Prefetchable memory behind bridge: 0000000040000000-0000000043ffffff
+	Capabilities: <access denied>
+
+00:1f.0 ISA bridge: Intel Corporation 82801FBM (ICH6M) LPC Interface Bridge (rev 04)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, medium devsel, latency 0
+	Kernel modules: iTCO_wdt, intel-rng
+
+00:1f.2 IDE interface: Intel Corporation 82801FBM (ICH6M) SATA Controller (rev 04) (prog-if 80 [Master])
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, 66MHz, medium devsel, latency 0, IRQ 19
+	I/O ports at 01f0 [size=8]
+	I/O ports at 03f4 [size=1]
+	I/O ports at 0170 [size=8]
+	I/O ports at 0374 [size=1]
+	I/O ports at 18a0 [size=16]
+	Capabilities: <access denied>
+	Kernel driver in use: ata_piix
+
+00:1f.3 SMBus: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) SMBus Controller (rev 04)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: medium devsel, IRQ 11
+	I/O ports at 18e0 [size=32]
+	Kernel modules: i2c-i801
+
+01:00.0 VGA compatible controller: ATI Technologies Inc Radeon Mobility X700 (PCIE)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, fast devsel, latency 0, IRQ 16
+	Memory at d0000000 (32-bit, prefetchable) [size=128M]
+	I/O ports at 2000 [size=256]
+	Memory at c8100000 (32-bit, non-prefetchable) [size=64K]
+	[virtual] Expansion ROM at c8120000 [disabled] [size=128K]
+	Capabilities: <access denied>
+	Kernel driver in use: radeon
+	Kernel modules: radeon
+
+06:03.0 Network controller: Intel Corporation PRO/Wireless 2915ABG [Calexico2] Network Connection (rev 05)
+	Subsystem: Intel Corporation Device 1001
+	Flags: bus master, medium devsel, latency 32, IRQ 17
+	Memory at c8214000 (32-bit, non-prefetchable) [size=4K]
+	Capabilities: <access denied>
+	Kernel driver in use: ipw2200
+	Kernel modules: ipw2200
+
+06:06.0 Ethernet controller: Broadcom Corporation NetXtreme BCM5788 Gigabit Ethernet (rev 03)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, 66MHz, medium devsel, latency 32, IRQ 16
+	Memory at c8200000 (32-bit, non-prefetchable) [size=64K]
+	Expansion ROM at <ignored> [disabled]
+	Capabilities: <access denied>
+	Kernel driver in use: tg3
+	Kernel modules: tg3
+
+06:07.0 FireWire (IEEE 1394): Texas Instruments TSB43AB21 IEEE-1394a-2000 Controller (PHY/Link) (prog-if 10)
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, medium devsel, latency 32, IRQ 19
+	Memory at c8215000 (32-bit, non-prefetchable) [size=2K]
+	Memory at c8210000 (32-bit, non-prefetchable) [size=16K]
+	Capabilities: <access denied>
+	Kernel driver in use: ohci1394
+	Kernel modules: firewire-ohci, ohci1394
+
+06:09.0 CardBus bridge: O2 Micro, Inc. OZ711M3/MC3 4-in-1 MemoryCardBus Controller
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, slow devsel, latency 64, IRQ 18
+	Memory at c8216000 (32-bit, non-prefetchable) [size=4K]
+	Bus: primary=06, secondary=07, subordinate=08, sec-latency=176
+	Memory window 0: 40000000-43fff000 (prefetchable)
+	Memory window 1: 44000000-47fff000
+	I/O window 0: 00003000-000030ff
+	I/O window 1: 00003400-000034ff
+	16-bit legacy interface ports at 0001
+	Kernel modules: yenta_socket
+
+06:09.1 CardBus bridge: O2 Micro, Inc. OZ711M3/MC3 4-in-1 MemoryCardBus Controller
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: bus master, slow devsel, latency 33, IRQ 10
+	Memory at c8217000 (32-bit, non-prefetchable) [size=4K]
+	Bus: primary=06, secondary=08, subordinate=08, sec-latency=36
+	I/O window 1: 00000000-00000003
+	16-bit legacy interface ports at 0001
+	Kernel modules: yenta_socket
+
+06:09.2 System peripheral: O2 Micro, Inc. OZ711Mx 4-in-1 MemoryCardBus Accelerator
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: slow devsel, IRQ 11
+	Memory at c8218000 (32-bit, non-prefetchable) [size=4K]
+	Capabilities: <access denied>
+
+06:09.3 CardBus bridge: O2 Micro, Inc. OZ711M3/MC3 4-in-1 MemoryCardBus Controller
+	Subsystem: Acer Incorporated [ALI] Device 0070
+	Flags: stepping, slow devsel
+	Memory at c8219000 (32-bit, non-prefetchable) [disabled] [size=4K]
+	Bus: primary=00, secondary=00, subordinate=00, sec-latency=0
+	I/O window 0: 00000000-00000003 [disabled]
+	I/O window 1: 00000000-00000003 [disabled]
+	16-bit legacy interface ports at 0001
+	Kernel modules: yenta_socket
+

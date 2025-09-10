@@ -1,0 +1,80 @@
+[  545.??????]  irqfd_resampler_ack+0x32/0x90 [kvm]
+[  545.??????]  kvm_notify_acked_irq+0x61/0xf0 [kvm]
+[  545.??????]  kvm_ioapic_update_eoi_one.isra.0+0x3b/0x150 [kvm]
+[  545.??????]  ioapic_set_irq+0x1fc/0x220 [kvm]
+[  545.??????]  kvm_ioapic_set_irq+0x62/0x90 [kvm]
+[  545.??????]  kvm_set_irq+0xc8/0x180 [kvm]
+[  545.??????]  ? kvm_hv_set_sint+0x20/0x20 [kvm]
+[  545.??????]  ? kvm_set_ioapic_irq+0x20/0x20 [kvm]
+[  545.??????]  irqfd_resampler_ack+0x32/0x90 [kvm]
+[  545.??????]  kvm_notify_acked_irq+0x61/0xf0 [kvm]
+[  545.??????]  kvm_ioapic_update_eoi_one.isra.0+0x3b/0x150 [kvm]
+[  545.??????]  ioapic_set_irq+0x1fc/0x220 [kvm]
+[  545.??????]  kvm_ioapic_set_irq+0x62/0x90 [kvm]
+[  545.??????]  kvm_set_irq+0xc8/0x180 [kvm]
+[  545.??????]  ? kvm_hv_set_sint+0x20/0x20 [kvm]
+[  545.??????]  ? kvm_set_ioapic_irq+0x20/0x20 [kvm]
+[  545.??????]  irqfd_resampler_ack+0x32/0x90 [kvm]
+[  545.??????]  kvm_notify_acked_irq+0x61/0xf0 [kvm]
+[  545.??????]  kvm_ioapic_update_eoi_one.isra.0+0x3b/0x150 [kvm]
+[  545.??????]  ioapic_set_irq+0x1fc/0x220 [kvm]
+[  545.??????]  kvm_ioapic_set_irq+0x62/0x90 [kvm]
+[  545.??????]  kvm_set_irq+0xc8/0x180 [kvm]
+[  545.??????]  ? kvm_hv_set_sint+0x20/0x20 [kvm]
+[  545.??????]  ? kvm_set_ioapic_irq+0x20/0x20 [kvm]
+[  545.??????]  irqfd_resampler_ack+0x32/0x90 [kvm]
+[  545.??????]  kvm_notify_acked_irq+0x61/0xf0 [kvm]
+[  545.??????]  kvm_ioapic_update_eoi_one.isra.0+0x3b/0x150 [kvm]
+[  545.??????]  ioapic_set_irq+0x1fc/0x220 [kvm]
+[  545.??????]  kvm_ioapic_set_irq+0x62/0x90 [kvm]
+[  545.??????]  kvm_set_irq+0xc8/0x180 [kvm]
+[  545.??????]  ? kvm_hv_set_sint+0x20/0x20 [kvm]
+[  545.??????]  ? kvm_set_ioapic_irq+0x20/0x20 [kvm]
+[  545.??????]  irqfd_resampler_ack+0x32/0x90 [kvm]
+[  545.??????]  kvm_notify_acked_irq+0x61/0xf0 [kvm]
+[  545.??????]  kvm_ioapic_update_eoi_one.isra.0+0x3b/0x150 [kvm]
+[  545.??????]  ioapic_set_irq+0x1fc/0x220 [kvm]
+[  545.??????]  kvm_ioapic_set_irq+0x62/0x90 [kvm]
+[  545.??????]  kvm_set_irq+0xc8/0x180 [kvm]
+[  545.??????]  ? kvm_hv_set_sint+0x20/0x20 [kvm]
+[  545.??????]  ? kvm_set_ioapic_irq+0x20/0x20 [kvm]
+[  545.??????]  irqfd_resampler_ack+0x32/0x90 [kvm]
+[  545.??????]  kvm_notify_acked_irq+0x61/0xf0 [kvm]
+[  545.??????]  kvm_ioapic_update_eoi_one.isra.0+0x3b/0x150 [kvm]
+[  545.??????]  ioapic_set_irq+0x1fc/0x220 [kvm]
+[  545.??????]  kvm_ioapic_set_irq+0x62/0x90 [kvm]
+[  545.??????]  kvm_set_irq+0xc8/0x180 [kvm]
+[  545.??????]  ? kvm_hv_set_sint+0x20/0x20 [kvm]
+[  545.??????]  ? kvm_set_ioapic_irq+0x20/0x20 [kvm]
+[  545.??????]  kvm_vm_ioctl_irq_line+0x23/0x30 [kvm]
+[  545.??????]  kvm_vm_ioctl+0x28a/0xc10 [kvm]
+[  545.??????]  ksys_ioctl+0x87/0xc0
+[  545.??????]  __x64_sys_ioctl+0x16/0x20
+[  545.??????]  do_syscall_64+0x4e/0x150
+[  545.??????]  entry_SYSCALL_64_after_hwframe+0x44/0xa9
+[  545.??????] RIP: 0033:0x7f990c1642eb
+[  545.??????] Code: 0f 1e fa 48 8b 05 a5 8b 0c 00 64 c7 00 26 00 00 00 48 c7 c0 ff ff ff ff c3 66 0f 1f 44 00 00 f3 0f 1e fa b8 10 00 00 00 0f 05 <48> 3d 01 f0 ff ff 73 01 c3 48 8b 0d 75 8b 0c 00 f7 d8 64 89 01 48
+[  545.??????] RSP: 002b:00007f9908979c08 EFLAGS: 00000246 ORIG_RAX: 0000000000000010
+[  545.??????] RAX: ffffffffffffffda RBX: 00000000c008ae67 RCX: 00007f990c1642eb
+[  545.??????] RDX: 00007f9908979ca0 RSI: ffffffffc008ae67 RDI: 0000000000000011
+[  545.??????] RBP: 00007f990a9fc800 R08: 0000000000000000 R09: 000000000000002c
+[  545.??????] R10: 0000000000000001 R11: 0000000000000246 R12: 00007f9908979ca0
+[  545.??????] R13: 00000000000000c8 R14: 0000000000000004 R15: 00007f9501850d40
+[  545.??????] Modules linked in: macvtap tap macvlan wireguard(E) ip6_udp_tunnel udp_tunnel ipt_REJECT nf_reject_ipv4 nct6775 xt_tcpudp msr hwmon_vid iptable_filter nls_iso8859_1 nls_cp437 intel_rapl_msr iTCO_wdt iTCO_vendor_support intel_rapl_common intel_wmi_thunderbolt mxm_wmi x86_pkg_temp_thermal intel_powerclamp coretemp kvm_intel kvm intel_cstate intel_uncore raid10 intel_rapl_perf pcskr snd_ctxfi alx i2c_i801 lpc_ich mdio amdgpu uvcvideo videobuf2_vmalloc videobuf2_memops videobuf2_v4l2 videobuf2_common snd_usb_audio videodev snd_usbmidi_lib snd_hda_codec_realtek snd_rawmidi snd_seq_device snd_hda_codec_generic mc md_mod ledtrig_audio snd_hda_codec_hdmi joydev mousedev input_leds snd_hda_intel snd_intel_dspcfg snd_hda_codec snd_hda_core snd_hwdep snd_pcm gpu_sched snd_timer snd mei_me e1000e soundcore meiwmi evdev mac_hid ip_tables x_tables dm_crypt hid_lg_g15 hid_logitech ff_memless hid_steam hid_generic usbhid hid dm_mod crct10dif_pclmul crc32_pclmul ghash_clmulni_intel
+[  545.??????] aesni_intel crypto_simd cryptd glue_helper xhci_pci ehci_pci ehci_hcd xhci_hcd radeon i2c_algo_bit drm_kms_helper syscopyarea sysfillrect sysimgblt fb_sys-fops cec ttm drm agpgart vfio_pci irqbypass vfio_virqfd vfio_iommu_type1 vfio ext4 crc32c_generic crc32c_intel crc16 mbcache jbd2 vfat fat
+[  545.??????] ---[ end trace 1e45c808e45db214 ]---
+[  545.??????] RIP:0010:__srcu_read_lock+0x21/0x30
+[  545.??????] Code: cc cc cc cc cc cc cc cc cc 0f 1f 44 00 00 8b 87 40 08 00 00 48 8b 97 68 08 00 00 41 89 c0 83 e0 01 64 48 ff 04 c2 <f0> 83 44 24 fc 00 44 89 c0 c3 0f 1f 44 00 00 0f 1f 44 00 00 f0 83
+[  545.??????] RSP: 0018:ffffb061c119c000 EFLAGS: 00010206
+[  545.??????] RAX: 0000000000000001 RBX: 0000000000000001 RCX: 0000000000000000
+[  545.??????] RDX: 000038a6bf8281c0 RSI: 0000000000000002 RDI: ffffb061c11970b8
+[  545.??????] RBP: 0000000000000002 R08: 0000000000000001 R09: ffff97baf7f72400
+[  545.??????] R10: 0000000000000000 R11: 0000000000000000 R12: ffffb061c118d000
+[  545.??????] R13: ffff97baf347b1b0 R14: ffffb061c11970b8 R15: 000000000000000b
+[  545.??????] FS:  00007f990897c700(0000) GS:ffff97baffa80000(0000) knlGS:0000000000000000
+[  545.??????] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  545.??????] CR2: ffffb061c119bff8 CR3: 0000000879578002 CR4: 00000000001626e0
+[  545.??????] note: CPU 0/KVM[2479] exited with preempt_count 1
+[  545.??????] Kernel panic - not syncing: corrupted stack end detected inside scheduler
+[  545.??????] Kernel Offset: 0x24c00000 from 0xffffffff81000000 (reloacation range: 0xffffffff80000000-0xffffffffbfffffff)
+[  545.??????] ---[ end Kernel panic - not syncing: corrupted stack end detected inside scheduler ]---

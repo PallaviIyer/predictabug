@@ -1,0 +1,3393 @@
+Filesystem volume name:   floppy
+Last mounted on:          /media/floppy
+Filesystem UUID:          d3669d22-fb5e-40bb-8fca-8ce58a6f0081
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      has_journal ext_attr resize_inode dir_index filetype needs_recovery extent 64bit flex_bg sparse_super large_file huge_file uninit_bg dir_nlink extra_isize
+Filesystem flags:         signed_directory_hash 
+Default mount options:    user_xattr acl
+Filesystem state:         clean with errors
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              15104
+Block count:              15433974
+Reserved block count:     0
+Free blocks:              10790853
+Free inodes:              14580
+First block:              0
+Block size:               4096
+Fragment size:            4096
+Group descriptor size:    64
+Reserved GDT blocks:      1024
+Blocks per group:         32768
+Fragments per group:      32768
+Inodes per group:         32
+Inode blocks per group:   2
+Flex block group size:    16
+Filesystem created:       Sat Nov 10 01:42:00 2018
+Last mount time:          Mon Nov 26 12:44:39 2018
+Last write time:          Mon Nov 26 12:47:47 2018
+Mount count:              20
+Maximum mount count:      -1
+Last checked:             Sat Nov 10 01:42:00 2018
+Check interval:           0 (<none>)
+Lifetime writes:          96 GB
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:	          256
+Required extra isize:     32
+Desired extra isize:      32
+Journal inode:            8
+Default directory hash:   half_md4
+Directory Hash Seed:      1b307281-1309-4f79-9099-54edcb2862b4
+Journal backup:           inode blocks
+FS Error count:           74
+First error time:         Mon Nov 26 12:47:47 2018
+First error function:     ext4_wait_block_bitmap
+First error line #:       511
+First error inode #:      0
+First error block #:      0
+Last error time:          Mon Nov 26 12:48:03 2018
+Last error function:      ext4_remount
+Last error line #:        5188
+Last error inode #:       0
+Last error block #:       0
+Journal features:         journal_incompat_revoke journal_64bit
+Journal size:             256M
+Journal length:           65536
+Journal sequence:         0x00000330
+Journal start:            1
+Journal errno:            -5
+
+
+Groupe 0 : (Blocs 0-32767) csum 0xdf8a [ITABLE_ZEROED]
+ superbloc Primaire à 0, Descripteurs de groupes à 1-8
+  Blocs réservés GDT à 9-1032
+ Bitmap de blocs à 1033 (+1033)
+  Bitmap d'i-noeuds à 1049 (+1049)
+ Table d'i-noeuds à 1065-1066 (+1065)
+  31664 blocs libres, 17 i-noeuds libres, 3 répertoires, 17 i-noeuds non utilisés
+ Blocs libres : 1104-32767
+ I-noeuds libres : 16-32
+Groupe 1 : (Blocs 32768-65535) csum 0xb42d [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 32768, Descripteurs de groupes à 32769-32776
+  Blocs réservés GDT à 32777-33800
+ Bitmap de blocs à 1034 (bg #0 + 1034)
+  Bitmap d'i-noeuds à 1050 (bg #0 + 1050)
+ Table d'i-noeuds à 1067-1068 (bg #0 + 1067)
+  11192 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 33802-33803, 33808-33823, 33854-34911, 34940-45055
+ I-noeuds libres : 33-64
+Groupe 2 : (Blocs 65536-98303) csum 0x673b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1035 (bg #0 + 1035)
+  Bitmap d'i-noeuds à 1051 (bg #0 + 1051)
+ Table d'i-noeuds à 1069-1070 (bg #0 + 1069)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 65-96
+Groupe 3 : (Blocs 98304-131071) csum 0x301e [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 98304, Descripteurs de groupes à 98305-98312
+  Blocs réservés GDT à 98313-99336
+ Bitmap de blocs à 1036 (bg #0 + 1036)
+  Bitmap d'i-noeuds à 1052 (bg #0 + 1052)
+ Table d'i-noeuds à 1071-1072 (bg #0 + 1071)
+  3063 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 99337-100351, 120832-122879
+ I-noeuds libres : 97-128
+Groupe 4 : (Blocs 131072-163839) csum 0x6d30 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1037 (bg #0 + 1037)
+  Bitmap d'i-noeuds à 1053 (bg #0 + 1053)
+ Table d'i-noeuds à 1073-1074 (bg #0 + 1073)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 129-160
+Groupe 5 : (Blocs 163840-196607) csum 0x1771 [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 163840, Descripteurs de groupes à 163841-163848
+  Blocs réservés GDT à 163849-164872
+ Bitmap de blocs à 1038 (bg #0 + 1038)
+  Bitmap d'i-noeuds à 1054 (bg #0 + 1054)
+ Table d'i-noeuds à 1075-1076 (bg #0 + 1075)
+  1015 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 164873-165887
+ I-noeuds libres : 161-192
+Groupe 6 : (Blocs 196608-229375) csum 0xcd00 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1039 (bg #0 + 1039)
+  Bitmap d'i-noeuds à 1055 (bg #0 + 1055)
+ Table d'i-noeuds à 1077-1078 (bg #0 + 1077)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 193-224
+Groupe 7 : (Blocs 229376-262143) csum 0xeb0b [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 229376, Descripteurs de groupes à 229377-229384
+  Blocs réservés GDT à 229385-230408
+ Bitmap de blocs à 1040 (bg #0 + 1040)
+  Bitmap d'i-noeuds à 1056 (bg #0 + 1056)
+ Table d'i-noeuds à 1079-1080 (bg #0 + 1079)
+  1015 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 230409-231423
+ I-noeuds libres : 225-256
+Groupe 8 : (Blocs 262144-294911) csum 0x9796 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1041 (bg #0 + 1041)
+  Bitmap d'i-noeuds à 1057 (bg #0 + 1057)
+ Table d'i-noeuds à 1081-1082 (bg #0 + 1081)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 257-288
+Groupe 9 : (Blocs 294912-327679) csum 0xedd7 [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 294912, Descripteurs de groupes à 294913-294920
+  Blocs réservés GDT à 294921-295944
+ Bitmap de blocs à 1042 (bg #0 + 1042)
+  Bitmap d'i-noeuds à 1058 (bg #0 + 1058)
+ Table d'i-noeuds à 1083-1084 (bg #0 + 1083)
+  1015 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 295945-296959
+ I-noeuds libres : 289-320
+Groupe 10 : (Blocs 327680-360447) csum 0x37a6 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1043 (bg #0 + 1043)
+  Bitmap d'i-noeuds à 1059 (bg #0 + 1059)
+ Table d'i-noeuds à 1085-1086 (bg #0 + 1085)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 321-352
+Groupe 11 : (Blocs 360448-393215) csum 0xc1b7 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1044 (bg #0 + 1044)
+  Bitmap d'i-noeuds à 1060 (bg #0 + 1060)
+ Table d'i-noeuds à 1087-1088 (bg #0 + 1087)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 353-384
+Groupe 12 : (Blocs 393216-425983) csum 0x0078 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1045 (bg #0 + 1045)
+  Bitmap d'i-noeuds à 1061 (bg #0 + 1061)
+ Table d'i-noeuds à 1089-1090 (bg #0 + 1089)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 385-416
+Groupe 13 : (Blocs 425984-458751) csum 0x3267 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1046 (bg #0 + 1046)
+  Bitmap d'i-noeuds à 1062 (bg #0 + 1062)
+ Table d'i-noeuds à 1091-1092 (bg #0 + 1091)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 417-448
+Groupe 14 : (Blocs 458752-491519) csum 0xa048 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1047 (bg #0 + 1047)
+  Bitmap d'i-noeuds à 1063 (bg #0 + 1063)
+ Table d'i-noeuds à 1093-1094 (bg #0 + 1093)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 449-480
+Groupe 15 : (Blocs 491520-524287) csum 0x9e46 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048 (bg #0 + 1048)
+  Bitmap d'i-noeuds à 1064 (bg #0 + 1064)
+ Table d'i-noeuds à 1095-1096 (bg #0 + 1095)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 481-512
+Groupe 16 : (Blocs 524288-557055) csum 0xc64c [ITABLE_ZEROED]
+ Bitmap de blocs à 524288 (+0)
+  Bitmap d'i-noeuds à 524304 (+16)
+ Table d'i-noeuds à 524320-524321 (+32)
+  32701 blocs libres, 22 i-noeuds libres, 3 répertoires, 22 i-noeuds non utilisés
+ Blocs libres : 524355-557055
+ I-noeuds libres : 523-544
+Groupe 17 : (Blocs 557056-589823) csum 0x1a63 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524289 (bg #16 + 1)
+  Bitmap d'i-noeuds à 524305 (bg #16 + 17)
+ Table d'i-noeuds à 524322-524323 (bg #16 + 34)
+  2043 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 557062-559103
+ I-noeuds libres : 545-576
+Groupe 18 : (Blocs 589824-622591) csum 0x4e7c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524290 (bg #16 + 2)
+  Bitmap d'i-noeuds à 524306 (bg #16 + 18)
+ Table d'i-noeuds à 524324-524325 (bg #16 + 36)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 577-608
+Groupe 19 : (Blocs 622592-655359) csum 0x1e64 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524291 (bg #16 + 3)
+  Bitmap d'i-noeuds à 524307 (bg #16 + 19)
+ Table d'i-noeuds à 524326-524327 (bg #16 + 38)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 609-640
+Groupe 20 : (Blocs 655360-688127) csum 0xa998 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524292 (bg #16 + 4)
+  Bitmap d'i-noeuds à 524308 (bg #16 + 20)
+ Table d'i-noeuds à 524328-524329 (bg #16 + 40)
+  513 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 677375-677887
+ I-noeuds libres : 641-672
+Groupe 21 : (Blocs 688128-720895) csum 0xbe37 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524293 (bg #16 + 5)
+  Bitmap d'i-noeuds à 524309 (bg #16 + 21)
+ Table d'i-noeuds à 524330-524331 (bg #16 + 42)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 673-704
+Groupe 22 : (Blocs 720896-753663) csum 0x4e1f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524294 (bg #16 + 6)
+  Bitmap d'i-noeuds à 524310 (bg #16 + 22)
+ Table d'i-noeuds à 524332-524333 (bg #16 + 44)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 705-736
+Groupe 23 : (Blocs 753664-786431) csum 0x1e07 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524295 (bg #16 + 7)
+  Bitmap d'i-noeuds à 524311 (bg #16 + 23)
+ Table d'i-noeuds à 524334-524335 (bg #16 + 46)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 737-768
+Groupe 24 : (Blocs 786432-819199) csum 0xee8a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524296 (bg #16 + 8)
+  Bitmap d'i-noeuds à 524312 (bg #16 + 24)
+ Table d'i-noeuds à 524336-524337 (bg #16 + 48)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 769-800
+Groupe 25 : (Blocs 819200-851967) csum 0xf6cc [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 819200, Descripteurs de groupes à 819201-819208
+  Blocs réservés GDT à 819209-820232
+ Bitmap de blocs à 524297 (bg #16 + 9)
+  Bitmap d'i-noeuds à 524313 (bg #16 + 25)
+ Table d'i-noeuds à 524338-524339 (bg #16 + 50)
+  1015 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 820233-821247
+ I-noeuds libres : 801-832
+Groupe 26 : (Blocs 851968-884735) csum 0x4eba [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524298 (bg #16 + 10)
+  Bitmap d'i-noeuds à 524314 (bg #16 + 26)
+ Table d'i-noeuds à 524340-524341 (bg #16 + 52)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 833-864
+Groupe 27 : (Blocs 884736-917503) csum 0x56fc [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 884736, Descripteurs de groupes à 884737-884744
+  Blocs réservés GDT à 884745-885768
+ Bitmap de blocs à 524299 (bg #16 + 11)
+  Bitmap d'i-noeuds à 524315 (bg #16 + 27)
+ Table d'i-noeuds à 524342-524343 (bg #16 + 54)
+  1015 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 885769-886783
+ I-noeuds libres : 865-896
+Groupe 28 : (Blocs 917504-950271) csum 0xeee9 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524300 (bg #16 + 12)
+  Bitmap d'i-noeuds à 524316 (bg #16 + 28)
+ Table d'i-noeuds à 524344-524345 (bg #16 + 56)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 897-928
+Groupe 29 : (Blocs 950272-983039) csum 0xa730 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524301 (bg #16 + 13)
+  Bitmap d'i-noeuds à 524317 (bg #16 + 29)
+ Table d'i-noeuds à 524346-524347 (bg #16 + 58)
+  1181 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 970799-971263, 972084-972799
+ I-noeuds libres : 929-960
+Groupe 30 : (Blocs 983040-1015807) csum 0x24d2 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524302 (bg #16 + 14)
+  Bitmap d'i-noeuds à 524318 (bg #16 + 30)
+ Table d'i-noeuds à 524348-524349 (bg #16 + 60)
+  835 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1010877-1011711
+ I-noeuds libres : 961-992
+Groupe 31 : (Blocs 1015808-1048575) csum 0x1ec1 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 524303 (bg #16 + 15)
+  Bitmap d'i-noeuds à 524319 (bg #16 + 31)
+ Table d'i-noeuds à 524350-524351 (bg #16 + 62)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 993-1024
+Groupe 32 : (Blocs 1048576-1081343) csum 0xfe3a [ITABLE_ZEROED]
+ Bitmap de blocs à 1048576 (+0)
+  Bitmap d'i-noeuds à 1048592 (+16)
+ Table d'i-noeuds à 1048608-1048609 (+32)
+  32701 blocs libres, 28 i-noeuds libres, 3 répertoires, 28 i-noeuds non utilisés
+ Blocs libres : 1048643-1081343
+ I-noeuds libres : 1029-1056
+Groupe 33 : (Blocs 1081344-1114111) csum 0x9618 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048577 (bg #32 + 1)
+  Bitmap d'i-noeuds à 1048593 (bg #32 + 17)
+ Table d'i-noeuds à 1048610-1048611 (bg #32 + 34)
+  2047 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1081345-1083391
+ I-noeuds libres : 1057-1088
+Groupe 34 : (Blocs 1114112-1146879) csum 0x75b2 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048578 (bg #32 + 2)
+  Bitmap d'i-noeuds à 1048594 (bg #32 + 18)
+ Table d'i-noeuds à 1048612-1048613 (bg #32 + 36)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1089-1120
+Groupe 35 : (Blocs 1146880-1179647) csum 0x25aa [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048579 (bg #32 + 3)
+  Bitmap d'i-noeuds à 1048595 (bg #32 + 19)
+ Table d'i-noeuds à 1048614-1048615 (bg #32 + 38)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1121-1152
+Groupe 36 : (Blocs 1179648-1212415) csum 0xd5e1 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048580 (bg #32 + 4)
+  Bitmap d'i-noeuds à 1048596 (bg #32 + 20)
+ Table d'i-noeuds à 1048616-1048617 (bg #32 + 40)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1153-1184
+Groupe 37 : (Blocs 1212416-1245183) csum 0x85f9 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048581 (bg #32 + 5)
+  Bitmap d'i-noeuds à 1048597 (bg #32 + 21)
+ Table d'i-noeuds à 1048618-1048619 (bg #32 + 42)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1185-1216
+Groupe 38 : (Blocs 1245184-1277951) csum 0x75d1 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048582 (bg #32 + 6)
+  Bitmap d'i-noeuds à 1048598 (bg #32 + 22)
+ Table d'i-noeuds à 1048620-1048621 (bg #32 + 44)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1217-1248
+Groupe 39 : (Blocs 1277952-1310719) csum 0x25c9 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048583 (bg #32 + 7)
+  Bitmap d'i-noeuds à 1048599 (bg #32 + 23)
+ Table d'i-noeuds à 1048622-1048623 (bg #32 + 46)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1249-1280
+Groupe 40 : (Blocs 1310720-1343487) csum 0xd544 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048584 (bg #32 + 8)
+  Bitmap d'i-noeuds à 1048600 (bg #32 + 24)
+ Table d'i-noeuds à 1048624-1048625 (bg #32 + 48)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1281-1312
+Groupe 41 : (Blocs 1343488-1376255) csum 0x855c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048585 (bg #32 + 9)
+  Bitmap d'i-noeuds à 1048601 (bg #32 + 25)
+ Table d'i-noeuds à 1048626-1048627 (bg #32 + 50)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1313-1344
+Groupe 42 : (Blocs 1376256-1409023) csum 0x7574 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048586 (bg #32 + 10)
+  Bitmap d'i-noeuds à 1048602 (bg #32 + 26)
+ Table d'i-noeuds à 1048628-1048629 (bg #32 + 52)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1345-1376
+Groupe 43 : (Blocs 1409024-1441791) csum 0x256c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048587 (bg #32 + 11)
+  Bitmap d'i-noeuds à 1048603 (bg #32 + 27)
+ Table d'i-noeuds à 1048630-1048631 (bg #32 + 54)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1377-1408
+Groupe 44 : (Blocs 1441792-1474559) csum 0xd527 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048588 (bg #32 + 12)
+  Bitmap d'i-noeuds à 1048604 (bg #32 + 28)
+ Table d'i-noeuds à 1048632-1048633 (bg #32 + 56)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1409-1440
+Groupe 45 : (Blocs 1474560-1507327) csum 0x853f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048589 (bg #32 + 13)
+  Bitmap d'i-noeuds à 1048605 (bg #32 + 29)
+ Table d'i-noeuds à 1048634-1048635 (bg #32 + 58)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1441-1472
+Groupe 46 : (Blocs 1507328-1540095) csum 0x7517 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048590 (bg #32 + 14)
+  Bitmap d'i-noeuds à 1048606 (bg #32 + 30)
+ Table d'i-noeuds à 1048636-1048637 (bg #32 + 60)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1473-1504
+Groupe 47 : (Blocs 1540096-1572863) csum 0x250f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1048591 (bg #32 + 15)
+  Bitmap d'i-noeuds à 1048607 (bg #32 + 31)
+ Table d'i-noeuds à 1048638-1048639 (bg #32 + 62)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1540096-1572863
+ I-noeuds libres : 1505-1536
+Groupe 48 : (Blocs 1572864-1605631) csum 0xe984 [ITABLE_ZEROED]
+ Bitmap de blocs à 1572864 (+0)
+  Bitmap d'i-noeuds à 1572880 (+16)
+ Table d'i-noeuds à 1572896-1572897 (+32)
+  32701 blocs libres, 27 i-noeuds libres, 3 répertoires, 27 i-noeuds non utilisés
+ Blocs libres : 1572931-1605631
+ I-noeuds libres : 1542-1568
+Groupe 49 : (Blocs 1605632-1638399) csum 0x20a5 [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 1605632, Descripteurs de groupes à 1605633-1605640
+  Blocs réservés GDT à 1605641-1606664
+ Bitmap de blocs à 1572865 (bg #48 + 1)
+  Bitmap d'i-noeuds à 1572881 (bg #48 + 17)
+ Table d'i-noeuds à 1572898-1572899 (bg #48 + 34)
+  1013 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1606667-1638399
+ I-noeuds libres : 1569-1600
+Groupe 50 : (Blocs 1638400-1671167) csum 0x6308 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572866 (bg #48 + 2)
+  Bitmap d'i-noeuds à 1572882 (bg #48 + 18)
+ Table d'i-noeuds à 1572900-1572901 (bg #48 + 36)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1601-1632
+Groupe 51 : (Blocs 1671168-1703935) csum 0x3310 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572867 (bg #48 + 3)
+  Bitmap d'i-noeuds à 1572883 (bg #48 + 19)
+ Table d'i-noeuds à 1572902-1572903 (bg #48 + 38)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 1633-1664
+Groupe 52 : (Blocs 1703936-1736703) csum 0x15ec [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572868 (bg #48 + 4)
+  Bitmap d'i-noeuds à 1572884 (bg #48 + 20)
+ Table d'i-noeuds à 1572904-1572905 (bg #48 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1703936-1736703
+ I-noeuds libres : 1665-1696
+Groupe 53 : (Blocs 1736704-1769471) csum 0x45f4 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572869 (bg #48 + 5)
+  Bitmap d'i-noeuds à 1572885 (bg #48 + 21)
+ Table d'i-noeuds à 1572906-1572907 (bg #48 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1736704-1769471
+ I-noeuds libres : 1697-1728
+Groupe 54 : (Blocs 1769472-1802239) csum 0xb5dc [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572870 (bg #48 + 6)
+  Bitmap d'i-noeuds à 1572886 (bg #48 + 22)
+ Table d'i-noeuds à 1572908-1572909 (bg #48 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1769472-1802239
+ I-noeuds libres : 1729-1760
+Groupe 55 : (Blocs 1802240-1835007) csum 0xe5c4 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572871 (bg #48 + 7)
+  Bitmap d'i-noeuds à 1572887 (bg #48 + 23)
+ Table d'i-noeuds à 1572910-1572911 (bg #48 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1802240-1835007
+ I-noeuds libres : 1761-1792
+Groupe 56 : (Blocs 1835008-1867775) csum 0x1549 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572872 (bg #48 + 8)
+  Bitmap d'i-noeuds à 1572888 (bg #48 + 24)
+ Table d'i-noeuds à 1572912-1572913 (bg #48 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1835008-1867775
+ I-noeuds libres : 1793-1824
+Groupe 57 : (Blocs 1867776-1900543) csum 0x4551 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572873 (bg #48 + 9)
+  Bitmap d'i-noeuds à 1572889 (bg #48 + 25)
+ Table d'i-noeuds à 1572914-1572915 (bg #48 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1867776-1900543
+ I-noeuds libres : 1825-1856
+Groupe 58 : (Blocs 1900544-1933311) csum 0xb579 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572874 (bg #48 + 10)
+  Bitmap d'i-noeuds à 1572890 (bg #48 + 26)
+ Table d'i-noeuds à 1572916-1572917 (bg #48 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1900544-1933311
+ I-noeuds libres : 1857-1888
+Groupe 59 : (Blocs 1933312-1966079) csum 0xe561 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572875 (bg #48 + 11)
+  Bitmap d'i-noeuds à 1572891 (bg #48 + 27)
+ Table d'i-noeuds à 1572918-1572919 (bg #48 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1933312-1966079
+ I-noeuds libres : 1889-1920
+Groupe 60 : (Blocs 1966080-1998847) csum 0x152a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572876 (bg #48 + 12)
+  Bitmap d'i-noeuds à 1572892 (bg #48 + 28)
+ Table d'i-noeuds à 1572920-1572921 (bg #48 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1966080-1998847
+ I-noeuds libres : 1921-1952
+Groupe 61 : (Blocs 1998848-2031615) csum 0x4532 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572877 (bg #48 + 13)
+  Bitmap d'i-noeuds à 1572893 (bg #48 + 29)
+ Table d'i-noeuds à 1572922-1572923 (bg #48 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 1998848-2031615
+ I-noeuds libres : 1953-1984
+Groupe 62 : (Blocs 2031616-2064383) csum 0xb51a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572878 (bg #48 + 14)
+  Bitmap d'i-noeuds à 1572894 (bg #48 + 30)
+ Table d'i-noeuds à 1572924-1572925 (bg #48 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2031616-2064383
+ I-noeuds libres : 1985-2016
+Groupe 63 : (Blocs 2064384-2097151) csum 0xe502 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 1572879 (bg #48 + 15)
+  Bitmap d'i-noeuds à 1572895 (bg #48 + 31)
+ Table d'i-noeuds à 1572926-1572927 (bg #48 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2064384-2097151
+ I-noeuds libres : 2017-2048
+Groupe 64 : (Blocs 2097152-2129919) csum 0x88ce [ITABLE_ZEROED]
+ Bitmap de blocs à 2097152 (+0)
+  Bitmap d'i-noeuds à 2097168 (+16)
+ Table d'i-noeuds à 2097184-2097185 (+32)
+  32701 blocs libres, 26 i-noeuds libres, 3 répertoires, 26 i-noeuds non utilisés
+ Blocs libres : 2097219-2129919
+ I-noeuds libres : 2055-2080
+Groupe 65 : (Blocs 2129920-2162687) csum 0xcf15 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097153 (bg #64 + 1)
+  Bitmap d'i-noeuds à 2097169 (bg #64 + 17)
+ Table d'i-noeuds à 2097186-2097187 (bg #64 + 34)
+  32765 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2129923-2162687
+ I-noeuds libres : 2081-2112
+Groupe 66 : (Blocs 2162688-2195455) csum 0xd499 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097154 (bg #64 + 2)
+  Bitmap d'i-noeuds à 2097170 (bg #64 + 18)
+ Table d'i-noeuds à 2097188-2097189 (bg #64 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2162688-2195455
+ I-noeuds libres : 2113-2144
+Groupe 67 : (Blocs 2195456-2228223) csum 0x8481 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097155 (bg #64 + 3)
+  Bitmap d'i-noeuds à 2097171 (bg #64 + 19)
+ Table d'i-noeuds à 2097190-2097191 (bg #64 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2195456-2228223
+ I-noeuds libres : 2145-2176
+Groupe 68 : (Blocs 2228224-2260991) csum 0x74ca [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097156 (bg #64 + 4)
+  Bitmap d'i-noeuds à 2097172 (bg #64 + 20)
+ Table d'i-noeuds à 2097192-2097193 (bg #64 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2228224-2260991
+ I-noeuds libres : 2177-2208
+Groupe 69 : (Blocs 2260992-2293759) csum 0x24d2 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097157 (bg #64 + 5)
+  Bitmap d'i-noeuds à 2097173 (bg #64 + 21)
+ Table d'i-noeuds à 2097194-2097195 (bg #64 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2260992-2293759
+ I-noeuds libres : 2209-2240
+Groupe 70 : (Blocs 2293760-2326527) csum 0xd4fa [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097158 (bg #64 + 6)
+  Bitmap d'i-noeuds à 2097174 (bg #64 + 22)
+ Table d'i-noeuds à 2097196-2097197 (bg #64 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2293760-2326527
+ I-noeuds libres : 2241-2272
+Groupe 71 : (Blocs 2326528-2359295) csum 0x84e2 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097159 (bg #64 + 7)
+  Bitmap d'i-noeuds à 2097175 (bg #64 + 23)
+ Table d'i-noeuds à 2097198-2097199 (bg #64 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2326528-2359295
+ I-noeuds libres : 2273-2304
+Groupe 72 : (Blocs 2359296-2392063) csum 0x746f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097160 (bg #64 + 8)
+  Bitmap d'i-noeuds à 2097176 (bg #64 + 24)
+ Table d'i-noeuds à 2097200-2097201 (bg #64 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2359296-2392063
+ I-noeuds libres : 2305-2336
+Groupe 73 : (Blocs 2392064-2424831) csum 0x2477 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097161 (bg #64 + 9)
+  Bitmap d'i-noeuds à 2097177 (bg #64 + 25)
+ Table d'i-noeuds à 2097202-2097203 (bg #64 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2392064-2424831
+ I-noeuds libres : 2337-2368
+Groupe 74 : (Blocs 2424832-2457599) csum 0xd45f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097162 (bg #64 + 10)
+  Bitmap d'i-noeuds à 2097178 (bg #64 + 26)
+ Table d'i-noeuds à 2097204-2097205 (bg #64 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2424832-2457599
+ I-noeuds libres : 2369-2400
+Groupe 75 : (Blocs 2457600-2490367) csum 0x8447 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097163 (bg #64 + 11)
+  Bitmap d'i-noeuds à 2097179 (bg #64 + 27)
+ Table d'i-noeuds à 2097206-2097207 (bg #64 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2457600-2490367
+ I-noeuds libres : 2401-2432
+Groupe 76 : (Blocs 2490368-2523135) csum 0x740c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097164 (bg #64 + 12)
+  Bitmap d'i-noeuds à 2097180 (bg #64 + 28)
+ Table d'i-noeuds à 2097208-2097209 (bg #64 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2490368-2523135
+ I-noeuds libres : 2433-2464
+Groupe 77 : (Blocs 2523136-2555903) csum 0x2414 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097165 (bg #64 + 13)
+  Bitmap d'i-noeuds à 2097181 (bg #64 + 29)
+ Table d'i-noeuds à 2097210-2097211 (bg #64 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2523136-2555903
+ I-noeuds libres : 2465-2496
+Groupe 78 : (Blocs 2555904-2588671) csum 0xd43c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097166 (bg #64 + 14)
+  Bitmap d'i-noeuds à 2097182 (bg #64 + 30)
+ Table d'i-noeuds à 2097212-2097213 (bg #64 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2555904-2588671
+ I-noeuds libres : 2497-2528
+Groupe 79 : (Blocs 2588672-2621439) csum 0x8424 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2097167 (bg #64 + 15)
+  Bitmap d'i-noeuds à 2097183 (bg #64 + 31)
+ Table d'i-noeuds à 2097214-2097215 (bg #64 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2588672-2621439
+ I-noeuds libres : 2529-2560
+Groupe 80 : (Blocs 2621440-2654207) csum 0x9e18 [ITABLE_ZEROED]
+ Bitmap de blocs à 2621440 (+0)
+  Bitmap d'i-noeuds à 2621456 (+16)
+ Table d'i-noeuds à 2621472-2621473 (+32)
+  32701 blocs libres, 27 i-noeuds libres, 3 répertoires, 27 i-noeuds non utilisés
+ Blocs libres : 2621507-2654207
+ I-noeuds libres : 2566-2592
+Groupe 81 : (Blocs 2654208-2686975) csum 0x8273 [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 2654208, Descripteurs de groupes à 2654209-2654216
+  Blocs réservés GDT à 2654217-2655240
+ Bitmap de blocs à 2621441 (bg #80 + 1)
+  Bitmap d'i-noeuds à 2621457 (bg #80 + 17)
+ Table d'i-noeuds à 2621474-2621475 (bg #80 + 34)
+  31733 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2655243-2686975
+ I-noeuds libres : 2593-2624
+Groupe 82 : (Blocs 2686976-2719743) csum 0xc223 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621442 (bg #80 + 2)
+  Bitmap d'i-noeuds à 2621458 (bg #80 + 18)
+ Table d'i-noeuds à 2621476-2621477 (bg #80 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2686976-2719743
+ I-noeuds libres : 2625-2656
+Groupe 83 : (Blocs 2719744-2752511) csum 0x923b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621443 (bg #80 + 3)
+  Bitmap d'i-noeuds à 2621459 (bg #80 + 19)
+ Table d'i-noeuds à 2621478-2621479 (bg #80 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2719744-2752511
+ I-noeuds libres : 2657-2688
+Groupe 84 : (Blocs 2752512-2785279) csum 0x6270 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621444 (bg #80 + 4)
+  Bitmap d'i-noeuds à 2621460 (bg #80 + 20)
+ Table d'i-noeuds à 2621480-2621481 (bg #80 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2752512-2785279
+ I-noeuds libres : 2689-2720
+Groupe 85 : (Blocs 2785280-2818047) csum 0x3268 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621445 (bg #80 + 5)
+  Bitmap d'i-noeuds à 2621461 (bg #80 + 21)
+ Table d'i-noeuds à 2621482-2621483 (bg #80 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2785280-2818047
+ I-noeuds libres : 2721-2752
+Groupe 86 : (Blocs 2818048-2850815) csum 0xc240 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621446 (bg #80 + 6)
+  Bitmap d'i-noeuds à 2621462 (bg #80 + 22)
+ Table d'i-noeuds à 2621484-2621485 (bg #80 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2818048-2850815
+ I-noeuds libres : 2753-2784
+Groupe 87 : (Blocs 2850816-2883583) csum 0x9258 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621447 (bg #80 + 7)
+  Bitmap d'i-noeuds à 2621463 (bg #80 + 23)
+ Table d'i-noeuds à 2621486-2621487 (bg #80 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2850816-2883583
+ I-noeuds libres : 2785-2816
+Groupe 88 : (Blocs 2883584-2916351) csum 0x62d5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621448 (bg #80 + 8)
+  Bitmap d'i-noeuds à 2621464 (bg #80 + 24)
+ Table d'i-noeuds à 2621488-2621489 (bg #80 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2883584-2916351
+ I-noeuds libres : 2817-2848
+Groupe 89 : (Blocs 2916352-2949119) csum 0x32cd [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621449 (bg #80 + 9)
+  Bitmap d'i-noeuds à 2621465 (bg #80 + 25)
+ Table d'i-noeuds à 2621490-2621491 (bg #80 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2916352-2949119
+ I-noeuds libres : 2849-2880
+Groupe 90 : (Blocs 2949120-2981887) csum 0xc2e5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621450 (bg #80 + 10)
+  Bitmap d'i-noeuds à 2621466 (bg #80 + 26)
+ Table d'i-noeuds à 2621492-2621493 (bg #80 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2949120-2981887
+ I-noeuds libres : 2881-2912
+Groupe 91 : (Blocs 2981888-3014655) csum 0x92fd [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621451 (bg #80 + 11)
+  Bitmap d'i-noeuds à 2621467 (bg #80 + 27)
+ Table d'i-noeuds à 2621494-2621495 (bg #80 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 2981888-3014655
+ I-noeuds libres : 2913-2944
+Groupe 92 : (Blocs 3014656-3047423) csum 0x62b6 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621452 (bg #80 + 12)
+  Bitmap d'i-noeuds à 2621468 (bg #80 + 28)
+ Table d'i-noeuds à 2621496-2621497 (bg #80 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3014656-3047423
+ I-noeuds libres : 2945-2976
+Groupe 93 : (Blocs 3047424-3080191) csum 0x32ae [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621453 (bg #80 + 13)
+  Bitmap d'i-noeuds à 2621469 (bg #80 + 29)
+ Table d'i-noeuds à 2621498-2621499 (bg #80 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3047424-3080191
+ I-noeuds libres : 2977-3008
+Groupe 94 : (Blocs 3080192-3112959) csum 0xc286 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621454 (bg #80 + 14)
+  Bitmap d'i-noeuds à 2621470 (bg #80 + 30)
+ Table d'i-noeuds à 2621500-2621501 (bg #80 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3080192-3112959
+ I-noeuds libres : 3009-3040
+Groupe 95 : (Blocs 3112960-3145727) csum 0x929e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 2621455 (bg #80 + 15)
+  Bitmap d'i-noeuds à 2621471 (bg #80 + 31)
+ Table d'i-noeuds à 2621502-2621503 (bg #80 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3112960-3145727
+ I-noeuds libres : 3041-3072
+Groupe 96 : (Blocs 3145728-3178495) csum 0xa5d6 [ITABLE_ZEROED]
+ Bitmap de blocs à 3145728 (+0)
+  Bitmap d'i-noeuds à 3145744 (+16)
+ Table d'i-noeuds à 3145760-3145761 (+32)
+  32701 blocs libres, 27 i-noeuds libres, 3 répertoires, 27 i-noeuds non utilisés
+ Blocs libres : 3145795-3178495
+ I-noeuds libres : 3078-3104
+Groupe 97 : (Blocs 3178496-3211263) csum 0xc456 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145729 (bg #96 + 1)
+  Bitmap d'i-noeuds à 3145745 (bg #96 + 17)
+ Table d'i-noeuds à 3145762-3145763 (bg #96 + 34)
+  32766 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3178498-3211263
+ I-noeuds libres : 3105-3136
+Groupe 98 : (Blocs 3211264-3244031) csum 0xf9ed [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145730 (bg #96 + 2)
+  Bitmap d'i-noeuds à 3145746 (bg #96 + 18)
+ Table d'i-noeuds à 3145764-3145765 (bg #96 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3211264-3244031
+ I-noeuds libres : 3137-3168
+Groupe 99 : (Blocs 3244032-3276799) csum 0xa9f5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145731 (bg #96 + 3)
+  Bitmap d'i-noeuds à 3145747 (bg #96 + 19)
+ Table d'i-noeuds à 3145766-3145767 (bg #96 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3244032-3276799
+ I-noeuds libres : 3169-3200
+Groupe 100 : (Blocs 3276800-3309567) csum 0x59be [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145732 (bg #96 + 4)
+  Bitmap d'i-noeuds à 3145748 (bg #96 + 20)
+ Table d'i-noeuds à 3145768-3145769 (bg #96 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3276800-3309567
+ I-noeuds libres : 3201-3232
+Groupe 101 : (Blocs 3309568-3342335) csum 0x09a6 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145733 (bg #96 + 5)
+  Bitmap d'i-noeuds à 3145749 (bg #96 + 21)
+ Table d'i-noeuds à 3145770-3145771 (bg #96 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3309568-3342335
+ I-noeuds libres : 3233-3264
+Groupe 102 : (Blocs 3342336-3375103) csum 0xf98e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145734 (bg #96 + 6)
+  Bitmap d'i-noeuds à 3145750 (bg #96 + 22)
+ Table d'i-noeuds à 3145772-3145773 (bg #96 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3342336-3375103
+ I-noeuds libres : 3265-3296
+Groupe 103 : (Blocs 3375104-3407871) csum 0xa996 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145735 (bg #96 + 7)
+  Bitmap d'i-noeuds à 3145751 (bg #96 + 23)
+ Table d'i-noeuds à 3145774-3145775 (bg #96 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3375104-3407871
+ I-noeuds libres : 3297-3328
+Groupe 104 : (Blocs 3407872-3440639) csum 0x591b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145736 (bg #96 + 8)
+  Bitmap d'i-noeuds à 3145752 (bg #96 + 24)
+ Table d'i-noeuds à 3145776-3145777 (bg #96 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3407872-3440639
+ I-noeuds libres : 3329-3360
+Groupe 105 : (Blocs 3440640-3473407) csum 0x0903 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145737 (bg #96 + 9)
+  Bitmap d'i-noeuds à 3145753 (bg #96 + 25)
+ Table d'i-noeuds à 3145778-3145779 (bg #96 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3440640-3473407
+ I-noeuds libres : 3361-3392
+Groupe 106 : (Blocs 3473408-3506175) csum 0xf92b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145738 (bg #96 + 10)
+  Bitmap d'i-noeuds à 3145754 (bg #96 + 26)
+ Table d'i-noeuds à 3145780-3145781 (bg #96 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3473408-3506175
+ I-noeuds libres : 3393-3424
+Groupe 107 : (Blocs 3506176-3538943) csum 0xa933 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145739 (bg #96 + 11)
+  Bitmap d'i-noeuds à 3145755 (bg #96 + 27)
+ Table d'i-noeuds à 3145782-3145783 (bg #96 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3506176-3538943
+ I-noeuds libres : 3425-3456
+Groupe 108 : (Blocs 3538944-3571711) csum 0x5978 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145740 (bg #96 + 12)
+  Bitmap d'i-noeuds à 3145756 (bg #96 + 28)
+ Table d'i-noeuds à 3145784-3145785 (bg #96 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3538944-3571711
+ I-noeuds libres : 3457-3488
+Groupe 109 : (Blocs 3571712-3604479) csum 0x0960 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145741 (bg #96 + 13)
+  Bitmap d'i-noeuds à 3145757 (bg #96 + 29)
+ Table d'i-noeuds à 3145786-3145787 (bg #96 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3571712-3604479
+ I-noeuds libres : 3489-3520
+Groupe 110 : (Blocs 3604480-3637247) csum 0xf948 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145742 (bg #96 + 14)
+  Bitmap d'i-noeuds à 3145758 (bg #96 + 30)
+ Table d'i-noeuds à 3145788-3145789 (bg #96 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3604480-3637247
+ I-noeuds libres : 3521-3552
+Groupe 111 : (Blocs 3637248-3670015) csum 0xa950 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3145743 (bg #96 + 15)
+  Bitmap d'i-noeuds à 3145759 (bg #96 + 31)
+ Table d'i-noeuds à 3145790-3145791 (bg #96 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3637248-3670015
+ I-noeuds libres : 3553-3584
+Groupe 112 : (Blocs 3670016-3702783) csum 0xfcba [ITABLE_ZEROED]
+ Bitmap de blocs à 3670016 (+0)
+  Bitmap d'i-noeuds à 3670032 (+16)
+ Table d'i-noeuds à 3670048-3670049 (+32)
+  32699 blocs libres, 17 i-noeuds libres, 3 répertoires, 17 i-noeuds non utilisés
+ Blocs libres : 3670085-3702783
+ I-noeuds libres : 3600-3616
+Groupe 113 : (Blocs 3702784-3735551) csum 0x5a1b [ITABLE_ZEROED]
+ Bitmap de blocs à 3670017 (bg #112 + 1)
+  Bitmap d'i-noeuds à 3670033 (bg #112 + 17)
+ Table d'i-noeuds à 3670050-3670051 (bg #112 + 34)
+  32757 blocs libres, 30 i-noeuds libres, 2 répertoires, 30 i-noeuds non utilisés
+ Blocs libres : 3702795-3735551
+ I-noeuds libres : 3619-3648
+Groupe 114 : (Blocs 3735552-3768319) csum 0xef57 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670018 (bg #112 + 2)
+  Bitmap d'i-noeuds à 3670034 (bg #112 + 18)
+ Table d'i-noeuds à 3670052-3670053 (bg #112 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3735552-3768319
+ I-noeuds libres : 3649-3680
+Groupe 115 : (Blocs 3768320-3801087) csum 0xbf4f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670019 (bg #112 + 3)
+  Bitmap d'i-noeuds à 3670035 (bg #112 + 19)
+ Table d'i-noeuds à 3670054-3670055 (bg #112 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3768320-3801087
+ I-noeuds libres : 3681-3712
+Groupe 116 : (Blocs 3801088-3833855) csum 0x4f04 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670020 (bg #112 + 4)
+  Bitmap d'i-noeuds à 3670036 (bg #112 + 20)
+ Table d'i-noeuds à 3670056-3670057 (bg #112 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3801088-3833855
+ I-noeuds libres : 3713-3744
+Groupe 117 : (Blocs 3833856-3866623) csum 0x1f1c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670021 (bg #112 + 5)
+  Bitmap d'i-noeuds à 3670037 (bg #112 + 21)
+ Table d'i-noeuds à 3670058-3670059 (bg #112 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3833856-3866623
+ I-noeuds libres : 3745-3776
+Groupe 118 : (Blocs 3866624-3899391) csum 0xef34 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670022 (bg #112 + 6)
+  Bitmap d'i-noeuds à 3670038 (bg #112 + 22)
+ Table d'i-noeuds à 3670060-3670061 (bg #112 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3866624-3899391
+ I-noeuds libres : 3777-3808
+Groupe 119 : (Blocs 3899392-3932159) csum 0xbf2c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670023 (bg #112 + 7)
+  Bitmap d'i-noeuds à 3670039 (bg #112 + 23)
+ Table d'i-noeuds à 3670062-3670063 (bg #112 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3899392-3932159
+ I-noeuds libres : 3809-3840
+Groupe 120 : (Blocs 3932160-3964927) csum 0x6e6c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670024 (bg #112 + 8)
+  Bitmap d'i-noeuds à 3670040 (bg #112 + 24)
+ Table d'i-noeuds à 3670064-3670065 (bg #112 + 48)
+  12288 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 3932160-3944447
+ I-noeuds libres : 3841-3872
+Groupe 121 : (Blocs 3964928-3997695) csum 0xc90e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670025 (bg #112 + 9)
+  Bitmap d'i-noeuds à 3670041 (bg #112 + 25)
+ Table d'i-noeuds à 3670066-3670067 (bg #112 + 50)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 3873-3904
+Groupe 122 : (Blocs 3997696-4030463) csum 0x3926 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670026 (bg #112 + 10)
+  Bitmap d'i-noeuds à 3670042 (bg #112 + 26)
+ Table d'i-noeuds à 3670068-3670069 (bg #112 + 52)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 3905-3936
+Groupe 123 : (Blocs 4030464-4063231) csum 0x693e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670027 (bg #112 + 11)
+  Bitmap d'i-noeuds à 3670043 (bg #112 + 27)
+ Table d'i-noeuds à 3670070-3670071 (bg #112 + 54)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 3937-3968
+Groupe 124 : (Blocs 4063232-4095999) csum 0x9975 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670028 (bg #112 + 12)
+  Bitmap d'i-noeuds à 3670044 (bg #112 + 28)
+ Table d'i-noeuds à 3670072-3670073 (bg #112 + 56)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 3969-4000
+Groupe 125 : (Blocs 4096000-4128767) csum 0x8133 [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 4096000, Descripteurs de groupes à 4096001-4096008
+  Blocs réservés GDT à 4096009-4097032
+ Bitmap de blocs à 3670029 (bg #112 + 13)
+  Bitmap d'i-noeuds à 3670045 (bg #112 + 29)
+ Table d'i-noeuds à 3670074-3670075 (bg #112 + 58)
+  1015 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4097033-4098047
+ I-noeuds libres : 4001-4032
+Groupe 126 : (Blocs 4128768-4161535) csum 0x3945 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670030 (bg #112 + 14)
+  Bitmap d'i-noeuds à 3670046 (bg #112 + 30)
+ Table d'i-noeuds à 3670076-3670077 (bg #112 + 60)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4033-4064
+Groupe 127 : (Blocs 4161536-4194303) csum 0x695d [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 3670031 (bg #112 + 15)
+  Bitmap d'i-noeuds à 3670047 (bg #112 + 31)
+ Table d'i-noeuds à 3670078-3670079 (bg #112 + 62)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4065-4096
+Groupe 128 : (Blocs 4194304-4227071) csum 0x7658 [ITABLE_ZEROED]
+ Bitmap de blocs à 4194304 (+0)
+  Bitmap d'i-noeuds à 4194320 (+16)
+ Table d'i-noeuds à 4194336-4194337 (+32)
+  32690 blocs libres, 17 i-noeuds libres, 2 répertoires, 17 i-noeuds non utilisés
+ Blocs libres : 4194382-4227071
+ I-noeuds libres : 4112-4128
+Groupe 129 : (Blocs 4227072-4259839) csum 0x864b [ITABLE_ZEROED]
+ Bitmap de blocs à 4194305 (bg #128 + 1)
+  Bitmap d'i-noeuds à 4194321 (bg #128 + 17)
+ Table d'i-noeuds à 4194338-4194339 (bg #128 + 34)
+  2036 blocs libres, 30 i-noeuds libres, 2 répertoires, 30 i-noeuds non utilisés
+ Blocs libres : 4227084-4229119
+ I-noeuds libres : 4131-4160
+Groupe 130 : (Blocs 4259840-4292607) csum 0x6cbf [ITABLE_ZEROED]
+ Bitmap de blocs à 4194306 (bg #128 + 2)
+  Bitmap d'i-noeuds à 4194322 (bg #128 + 18)
+ Table d'i-noeuds à 4194340-4194341 (bg #128 + 36)
+  0 blocs libres, 30 i-noeuds libres, 2 répertoires, 30 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4163-4192
+Groupe 131 : (Blocs 4292608-4325375) csum 0x0b31 [ITABLE_ZEROED]
+ Bitmap de blocs à 4194307 (bg #128 + 3)
+  Bitmap d'i-noeuds à 4194323 (bg #128 + 19)
+ Table d'i-noeuds à 4194342-4194343 (bg #128 + 38)
+  892 blocs libres, 30 i-noeuds libres, 2 répertoires, 30 i-noeuds non utilisés
+ Blocs libres : 4299908-4300799
+ I-noeuds libres : 4195-4224
+Groupe 132 : (Blocs 4325376-4358143) csum 0xb420 [ITABLE_ZEROED]
+ Bitmap de blocs à 4194308 (bg #128 + 4)
+  Bitmap d'i-noeuds à 4194324 (bg #128 + 20)
+ Table d'i-noeuds à 4194344-4194345 (bg #128 + 40)
+  432 blocs libres, 30 i-noeuds libres, 2 répertoires, 30 i-noeuds non utilisés
+ Blocs libres : 4357712-4358143
+ I-noeuds libres : 4227-4256
+Groupe 133 : (Blocs 4358144-4390911) csum 0xc893 [ITABLE_ZEROED]
+ Bitmap de blocs à 4194309 (bg #128 + 5)
+  Bitmap d'i-noeuds à 4194325 (bg #128 + 21)
+ Table d'i-noeuds à 4194346-4194347 (bg #128 + 42)
+  1720 blocs libres, 30 i-noeuds libres, 2 répertoires, 30 i-noeuds non utilisés
+ Blocs libres : 4360520-4362239
+ I-noeuds libres : 4259-4288
+Groupe 134 : (Blocs 4390912-4423679) csum 0x6cdc [ITABLE_ZEROED]
+ Bitmap de blocs à 4194310 (bg #128 + 6)
+  Bitmap d'i-noeuds à 4194326 (bg #128 + 22)
+ Table d'i-noeuds à 4194348-4194349 (bg #128 + 44)
+  0 blocs libres, 30 i-noeuds libres, 2 répertoires, 30 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4291-4320
+Groupe 135 : (Blocs 4423680-4456447) csum 0xbd6d [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194311 (bg #128 + 7)
+  Bitmap d'i-noeuds à 4194327 (bg #128 + 23)
+ Table d'i-noeuds à 4194350-4194351 (bg #128 + 46)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4321-4352
+Groupe 136 : (Blocs 4456448-4489215) csum 0x4de0 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194312 (bg #128 + 8)
+  Bitmap d'i-noeuds à 4194328 (bg #128 + 24)
+ Table d'i-noeuds à 4194352-4194353 (bg #128 + 48)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4353-4384
+Groupe 137 : (Blocs 4489216-4521983) csum 0x1df8 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194313 (bg #128 + 9)
+  Bitmap d'i-noeuds à 4194329 (bg #128 + 25)
+ Table d'i-noeuds à 4194354-4194355 (bg #128 + 50)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4385-4416
+Groupe 138 : (Blocs 4521984-4554751) csum 0xedd0 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194314 (bg #128 + 10)
+  Bitmap d'i-noeuds à 4194330 (bg #128 + 26)
+ Table d'i-noeuds à 4194356-4194357 (bg #128 + 52)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4417-4448
+Groupe 139 : (Blocs 4554752-4587519) csum 0xbdc8 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194315 (bg #128 + 11)
+  Bitmap d'i-noeuds à 4194331 (bg #128 + 27)
+ Table d'i-noeuds à 4194358-4194359 (bg #128 + 54)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4449-4480
+Groupe 140 : (Blocs 4587520-4620287) csum 0x4d83 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194316 (bg #128 + 12)
+  Bitmap d'i-noeuds à 4194332 (bg #128 + 28)
+ Table d'i-noeuds à 4194360-4194361 (bg #128 + 56)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4481-4512
+Groupe 141 : (Blocs 4620288-4653055) csum 0x1d9b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194317 (bg #128 + 13)
+  Bitmap d'i-noeuds à 4194333 (bg #128 + 29)
+ Table d'i-noeuds à 4194362-4194363 (bg #128 + 58)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4513-4544
+Groupe 142 : (Blocs 4653056-4685823) csum 0xedb3 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194318 (bg #128 + 14)
+  Bitmap d'i-noeuds à 4194334 (bg #128 + 30)
+ Table d'i-noeuds à 4194364-4194365 (bg #128 + 60)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 4545-4576
+Groupe 143 : (Blocs 4685824-4718591) csum 0x0d4c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4194319 (bg #128 + 15)
+  Bitmap d'i-noeuds à 4194335 (bg #128 + 31)
+ Table d'i-noeuds à 4194366-4194367 (bg #128 + 62)
+  22528 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4696064-4718591
+ I-noeuds libres : 4577-4608
+Groupe 144 : (Blocs 4718592-4751359) csum 0x2be6 [ITABLE_ZEROED]
+ Bitmap de blocs à 4718592 (+0)
+  Bitmap d'i-noeuds à 4718608 (+16)
+ Table d'i-noeuds à 4718624-4718625 (+32)
+  32700 blocs libres, 25 i-noeuds libres, 4 répertoires, 25 i-noeuds non utilisés
+ Blocs libres : 4718660-4751359
+ I-noeuds libres : 4616-4640
+Groupe 145 : (Blocs 4751360-4784127) csum 0x3697 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718593 (bg #144 + 1)
+  Bitmap d'i-noeuds à 4718609 (bg #144 + 17)
+ Table d'i-noeuds à 4718626-4718627 (bg #144 + 34)
+  32765 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4751363-4784127
+ I-noeuds libres : 4641-4672
+Groupe 146 : (Blocs 4784128-4816895) csum 0x2d1b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718594 (bg #144 + 2)
+  Bitmap d'i-noeuds à 4718610 (bg #144 + 18)
+ Table d'i-noeuds à 4718628-4718629 (bg #144 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4784128-4816895
+ I-noeuds libres : 4673-4704
+Groupe 147 : (Blocs 4816896-4849663) csum 0x7d03 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718595 (bg #144 + 3)
+  Bitmap d'i-noeuds à 4718611 (bg #144 + 19)
+ Table d'i-noeuds à 4718630-4718631 (bg #144 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4816896-4849663
+ I-noeuds libres : 4705-4736
+Groupe 148 : (Blocs 4849664-4882431) csum 0x8d48 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718596 (bg #144 + 4)
+  Bitmap d'i-noeuds à 4718612 (bg #144 + 20)
+ Table d'i-noeuds à 4718632-4718633 (bg #144 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4849664-4882431
+ I-noeuds libres : 4737-4768
+Groupe 149 : (Blocs 4882432-4915199) csum 0xdd50 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718597 (bg #144 + 5)
+  Bitmap d'i-noeuds à 4718613 (bg #144 + 21)
+ Table d'i-noeuds à 4718634-4718635 (bg #144 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4882432-4915199
+ I-noeuds libres : 4769-4800
+Groupe 150 : (Blocs 4915200-4947967) csum 0x2d78 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718598 (bg #144 + 6)
+  Bitmap d'i-noeuds à 4718614 (bg #144 + 22)
+ Table d'i-noeuds à 4718636-4718637 (bg #144 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4915200-4947967
+ I-noeuds libres : 4801-4832
+Groupe 151 : (Blocs 4947968-4980735) csum 0x7d60 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718599 (bg #144 + 7)
+  Bitmap d'i-noeuds à 4718615 (bg #144 + 23)
+ Table d'i-noeuds à 4718638-4718639 (bg #144 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4947968-4980735
+ I-noeuds libres : 4833-4864
+Groupe 152 : (Blocs 4980736-5013503) csum 0x74f5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718600 (bg #144 + 8)
+  Bitmap d'i-noeuds à 4718616 (bg #144 + 24)
+ Table d'i-noeuds à 4718640-4718641 (bg #144 + 48)
+  32747 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 4980736-4998751, 4998773-5013503
+ I-noeuds libres : 4865-4896
+Groupe 153 : (Blocs 5013504-5046271) csum 0xddf5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718601 (bg #144 + 9)
+  Bitmap d'i-noeuds à 4718617 (bg #144 + 25)
+ Table d'i-noeuds à 4718642-4718643 (bg #144 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5013504-5046271
+ I-noeuds libres : 4897-4928
+Groupe 154 : (Blocs 5046272-5079039) csum 0x2ddd [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718602 (bg #144 + 10)
+  Bitmap d'i-noeuds à 4718618 (bg #144 + 26)
+ Table d'i-noeuds à 4718644-4718645 (bg #144 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5046272-5079039
+ I-noeuds libres : 4929-4960
+Groupe 155 : (Blocs 5079040-5111807) csum 0x7dc5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718603 (bg #144 + 11)
+  Bitmap d'i-noeuds à 4718619 (bg #144 + 27)
+ Table d'i-noeuds à 4718646-4718647 (bg #144 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5079040-5111807
+ I-noeuds libres : 4961-4992
+Groupe 156 : (Blocs 5111808-5144575) csum 0x8d8e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718604 (bg #144 + 12)
+  Bitmap d'i-noeuds à 4718620 (bg #144 + 28)
+ Table d'i-noeuds à 4718648-4718649 (bg #144 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5111808-5144575
+ I-noeuds libres : 4993-5024
+Groupe 157 : (Blocs 5144576-5177343) csum 0xdd96 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718605 (bg #144 + 13)
+  Bitmap d'i-noeuds à 4718621 (bg #144 + 29)
+ Table d'i-noeuds à 4718650-4718651 (bg #144 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5144576-5177343
+ I-noeuds libres : 5025-5056
+Groupe 158 : (Blocs 5177344-5210111) csum 0x2dbe [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718606 (bg #144 + 14)
+  Bitmap d'i-noeuds à 4718622 (bg #144 + 30)
+ Table d'i-noeuds à 4718652-4718653 (bg #144 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5177344-5210111
+ I-noeuds libres : 5057-5088
+Groupe 159 : (Blocs 5210112-5242879) csum 0x7da6 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 4718607 (bg #144 + 15)
+  Bitmap d'i-noeuds à 4718623 (bg #144 + 31)
+ Table d'i-noeuds à 4718654-4718655 (bg #144 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5210112-5242879
+ I-noeuds libres : 5089-5120
+Groupe 160 : (Blocs 5242880-5275647) csum 0xfe49 [ITABLE_ZEROED]
+ Bitmap de blocs à 5242880 (+0)
+  Bitmap d'i-noeuds à 5242896 (+16)
+ Table d'i-noeuds à 5242912-5242913 (+32)
+  32700 blocs libres, 17 i-noeuds libres, 4 répertoires, 16 i-noeuds non utilisés
+ Blocs libres : 5242948-5275647
+ I-noeuds libres : 5132, 5137-5152
+Groupe 161 : (Blocs 5275648-5308415) csum 0x6700 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242881 (bg #160 + 1)
+  Bitmap d'i-noeuds à 5242897 (bg #160 + 17)
+ Table d'i-noeuds à 5242914-5242915 (bg #160 + 34)
+  32760 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5275656-5308415
+ I-noeuds libres : 5153-5184
+Groupe 162 : (Blocs 5308416-5341183) csum 0x16d5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242882 (bg #160 + 2)
+  Bitmap d'i-noeuds à 5242898 (bg #160 + 18)
+ Table d'i-noeuds à 5242916-5242917 (bg #160 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5308416-5341183
+ I-noeuds libres : 5185-5216
+Groupe 163 : (Blocs 5341184-5373951) csum 0x46cd [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242883 (bg #160 + 3)
+  Bitmap d'i-noeuds à 5242899 (bg #160 + 19)
+ Table d'i-noeuds à 5242918-5242919 (bg #160 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5341184-5373951
+ I-noeuds libres : 5217-5248
+Groupe 164 : (Blocs 5373952-5406719) csum 0xb686 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242884 (bg #160 + 4)
+  Bitmap d'i-noeuds à 5242900 (bg #160 + 20)
+ Table d'i-noeuds à 5242920-5242921 (bg #160 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5373952-5406719
+ I-noeuds libres : 5249-5280
+Groupe 165 : (Blocs 5406720-5439487) csum 0xe69e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242885 (bg #160 + 5)
+  Bitmap d'i-noeuds à 5242901 (bg #160 + 21)
+ Table d'i-noeuds à 5242922-5242923 (bg #160 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5406720-5439487
+ I-noeuds libres : 5281-5312
+Groupe 166 : (Blocs 5439488-5472255) csum 0x16b6 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242886 (bg #160 + 6)
+  Bitmap d'i-noeuds à 5242902 (bg #160 + 22)
+ Table d'i-noeuds à 5242924-5242925 (bg #160 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5439488-5472255
+ I-noeuds libres : 5313-5344
+Groupe 167 : (Blocs 5472256-5505023) csum 0x46ae [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242887 (bg #160 + 7)
+  Bitmap d'i-noeuds à 5242903 (bg #160 + 23)
+ Table d'i-noeuds à 5242926-5242927 (bg #160 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5472256-5505023
+ I-noeuds libres : 5345-5376
+Groupe 168 : (Blocs 5505024-5537791) csum 0xb623 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242888 (bg #160 + 8)
+  Bitmap d'i-noeuds à 5242904 (bg #160 + 24)
+ Table d'i-noeuds à 5242928-5242929 (bg #160 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5505024-5537791
+ I-noeuds libres : 5377-5408
+Groupe 169 : (Blocs 5537792-5570559) csum 0xe63b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242889 (bg #160 + 9)
+  Bitmap d'i-noeuds à 5242905 (bg #160 + 25)
+ Table d'i-noeuds à 5242930-5242931 (bg #160 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5537792-5570559
+ I-noeuds libres : 5409-5440
+Groupe 170 : (Blocs 5570560-5603327) csum 0x1613 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242890 (bg #160 + 10)
+  Bitmap d'i-noeuds à 5242906 (bg #160 + 26)
+ Table d'i-noeuds à 5242932-5242933 (bg #160 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5570560-5603327
+ I-noeuds libres : 5441-5472
+Groupe 171 : (Blocs 5603328-5636095) csum 0x460b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242891 (bg #160 + 11)
+  Bitmap d'i-noeuds à 5242907 (bg #160 + 27)
+ Table d'i-noeuds à 5242934-5242935 (bg #160 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5603328-5636095
+ I-noeuds libres : 5473-5504
+Groupe 172 : (Blocs 5636096-5668863) csum 0xb640 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242892 (bg #160 + 12)
+  Bitmap d'i-noeuds à 5242908 (bg #160 + 28)
+ Table d'i-noeuds à 5242936-5242937 (bg #160 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5636096-5668863
+ I-noeuds libres : 5505-5536
+Groupe 173 : (Blocs 5668864-5701631) csum 0xe658 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242893 (bg #160 + 13)
+  Bitmap d'i-noeuds à 5242909 (bg #160 + 29)
+ Table d'i-noeuds à 5242938-5242939 (bg #160 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5668864-5701631
+ I-noeuds libres : 5537-5568
+Groupe 174 : (Blocs 5701632-5734399) csum 0x1670 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242894 (bg #160 + 14)
+  Bitmap d'i-noeuds à 5242910 (bg #160 + 30)
+ Table d'i-noeuds à 5242940-5242941 (bg #160 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5701632-5734399
+ I-noeuds libres : 5569-5600
+Groupe 175 : (Blocs 5734400-5767167) csum 0x4668 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5242895 (bg #160 + 15)
+  Bitmap d'i-noeuds à 5242911 (bg #160 + 31)
+ Table d'i-noeuds à 5242942-5242943 (bg #160 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5734400-5767167
+ I-noeuds libres : 5601-5632
+Groupe 176 : (Blocs 5767168-5799935) csum 0x074e [ITABLE_ZEROED]
+ Bitmap de blocs à 5767168 (+0)
+  Bitmap d'i-noeuds à 5767184 (+16)
+ Table d'i-noeuds à 5767200-5767201 (+32)
+  32700 blocs libres, 28 i-noeuds libres, 4 répertoires, 28 i-noeuds non utilisés
+ Blocs libres : 5767236-5799935
+ I-noeuds libres : 5637-5664
+Groupe 177 : (Blocs 5799936-5832703) csum 0xf047 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767169 (bg #176 + 1)
+  Bitmap d'i-noeuds à 5767185 (bg #176 + 17)
+ Table d'i-noeuds à 5767202-5767203 (bg #176 + 34)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5799936-5832703
+ I-noeuds libres : 5665-5696
+Groupe 178 : (Blocs 5832704-5865471) csum 0x006f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767170 (bg #176 + 2)
+  Bitmap d'i-noeuds à 5767186 (bg #176 + 18)
+ Table d'i-noeuds à 5767204-5767205 (bg #176 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5834752-5865471
+ I-noeuds libres : 5697-5728
+Groupe 179 : (Blocs 5865472-5898239) csum 0x538a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767171 (bg #176 + 3)
+  Bitmap d'i-noeuds à 5767187 (bg #176 + 19)
+ Table d'i-noeuds à 5767206-5767207 (bg #176 + 38)
+  30720 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5865472-5896191
+ I-noeuds libres : 5729-5760
+Groupe 180 : (Blocs 5898240-5931007) csum 0x689b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767172 (bg #176 + 4)
+  Bitmap d'i-noeuds à 5767188 (bg #176 + 20)
+ Table d'i-noeuds à 5767208-5767209 (bg #176 + 40)
+  14336 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5902336-5906431, 5910528-5916671, 5922816-5926911
+ I-noeuds libres : 5761-5792
+Groupe 181 : (Blocs 5931008-5963775) csum 0x1ab3 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767173 (bg #176 + 5)
+  Bitmap d'i-noeuds à 5767189 (bg #176 + 21)
+ Table d'i-noeuds à 5767210-5767211 (bg #176 + 42)
+  28672 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5931008-5937151, 5941248-5963775
+ I-noeuds libres : 5793-5824
+Groupe 182 : (Blocs 5963776-5996543) csum 0x000c [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767174 (bg #176 + 6)
+  Bitmap d'i-noeuds à 5767190 (bg #176 + 22)
+ Table d'i-noeuds à 5767212-5767213 (bg #176 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5963776-5996543
+ I-noeuds libres : 5825-5856
+Groupe 183 : (Blocs 5996544-6029311) csum 0x5014 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767175 (bg #176 + 7)
+  Bitmap d'i-noeuds à 5767191 (bg #176 + 23)
+ Table d'i-noeuds à 5767214-5767215 (bg #176 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 5996544-6029311
+ I-noeuds libres : 5857-5888
+Groupe 184 : (Blocs 6029312-6062079) csum 0xa099 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767176 (bg #176 + 8)
+  Bitmap d'i-noeuds à 5767192 (bg #176 + 24)
+ Table d'i-noeuds à 5767216-5767217 (bg #176 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6029312-6062079
+ I-noeuds libres : 5889-5920
+Groupe 185 : (Blocs 6062080-6094847) csum 0xf081 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767177 (bg #176 + 9)
+  Bitmap d'i-noeuds à 5767193 (bg #176 + 25)
+ Table d'i-noeuds à 5767218-5767219 (bg #176 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6062080-6094847
+ I-noeuds libres : 5921-5952
+Groupe 186 : (Blocs 6094848-6127615) csum 0x00a9 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767178 (bg #176 + 10)
+  Bitmap d'i-noeuds à 5767194 (bg #176 + 26)
+ Table d'i-noeuds à 5767220-5767221 (bg #176 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6094848-6127615
+ I-noeuds libres : 5953-5984
+Groupe 187 : (Blocs 6127616-6160383) csum 0xba26 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767179 (bg #176 + 11)
+  Bitmap d'i-noeuds à 5767195 (bg #176 + 27)
+ Table d'i-noeuds à 5767222-5767223 (bg #176 + 54)
+  28672 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6127616-6156287
+ I-noeuds libres : 5985-6016
+Groupe 188 : (Blocs 6160384-6193151) csum 0xb095 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767180 (bg #176 + 12)
+  Bitmap d'i-noeuds à 5767196 (bg #176 + 28)
+ Table d'i-noeuds à 5767224-5767225 (bg #176 + 56)
+  22040 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6160384-6164479, 6168576-6170623, 6172672-6174719, 6179304-6193151
+ I-noeuds libres : 6017-6048
+Groupe 189 : (Blocs 6193152-6225919) csum 0xf0e2 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767181 (bg #176 + 13)
+  Bitmap d'i-noeuds à 5767197 (bg #176 + 29)
+ Table d'i-noeuds à 5767226-5767227 (bg #176 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6193152-6225919
+ I-noeuds libres : 6049-6080
+Groupe 190 : (Blocs 6225920-6258687) csum 0x00ca [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767182 (bg #176 + 14)
+  Bitmap d'i-noeuds à 5767198 (bg #176 + 30)
+ Table d'i-noeuds à 5767228-5767229 (bg #176 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6225920-6258687
+ I-noeuds libres : 6081-6112
+Groupe 191 : (Blocs 6258688-6291455) csum 0x50d2 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 5767183 (bg #176 + 15)
+  Bitmap d'i-noeuds à 5767199 (bg #176 + 31)
+ Table d'i-noeuds à 5767230-5767231 (bg #176 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6258688-6291455
+ I-noeuds libres : 6113-6144
+Groupe 192 : (Blocs 6291456-6324223) csum 0x67d8 [ITABLE_ZEROED]
+ Bitmap de blocs à 6291456 (+0)
+  Bitmap d'i-noeuds à 6291472 (+16)
+ Table d'i-noeuds à 6291488-6291489 (+32)
+  32700 blocs libres, 24 i-noeuds libres, 4 répertoires, 24 i-noeuds non utilisés
+ Blocs libres : 6291524-6324223
+ I-noeuds libres : 6153-6176
+Groupe 193 : (Blocs 6324224-6356991) csum 0xa729 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291457 (bg #192 + 1)
+  Bitmap d'i-noeuds à 6291473 (bg #192 + 17)
+ Table d'i-noeuds à 6291490-6291491 (bg #192 + 34)
+  32764 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6324228-6356991
+ I-noeuds libres : 6177-6208
+Groupe 194 : (Blocs 6356992-6389759) csum 0x6149 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291458 (bg #192 + 2)
+  Bitmap d'i-noeuds à 6291474 (bg #192 + 18)
+ Table d'i-noeuds à 6291492-6291493 (bg #192 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6356992-6389759
+ I-noeuds libres : 6209-6240
+Groupe 195 : (Blocs 6389760-6422527) csum 0x3151 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291459 (bg #192 + 3)
+  Bitmap d'i-noeuds à 6291475 (bg #192 + 19)
+ Table d'i-noeuds à 6291494-6291495 (bg #192 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6389760-6422527
+ I-noeuds libres : 6241-6272
+Groupe 196 : (Blocs 6422528-6455295) csum 0xc11a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291460 (bg #192 + 4)
+  Bitmap d'i-noeuds à 6291476 (bg #192 + 20)
+ Table d'i-noeuds à 6291496-6291497 (bg #192 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6422528-6455295
+ I-noeuds libres : 6273-6304
+Groupe 197 : (Blocs 6455296-6488063) csum 0x9102 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291461 (bg #192 + 5)
+  Bitmap d'i-noeuds à 6291477 (bg #192 + 21)
+ Table d'i-noeuds à 6291498-6291499 (bg #192 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6455296-6488063
+ I-noeuds libres : 6305-6336
+Groupe 198 : (Blocs 6488064-6520831) csum 0x612a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291462 (bg #192 + 6)
+  Bitmap d'i-noeuds à 6291478 (bg #192 + 22)
+ Table d'i-noeuds à 6291500-6291501 (bg #192 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6488064-6508543, 6510592-6520831
+ I-noeuds libres : 6337-6368
+Groupe 199 : (Blocs 6520832-6553599) csum 0x3132 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291463 (bg #192 + 7)
+  Bitmap d'i-noeuds à 6291479 (bg #192 + 23)
+ Table d'i-noeuds à 6291502-6291503 (bg #192 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6520832-6549503
+ I-noeuds libres : 6369-6400
+Groupe 200 : (Blocs 6553600-6586367) csum 0xc1bf [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291464 (bg #192 + 8)
+  Bitmap d'i-noeuds à 6291480 (bg #192 + 24)
+ Table d'i-noeuds à 6291504-6291505 (bg #192 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6555648-6561791, 6563840-6586367
+ I-noeuds libres : 6401-6432
+Groupe 201 : (Blocs 6586368-6619135) csum 0x91a7 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291465 (bg #192 + 9)
+  Bitmap d'i-noeuds à 6291481 (bg #192 + 25)
+ Table d'i-noeuds à 6291506-6291507 (bg #192 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6586368-6619135
+ I-noeuds libres : 6433-6464
+Groupe 202 : (Blocs 6619136-6651903) csum 0x618f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291466 (bg #192 + 10)
+  Bitmap d'i-noeuds à 6291482 (bg #192 + 26)
+ Table d'i-noeuds à 6291508-6291509 (bg #192 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6619136-6651903
+ I-noeuds libres : 6465-6496
+Groupe 203 : (Blocs 6651904-6684671) csum 0x3197 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291467 (bg #192 + 11)
+  Bitmap d'i-noeuds à 6291483 (bg #192 + 27)
+ Table d'i-noeuds à 6291510-6291511 (bg #192 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6651904-6684671
+ I-noeuds libres : 6497-6528
+Groupe 204 : (Blocs 6684672-6717439) csum 0xc1dc [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291468 (bg #192 + 12)
+  Bitmap d'i-noeuds à 6291484 (bg #192 + 28)
+ Table d'i-noeuds à 6291512-6291513 (bg #192 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6684672-6707199, 6711296-6717439
+ I-noeuds libres : 6529-6560
+Groupe 205 : (Blocs 6717440-6750207) csum 0x91c4 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291469 (bg #192 + 13)
+  Bitmap d'i-noeuds à 6291485 (bg #192 + 29)
+ Table d'i-noeuds à 6291514-6291515 (bg #192 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6717440-6735871, 6736014-6750207
+ I-noeuds libres : 6561-6592
+Groupe 206 : (Blocs 6750208-6782975) csum 0x61ec [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291470 (bg #192 + 14)
+  Bitmap d'i-noeuds à 6291486 (bg #192 + 30)
+ Table d'i-noeuds à 6291516-6291517 (bg #192 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6750208-6782975
+ I-noeuds libres : 6593-6624
+Groupe 207 : (Blocs 6782976-6815743) csum 0x31f4 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6291471 (bg #192 + 15)
+  Bitmap d'i-noeuds à 6291487 (bg #192 + 31)
+ Table d'i-noeuds à 6291518-6291519 (bg #192 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6782976-6815743
+ I-noeuds libres : 6625-6656
+Groupe 208 : (Blocs 6815744-6848511) csum 0x710e [ITABLE_ZEROED]
+ Bitmap de blocs à 6815744 (+0)
+  Bitmap d'i-noeuds à 6815760 (+16)
+ Table d'i-noeuds à 6815776-6815777 (+32)
+  32700 blocs libres, 25 i-noeuds libres, 4 répertoires, 25 i-noeuds non utilisés
+ Blocs libres : 6815812-6848511
+ I-noeuds libres : 6664-6688
+Groupe 209 : (Blocs 6848512-6881279) csum 0x6c7f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815745 (bg #208 + 1)
+  Bitmap d'i-noeuds à 6815761 (bg #208 + 17)
+ Table d'i-noeuds à 6815778-6815779 (bg #208 + 34)
+  32765 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6848515-6881279
+ I-noeuds libres : 6689-6720
+Groupe 210 : (Blocs 6881280-6914047) csum 0x77f3 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815746 (bg #208 + 2)
+  Bitmap d'i-noeuds à 6815762 (bg #208 + 18)
+ Table d'i-noeuds à 6815780-6815781 (bg #208 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6881280-6914047
+ I-noeuds libres : 6721-6752
+Groupe 211 : (Blocs 6914048-6946815) csum 0x27eb [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815747 (bg #208 + 3)
+  Bitmap d'i-noeuds à 6815763 (bg #208 + 19)
+ Table d'i-noeuds à 6815782-6815783 (bg #208 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6914048-6946815
+ I-noeuds libres : 6753-6784
+Groupe 212 : (Blocs 6946816-6979583) csum 0xd7a0 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815748 (bg #208 + 4)
+  Bitmap d'i-noeuds à 6815764 (bg #208 + 20)
+ Table d'i-noeuds à 6815784-6815785 (bg #208 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6946816-6979583
+ I-noeuds libres : 6785-6816
+Groupe 213 : (Blocs 6979584-7012351) csum 0x87b8 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815749 (bg #208 + 5)
+  Bitmap d'i-noeuds à 6815765 (bg #208 + 21)
+ Table d'i-noeuds à 6815786-6815787 (bg #208 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 6979584-7012351
+ I-noeuds libres : 6817-6848
+Groupe 214 : (Blocs 7012352-7045119) csum 0x7790 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815750 (bg #208 + 6)
+  Bitmap d'i-noeuds à 6815766 (bg #208 + 22)
+ Table d'i-noeuds à 6815788-6815789 (bg #208 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7012352-7045119
+ I-noeuds libres : 6849-6880
+Groupe 215 : (Blocs 7045120-7077887) csum 0x2788 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815751 (bg #208 + 7)
+  Bitmap d'i-noeuds à 6815767 (bg #208 + 23)
+ Table d'i-noeuds à 6815790-6815791 (bg #208 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7045120-7077887
+ I-noeuds libres : 6881-6912
+Groupe 216 : (Blocs 7077888-7110655) csum 0xd705 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815752 (bg #208 + 8)
+  Bitmap d'i-noeuds à 6815768 (bg #208 + 24)
+ Table d'i-noeuds à 6815792-6815793 (bg #208 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7077888-7110655
+ I-noeuds libres : 6913-6944
+Groupe 217 : (Blocs 7110656-7143423) csum 0x871d [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815753 (bg #208 + 9)
+  Bitmap d'i-noeuds à 6815769 (bg #208 + 25)
+ Table d'i-noeuds à 6815794-6815795 (bg #208 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7110656-7143423
+ I-noeuds libres : 6945-6976
+Groupe 218 : (Blocs 7143424-7176191) csum 0x7735 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815754 (bg #208 + 10)
+  Bitmap d'i-noeuds à 6815770 (bg #208 + 26)
+ Table d'i-noeuds à 6815796-6815797 (bg #208 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7143424-7176191
+ I-noeuds libres : 6977-7008
+Groupe 219 : (Blocs 7176192-7208959) csum 0x272d [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815755 (bg #208 + 11)
+  Bitmap d'i-noeuds à 6815771 (bg #208 + 27)
+ Table d'i-noeuds à 6815798-6815799 (bg #208 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7176192-7208959
+ I-noeuds libres : 7009-7040
+Groupe 220 : (Blocs 7208960-7241727) csum 0xd766 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815756 (bg #208 + 12)
+  Bitmap d'i-noeuds à 6815772 (bg #208 + 28)
+ Table d'i-noeuds à 6815800-6815801 (bg #208 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7208960-7241727
+ I-noeuds libres : 7041-7072
+Groupe 221 : (Blocs 7241728-7274495) csum 0x877e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815757 (bg #208 + 13)
+  Bitmap d'i-noeuds à 6815773 (bg #208 + 29)
+ Table d'i-noeuds à 6815802-6815803 (bg #208 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7241728-7274495
+ I-noeuds libres : 7073-7104
+Groupe 222 : (Blocs 7274496-7307263) csum 0x7756 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815758 (bg #208 + 14)
+  Bitmap d'i-noeuds à 6815774 (bg #208 + 30)
+ Table d'i-noeuds à 6815804-6815805 (bg #208 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7274496-7307263
+ I-noeuds libres : 7105-7136
+Groupe 223 : (Blocs 7307264-7340031) csum 0x274e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 6815759 (bg #208 + 15)
+  Bitmap d'i-noeuds à 6815775 (bg #208 + 31)
+ Table d'i-noeuds à 6815806-6815807 (bg #208 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7307264-7340031
+ I-noeuds libres : 7137-7168
+Groupe 224 : (Blocs 7340032-7372799) csum 0x4a74 [ITABLE_ZEROED]
+ Bitmap de blocs à 7340032 (+0)
+  Bitmap d'i-noeuds à 7340048 (+16)
+ Table d'i-noeuds à 7340064-7340065 (+32)
+  32700 blocs libres, 26 i-noeuds libres, 4 répertoires, 26 i-noeuds non utilisés
+ Blocs libres : 7340100-7372799
+ I-noeuds libres : 7175-7200
+Groupe 225 : (Blocs 7372800-7405567) csum 0x6aa2 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340033 (bg #224 + 1)
+  Bitmap d'i-noeuds à 7340049 (bg #224 + 17)
+ Table d'i-noeuds à 7340066-7340067 (bg #224 + 34)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 7201-7232
+Groupe 226 : (Blocs 7405568-7438335) csum 0x9a8a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340034 (bg #224 + 2)
+  Bitmap d'i-noeuds à 7340050 (bg #224 + 18)
+ Table d'i-noeuds à 7340068-7340069 (bg #224 + 36)
+  0 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 
+ I-noeuds libres : 7233-7264
+Groupe 227 : (Blocs 7438336-7471103) csum 0xd1b6 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340035 (bg #224 + 3)
+  Bitmap d'i-noeuds à 7340051 (bg #224 + 19)
+ Table d'i-noeuds à 7340070-7340071 (bg #224 + 38)
+  32766 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7438338-7471103
+ I-noeuds libres : 7265-7296
+Groupe 228 : (Blocs 7471104-7503871) csum 0xec6e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340036 (bg #224 + 4)
+  Bitmap d'i-noeuds à 7340052 (bg #224 + 20)
+ Table d'i-noeuds à 7340072-7340073 (bg #224 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7471104-7503871
+ I-noeuds libres : 7297-7328
+Groupe 229 : (Blocs 7503872-7536639) csum 0xbc76 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340037 (bg #224 + 5)
+  Bitmap d'i-noeuds à 7340053 (bg #224 + 21)
+ Table d'i-noeuds à 7340074-7340075 (bg #224 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7503872-7536639
+ I-noeuds libres : 7329-7360
+Groupe 230 : (Blocs 7536640-7569407) csum 0x4c5e [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340038 (bg #224 + 6)
+  Bitmap d'i-noeuds à 7340054 (bg #224 + 22)
+ Table d'i-noeuds à 7340076-7340077 (bg #224 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7536640-7569407
+ I-noeuds libres : 7361-7392
+Groupe 231 : (Blocs 7569408-7602175) csum 0x1c46 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340039 (bg #224 + 7)
+  Bitmap d'i-noeuds à 7340055 (bg #224 + 23)
+ Table d'i-noeuds à 7340078-7340079 (bg #224 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7569408-7602175
+ I-noeuds libres : 7393-7424
+Groupe 232 : (Blocs 7602176-7634943) csum 0xeccb [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340040 (bg #224 + 8)
+  Bitmap d'i-noeuds à 7340056 (bg #224 + 24)
+ Table d'i-noeuds à 7340080-7340081 (bg #224 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7602176-7634943
+ I-noeuds libres : 7425-7456
+Groupe 233 : (Blocs 7634944-7667711) csum 0xbcd3 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340041 (bg #224 + 9)
+  Bitmap d'i-noeuds à 7340057 (bg #224 + 25)
+ Table d'i-noeuds à 7340082-7340083 (bg #224 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7634944-7667711
+ I-noeuds libres : 7457-7488
+Groupe 234 : (Blocs 7667712-7700479) csum 0x4cfb [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340042 (bg #224 + 10)
+  Bitmap d'i-noeuds à 7340058 (bg #224 + 26)
+ Table d'i-noeuds à 7340084-7340085 (bg #224 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7667712-7700479
+ I-noeuds libres : 7489-7520
+Groupe 235 : (Blocs 7700480-7733247) csum 0x1ce3 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340043 (bg #224 + 11)
+  Bitmap d'i-noeuds à 7340059 (bg #224 + 27)
+ Table d'i-noeuds à 7340086-7340087 (bg #224 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7700480-7733247
+ I-noeuds libres : 7521-7552
+Groupe 236 : (Blocs 7733248-7766015) csum 0xeca8 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340044 (bg #224 + 12)
+  Bitmap d'i-noeuds à 7340060 (bg #224 + 28)
+ Table d'i-noeuds à 7340088-7340089 (bg #224 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7733248-7766015
+ I-noeuds libres : 7553-7584
+Groupe 237 : (Blocs 7766016-7798783) csum 0xbcb0 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340045 (bg #224 + 13)
+  Bitmap d'i-noeuds à 7340061 (bg #224 + 29)
+ Table d'i-noeuds à 7340090-7340091 (bg #224 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7766016-7798783
+ I-noeuds libres : 7585-7616
+Groupe 238 : (Blocs 7798784-7831551) csum 0x4c98 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340046 (bg #224 + 14)
+  Bitmap d'i-noeuds à 7340062 (bg #224 + 30)
+ Table d'i-noeuds à 7340092-7340093 (bg #224 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7798784-7831551
+ I-noeuds libres : 7617-7648
+Groupe 239 : (Blocs 7831552-7864319) csum 0x1c80 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7340047 (bg #224 + 15)
+  Bitmap d'i-noeuds à 7340063 (bg #224 + 31)
+ Table d'i-noeuds à 7340094-7340095 (bg #224 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7831552-7864319
+ I-noeuds libres : 7649-7680
+Groupe 240 : (Blocs 7864320-7897087) csum 0x5e72 [ITABLE_ZEROED]
+ Bitmap de blocs à 7864320 (+0)
+  Bitmap d'i-noeuds à 7864336 (+16)
+ Table d'i-noeuds à 7864352-7864353 (+32)
+  32700 blocs libres, 23 i-noeuds libres, 4 répertoires, 23 i-noeuds non utilisés
+ Blocs libres : 7864388-7897087
+ I-noeuds libres : 7690-7712
+Groupe 241 : (Blocs 7897088-7929855) csum 0x0d65 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864321 (bg #240 + 1)
+  Bitmap d'i-noeuds à 7864337 (bg #240 + 17)
+ Table d'i-noeuds à 7864354-7864355 (bg #240 + 34)
+  32763 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7897093-7929855
+ I-noeuds libres : 7713-7744
+Groupe 242 : (Blocs 7929856-7962623) csum 0x5a87 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864322 (bg #240 + 2)
+  Bitmap d'i-noeuds à 7864338 (bg #240 + 18)
+ Table d'i-noeuds à 7864356-7864357 (bg #240 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7929856-7962623
+ I-noeuds libres : 7745-7776
+Groupe 243 : (Blocs 7962624-7995391) csum 0x413c [INODE_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 7962624, Descripteurs de groupes à 7962625-7962632
+  Blocs réservés GDT à 7962633-7963656
+ Bitmap de blocs à 7864323 (bg #240 + 3)
+  Bitmap d'i-noeuds à 7864339 (bg #240 + 19)
+ Table d'i-noeuds à 7864358-7864359 (bg #240 + 38)
+  31735 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7963657-7995391
+ I-noeuds libres : 7777-7808
+Groupe 244 : (Blocs 7995392-8028159) csum 0xfad4 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864324 (bg #240 + 4)
+  Bitmap d'i-noeuds à 7864340 (bg #240 + 20)
+ Table d'i-noeuds à 7864360-7864361 (bg #240 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 7995392-8028159
+ I-noeuds libres : 7809-7840
+Groupe 245 : (Blocs 8028160-8060927) csum 0xaacc [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864325 (bg #240 + 5)
+  Bitmap d'i-noeuds à 7864341 (bg #240 + 21)
+ Table d'i-noeuds à 7864362-7864363 (bg #240 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8028160-8060927
+ I-noeuds libres : 7841-7872
+Groupe 246 : (Blocs 8060928-8093695) csum 0x5ae4 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864326 (bg #240 + 6)
+  Bitmap d'i-noeuds à 7864342 (bg #240 + 22)
+ Table d'i-noeuds à 7864364-7864365 (bg #240 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8060928-8093695
+ I-noeuds libres : 7873-7904
+Groupe 247 : (Blocs 8093696-8126463) csum 0x0afc [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864327 (bg #240 + 7)
+  Bitmap d'i-noeuds à 7864343 (bg #240 + 23)
+ Table d'i-noeuds à 7864366-7864367 (bg #240 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8093696-8126463
+ I-noeuds libres : 7905-7936
+Groupe 248 : (Blocs 8126464-8159231) csum 0xfa71 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864328 (bg #240 + 8)
+  Bitmap d'i-noeuds à 7864344 (bg #240 + 24)
+ Table d'i-noeuds à 7864368-7864369 (bg #240 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8126464-8159231
+ I-noeuds libres : 7937-7968
+Groupe 249 : (Blocs 8159232-8191999) csum 0xaa69 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864329 (bg #240 + 9)
+  Bitmap d'i-noeuds à 7864345 (bg #240 + 25)
+ Table d'i-noeuds à 7864370-7864371 (bg #240 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8159232-8191999
+ I-noeuds libres : 7969-8000
+Groupe 250 : (Blocs 8192000-8224767) csum 0x5a41 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864330 (bg #240 + 10)
+  Bitmap d'i-noeuds à 7864346 (bg #240 + 26)
+ Table d'i-noeuds à 7864372-7864373 (bg #240 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8192000-8224767
+ I-noeuds libres : 8001-8032
+Groupe 251 : (Blocs 8224768-8257535) csum 0x0a59 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864331 (bg #240 + 11)
+  Bitmap d'i-noeuds à 7864347 (bg #240 + 27)
+ Table d'i-noeuds à 7864374-7864375 (bg #240 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8224768-8257535
+ I-noeuds libres : 8033-8064
+Groupe 252 : (Blocs 8257536-8290303) csum 0xfa12 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864332 (bg #240 + 12)
+  Bitmap d'i-noeuds à 7864348 (bg #240 + 28)
+ Table d'i-noeuds à 7864376-7864377 (bg #240 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8257536-8290303
+ I-noeuds libres : 8065-8096
+Groupe 253 : (Blocs 8290304-8323071) csum 0xaa0a [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864333 (bg #240 + 13)
+  Bitmap d'i-noeuds à 7864349 (bg #240 + 29)
+ Table d'i-noeuds à 7864378-7864379 (bg #240 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8290304-8323071
+ I-noeuds libres : 8097-8128
+Groupe 254 : (Blocs 8323072-8355839) csum 0x5a22 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864334 (bg #240 + 14)
+  Bitmap d'i-noeuds à 7864350 (bg #240 + 30)
+ Table d'i-noeuds à 7864380-7864381 (bg #240 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8323072-8355839
+ I-noeuds libres : 8129-8160
+Groupe 255 : (Blocs 8355840-8388607) csum 0x69b9 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 7864335 (bg #240 + 15)
+  Bitmap d'i-noeuds à 7864351 (bg #240 + 31)
+ Table d'i-noeuds à 7864382-7864383 (bg #240 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8355840-8388607
+ I-noeuds libres : 8161-8192
+Groupe 256 : (Blocs 8388608-8421375) csum 0xa3f7 [ITABLE_ZEROED]
+ Bitmap de blocs à 8388608 (+0)
+  Bitmap d'i-noeuds à 8388624 (+16)
+ Table d'i-noeuds à 8388640-8388641 (+32)
+  32700 blocs libres, 27 i-noeuds libres, 4 répertoires, 27 i-noeuds non utilisés
+ Blocs libres : 8388676-8421375
+ I-noeuds libres : 8198-8224
+Groupe 257 : (Blocs 8421376-8454143) csum 0x4585 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388609 (bg #256 + 1)
+  Bitmap d'i-noeuds à 8388625 (bg #256 + 17)
+ Table d'i-noeuds à 8388642-8388643 (bg #256 + 34)
+  32767 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8421377-8454143
+ I-noeuds libres : 8225-8256
+Groupe 258 : (Blocs 8454144-8486911) csum 0xc651 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388610 (bg #256 + 2)
+  Bitmap d'i-noeuds à 8388626 (bg #256 + 18)
+ Table d'i-noeuds à 8388644-8388645 (bg #256 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8454144-8486911
+ I-noeuds libres : 8257-8288
+Groupe 259 : (Blocs 8486912-8519679) csum 0x9649 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388611 (bg #256 + 3)
+  Bitmap d'i-noeuds à 8388627 (bg #256 + 19)
+ Table d'i-noeuds à 8388646-8388647 (bg #256 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8486912-8519679
+ I-noeuds libres : 8289-8320
+Groupe 260 : (Blocs 8519680-8552447) csum 0x6602 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388612 (bg #256 + 4)
+  Bitmap d'i-noeuds à 8388628 (bg #256 + 20)
+ Table d'i-noeuds à 8388648-8388649 (bg #256 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8519680-8552447
+ I-noeuds libres : 8321-8352
+Groupe 261 : (Blocs 8552448-8585215) csum 0x361a [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388613 (bg #256 + 5)
+  Bitmap d'i-noeuds à 8388629 (bg #256 + 21)
+ Table d'i-noeuds à 8388650-8388651 (bg #256 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8552448-8585215
+ I-noeuds libres : 8353-8384
+Groupe 262 : (Blocs 8585216-8617983) csum 0xc632 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388614 (bg #256 + 6)
+  Bitmap d'i-noeuds à 8388630 (bg #256 + 22)
+ Table d'i-noeuds à 8388652-8388653 (bg #256 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8585216-8617983
+ I-noeuds libres : 8385-8416
+Groupe 263 : (Blocs 8617984-8650751) csum 0x962a [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388615 (bg #256 + 7)
+  Bitmap d'i-noeuds à 8388631 (bg #256 + 23)
+ Table d'i-noeuds à 8388654-8388655 (bg #256 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8617984-8650751
+ I-noeuds libres : 8417-8448
+Groupe 264 : (Blocs 8650752-8683519) csum 0x66a7 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388616 (bg #256 + 8)
+  Bitmap d'i-noeuds à 8388632 (bg #256 + 24)
+ Table d'i-noeuds à 8388656-8388657 (bg #256 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8650752-8683519
+ I-noeuds libres : 8449-8480
+Groupe 265 : (Blocs 8683520-8716287) csum 0x36bf [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388617 (bg #256 + 9)
+  Bitmap d'i-noeuds à 8388633 (bg #256 + 25)
+ Table d'i-noeuds à 8388658-8388659 (bg #256 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8683520-8716287
+ I-noeuds libres : 8481-8512
+Groupe 266 : (Blocs 8716288-8749055) csum 0xc697 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388618 (bg #256 + 10)
+  Bitmap d'i-noeuds à 8388634 (bg #256 + 26)
+ Table d'i-noeuds à 8388660-8388661 (bg #256 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8716288-8749055
+ I-noeuds libres : 8513-8544
+Groupe 267 : (Blocs 8749056-8781823) csum 0x968f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388619 (bg #256 + 11)
+  Bitmap d'i-noeuds à 8388635 (bg #256 + 27)
+ Table d'i-noeuds à 8388662-8388663 (bg #256 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8749056-8781823
+ I-noeuds libres : 8545-8576
+Groupe 268 : (Blocs 8781824-8814591) csum 0x66c4 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388620 (bg #256 + 12)
+  Bitmap d'i-noeuds à 8388636 (bg #256 + 28)
+ Table d'i-noeuds à 8388664-8388665 (bg #256 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8781824-8814591
+ I-noeuds libres : 8577-8608
+Groupe 269 : (Blocs 8814592-8847359) csum 0x36dc [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388621 (bg #256 + 13)
+  Bitmap d'i-noeuds à 8388637 (bg #256 + 29)
+ Table d'i-noeuds à 8388666-8388667 (bg #256 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8814592-8847359
+ I-noeuds libres : 8609-8640
+Groupe 270 : (Blocs 8847360-8880127) csum 0xc6f4 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388622 (bg #256 + 14)
+  Bitmap d'i-noeuds à 8388638 (bg #256 + 30)
+ Table d'i-noeuds à 8388668-8388669 (bg #256 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8847360-8880127
+ I-noeuds libres : 8641-8672
+Groupe 271 : (Blocs 8880128-8912895) csum 0x96ec [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8388623 (bg #256 + 15)
+  Bitmap d'i-noeuds à 8388639 (bg #256 + 31)
+ Table d'i-noeuds à 8388670-8388671 (bg #256 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8880128-8912895
+ I-noeuds libres : 8673-8704
+Groupe 272 : (Blocs 8912896-8945663) csum 0xb595 [ITABLE_ZEROED]
+ Bitmap de blocs à 8912896 (+0)
+  Bitmap d'i-noeuds à 8912912 (+16)
+ Table d'i-noeuds à 8912928-8912929 (+32)
+  32700 blocs libres, 25 i-noeuds libres, 4 répertoires, 25 i-noeuds non utilisés
+ Blocs libres : 8912964-8945663
+ I-noeuds libres : 8712-8736
+Groupe 273 : (Blocs 8945664-8978431) csum 0xa8e4 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912897 (bg #272 + 1)
+  Bitmap d'i-noeuds à 8912913 (bg #272 + 17)
+ Table d'i-noeuds à 8912930-8912931 (bg #272 + 34)
+  32765 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8945667-8978431
+ I-noeuds libres : 8737-8768
+Groupe 274 : (Blocs 8978432-9011199) csum 0xd0eb [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912898 (bg #272 + 2)
+  Bitmap d'i-noeuds à 8912914 (bg #272 + 18)
+ Table d'i-noeuds à 8912932-8912933 (bg #272 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 8978432-9011199
+ I-noeuds libres : 8769-8800
+Groupe 275 : (Blocs 9011200-9043967) csum 0x80f3 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912899 (bg #272 + 3)
+  Bitmap d'i-noeuds à 8912915 (bg #272 + 19)
+ Table d'i-noeuds à 8912934-8912935 (bg #272 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9011200-9043967
+ I-noeuds libres : 8801-8832
+Groupe 276 : (Blocs 9043968-9076735) csum 0x70b8 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912900 (bg #272 + 4)
+  Bitmap d'i-noeuds à 8912916 (bg #272 + 20)
+ Table d'i-noeuds à 8912936-8912937 (bg #272 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9043968-9076735
+ I-noeuds libres : 8833-8864
+Groupe 277 : (Blocs 9076736-9109503) csum 0x20a0 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912901 (bg #272 + 5)
+  Bitmap d'i-noeuds à 8912917 (bg #272 + 21)
+ Table d'i-noeuds à 8912938-8912939 (bg #272 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9076736-9109503
+ I-noeuds libres : 8865-8896
+Groupe 278 : (Blocs 9109504-9142271) csum 0xd088 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912902 (bg #272 + 6)
+  Bitmap d'i-noeuds à 8912918 (bg #272 + 22)
+ Table d'i-noeuds à 8912940-8912941 (bg #272 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9109504-9142271
+ I-noeuds libres : 8897-8928
+Groupe 279 : (Blocs 9142272-9175039) csum 0x8090 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912903 (bg #272 + 7)
+  Bitmap d'i-noeuds à 8912919 (bg #272 + 23)
+ Table d'i-noeuds à 8912942-8912943 (bg #272 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9142272-9175039
+ I-noeuds libres : 8929-8960
+Groupe 280 : (Blocs 9175040-9207807) csum 0x701d [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912904 (bg #272 + 8)
+  Bitmap d'i-noeuds à 8912920 (bg #272 + 24)
+ Table d'i-noeuds à 8912944-8912945 (bg #272 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9175040-9207807
+ I-noeuds libres : 8961-8992
+Groupe 281 : (Blocs 9207808-9240575) csum 0x2005 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912905 (bg #272 + 9)
+  Bitmap d'i-noeuds à 8912921 (bg #272 + 25)
+ Table d'i-noeuds à 8912946-8912947 (bg #272 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9207808-9240575
+ I-noeuds libres : 8993-9024
+Groupe 282 : (Blocs 9240576-9273343) csum 0xd02d [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912906 (bg #272 + 10)
+  Bitmap d'i-noeuds à 8912922 (bg #272 + 26)
+ Table d'i-noeuds à 8912948-8912949 (bg #272 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9240576-9273343
+ I-noeuds libres : 9025-9056
+Groupe 283 : (Blocs 9273344-9306111) csum 0x8035 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912907 (bg #272 + 11)
+  Bitmap d'i-noeuds à 8912923 (bg #272 + 27)
+ Table d'i-noeuds à 8912950-8912951 (bg #272 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9273344-9306111
+ I-noeuds libres : 9057-9088
+Groupe 284 : (Blocs 9306112-9338879) csum 0x707e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912908 (bg #272 + 12)
+  Bitmap d'i-noeuds à 8912924 (bg #272 + 28)
+ Table d'i-noeuds à 8912952-8912953 (bg #272 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9306112-9338879
+ I-noeuds libres : 9089-9120
+Groupe 285 : (Blocs 9338880-9371647) csum 0x2066 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912909 (bg #272 + 13)
+  Bitmap d'i-noeuds à 8912925 (bg #272 + 29)
+ Table d'i-noeuds à 8912954-8912955 (bg #272 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9338880-9371647
+ I-noeuds libres : 9121-9152
+Groupe 286 : (Blocs 9371648-9404415) csum 0xd04e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912910 (bg #272 + 14)
+  Bitmap d'i-noeuds à 8912926 (bg #272 + 30)
+ Table d'i-noeuds à 8912956-8912957 (bg #272 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9371648-9404415
+ I-noeuds libres : 9153-9184
+Groupe 287 : (Blocs 9404416-9437183) csum 0x8056 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 8912911 (bg #272 + 15)
+  Bitmap d'i-noeuds à 8912927 (bg #272 + 31)
+ Table d'i-noeuds à 8912958-8912959 (bg #272 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9404416-9437183
+ I-noeuds libres : 9185-9216
+Groupe 288 : (Blocs 9437184-9469951) csum 0xd5f5 [ITABLE_ZEROED]
+ Bitmap de blocs à 9437184 (+0)
+  Bitmap d'i-noeuds à 9437200 (+16)
+ Table d'i-noeuds à 9437216-9437217 (+32)
+  32701 blocs libres, 29 i-noeuds libres, 3 répertoires, 29 i-noeuds non utilisés
+ Blocs libres : 9437251-9469951
+ I-noeuds libres : 9220-9248
+Groupe 289 : (Blocs 9469952-9502719) csum 0x1b0d [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437185 (bg #288 + 1)
+  Bitmap d'i-noeuds à 9437201 (bg #288 + 17)
+ Table d'i-noeuds à 9437218-9437219 (bg #288 + 34)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9469952-9502719
+ I-noeuds libres : 9249-9280
+Groupe 290 : (Blocs 9502720-9535487) csum 0xeb25 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437186 (bg #288 + 2)
+  Bitmap d'i-noeuds à 9437202 (bg #288 + 18)
+ Table d'i-noeuds à 9437220-9437221 (bg #288 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9502720-9535487
+ I-noeuds libres : 9281-9312
+Groupe 291 : (Blocs 9535488-9568255) csum 0xbb3d [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437187 (bg #288 + 3)
+  Bitmap d'i-noeuds à 9437203 (bg #288 + 19)
+ Table d'i-noeuds à 9437222-9437223 (bg #288 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9535488-9568255
+ I-noeuds libres : 9313-9344
+Groupe 292 : (Blocs 9568256-9601023) csum 0x4b76 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437188 (bg #288 + 4)
+  Bitmap d'i-noeuds à 9437204 (bg #288 + 20)
+ Table d'i-noeuds à 9437224-9437225 (bg #288 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9568256-9601023
+ I-noeuds libres : 9345-9376
+Groupe 293 : (Blocs 9601024-9633791) csum 0x1b6e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437189 (bg #288 + 5)
+  Bitmap d'i-noeuds à 9437205 (bg #288 + 21)
+ Table d'i-noeuds à 9437226-9437227 (bg #288 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9601024-9633791
+ I-noeuds libres : 9377-9408
+Groupe 294 : (Blocs 9633792-9666559) csum 0xeb46 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437190 (bg #288 + 6)
+  Bitmap d'i-noeuds à 9437206 (bg #288 + 22)
+ Table d'i-noeuds à 9437228-9437229 (bg #288 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9633792-9666559
+ I-noeuds libres : 9409-9440
+Groupe 295 : (Blocs 9666560-9699327) csum 0xbb5e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437191 (bg #288 + 7)
+  Bitmap d'i-noeuds à 9437207 (bg #288 + 23)
+ Table d'i-noeuds à 9437230-9437231 (bg #288 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9666560-9699327
+ I-noeuds libres : 9441-9472
+Groupe 296 : (Blocs 9699328-9732095) csum 0x4bd3 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437192 (bg #288 + 8)
+  Bitmap d'i-noeuds à 9437208 (bg #288 + 24)
+ Table d'i-noeuds à 9437232-9437233 (bg #288 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9699328-9732095
+ I-noeuds libres : 9473-9504
+Groupe 297 : (Blocs 9732096-9764863) csum 0x1bcb [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437193 (bg #288 + 9)
+  Bitmap d'i-noeuds à 9437209 (bg #288 + 25)
+ Table d'i-noeuds à 9437234-9437235 (bg #288 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9732096-9764863
+ I-noeuds libres : 9505-9536
+Groupe 298 : (Blocs 9764864-9797631) csum 0xebe3 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437194 (bg #288 + 10)
+  Bitmap d'i-noeuds à 9437210 (bg #288 + 26)
+ Table d'i-noeuds à 9437236-9437237 (bg #288 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9764864-9797631
+ I-noeuds libres : 9537-9568
+Groupe 299 : (Blocs 9797632-9830399) csum 0xbbfb [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437195 (bg #288 + 11)
+  Bitmap d'i-noeuds à 9437211 (bg #288 + 27)
+ Table d'i-noeuds à 9437238-9437239 (bg #288 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9797632-9830399
+ I-noeuds libres : 9569-9600
+Groupe 300 : (Blocs 9830400-9863167) csum 0x4bb0 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437196 (bg #288 + 12)
+  Bitmap d'i-noeuds à 9437212 (bg #288 + 28)
+ Table d'i-noeuds à 9437240-9437241 (bg #288 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9830400-9863167
+ I-noeuds libres : 9601-9632
+Groupe 301 : (Blocs 9863168-9895935) csum 0x1ba8 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437197 (bg #288 + 13)
+  Bitmap d'i-noeuds à 9437213 (bg #288 + 29)
+ Table d'i-noeuds à 9437242-9437243 (bg #288 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9863168-9895935
+ I-noeuds libres : 9633-9664
+Groupe 302 : (Blocs 9895936-9928703) csum 0xeb80 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437198 (bg #288 + 14)
+  Bitmap d'i-noeuds à 9437214 (bg #288 + 30)
+ Table d'i-noeuds à 9437244-9437245 (bg #288 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9895936-9928703
+ I-noeuds libres : 9665-9696
+Groupe 303 : (Blocs 9928704-9961471) csum 0xbb98 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9437199 (bg #288 + 15)
+  Bitmap d'i-noeuds à 9437215 (bg #288 + 31)
+ Table d'i-noeuds à 9437246-9437247 (bg #288 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9928704-9961471
+ I-noeuds libres : 9697-9728
+Groupe 304 : (Blocs 9961472-9994239) csum 0xc323 [ITABLE_ZEROED]
+ Bitmap de blocs à 9961472 (+0)
+  Bitmap d'i-noeuds à 9961488 (+16)
+ Table d'i-noeuds à 9961504-9961505 (+32)
+  32701 blocs libres, 28 i-noeuds libres, 3 répertoires, 28 i-noeuds non utilisés
+ Blocs libres : 9961539-9994239
+ I-noeuds libres : 9733-9760
+Groupe 305 : (Blocs 9994240-10027007) csum 0x7e4b [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961473 (bg #304 + 1)
+  Bitmap d'i-noeuds à 9961489 (bg #304 + 17)
+ Table d'i-noeuds à 9961506-9961507 (bg #304 + 34)
+  32767 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 9994241-10027007
+ I-noeuds libres : 9761-9792
+Groupe 306 : (Blocs 10027008-10059775) csum 0xfd9f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961474 (bg #304 + 2)
+  Bitmap d'i-noeuds à 9961490 (bg #304 + 18)
+ Table d'i-noeuds à 9961508-9961509 (bg #304 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10027008-10059775
+ I-noeuds libres : 9793-9824
+Groupe 307 : (Blocs 10059776-10092543) csum 0xad87 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961475 (bg #304 + 3)
+  Bitmap d'i-noeuds à 9961491 (bg #304 + 19)
+ Table d'i-noeuds à 9961510-9961511 (bg #304 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10059776-10092543
+ I-noeuds libres : 9825-9856
+Groupe 308 : (Blocs 10092544-10125311) csum 0x5dcc [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961476 (bg #304 + 4)
+  Bitmap d'i-noeuds à 9961492 (bg #304 + 20)
+ Table d'i-noeuds à 9961512-9961513 (bg #304 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10092544-10125311
+ I-noeuds libres : 9857-9888
+Groupe 309 : (Blocs 10125312-10158079) csum 0x0dd4 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961477 (bg #304 + 5)
+  Bitmap d'i-noeuds à 9961493 (bg #304 + 21)
+ Table d'i-noeuds à 9961514-9961515 (bg #304 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10125312-10158079
+ I-noeuds libres : 9889-9920
+Groupe 310 : (Blocs 10158080-10190847) csum 0xfdfc [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961478 (bg #304 + 6)
+  Bitmap d'i-noeuds à 9961494 (bg #304 + 22)
+ Table d'i-noeuds à 9961516-9961517 (bg #304 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10158080-10190847
+ I-noeuds libres : 9921-9952
+Groupe 311 : (Blocs 10190848-10223615) csum 0xade4 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961479 (bg #304 + 7)
+  Bitmap d'i-noeuds à 9961495 (bg #304 + 23)
+ Table d'i-noeuds à 9961518-9961519 (bg #304 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10190848-10223615
+ I-noeuds libres : 9953-9984
+Groupe 312 : (Blocs 10223616-10256383) csum 0x5d69 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961480 (bg #304 + 8)
+  Bitmap d'i-noeuds à 9961496 (bg #304 + 24)
+ Table d'i-noeuds à 9961520-9961521 (bg #304 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10223616-10256383
+ I-noeuds libres : 9985-10016
+Groupe 313 : (Blocs 10256384-10289151) csum 0x0d71 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961481 (bg #304 + 9)
+  Bitmap d'i-noeuds à 9961497 (bg #304 + 25)
+ Table d'i-noeuds à 9961522-9961523 (bg #304 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10256384-10289151
+ I-noeuds libres : 10017-10048
+Groupe 314 : (Blocs 10289152-10321919) csum 0xfd59 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961482 (bg #304 + 10)
+  Bitmap d'i-noeuds à 9961498 (bg #304 + 26)
+ Table d'i-noeuds à 9961524-9961525 (bg #304 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10289152-10321919
+ I-noeuds libres : 10049-10080
+Groupe 315 : (Blocs 10321920-10354687) csum 0xad41 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961483 (bg #304 + 11)
+  Bitmap d'i-noeuds à 9961499 (bg #304 + 27)
+ Table d'i-noeuds à 9961526-9961527 (bg #304 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10321920-10354687
+ I-noeuds libres : 10081-10112
+Groupe 316 : (Blocs 10354688-10387455) csum 0x5d0a [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961484 (bg #304 + 12)
+  Bitmap d'i-noeuds à 9961500 (bg #304 + 28)
+ Table d'i-noeuds à 9961528-9961529 (bg #304 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10354688-10387455
+ I-noeuds libres : 10113-10144
+Groupe 317 : (Blocs 10387456-10420223) csum 0x0d12 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961485 (bg #304 + 13)
+  Bitmap d'i-noeuds à 9961501 (bg #304 + 29)
+ Table d'i-noeuds à 9961530-9961531 (bg #304 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10387456-10420223
+ I-noeuds libres : 10145-10176
+Groupe 318 : (Blocs 10420224-10452991) csum 0xfd3a [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961486 (bg #304 + 14)
+  Bitmap d'i-noeuds à 9961502 (bg #304 + 30)
+ Table d'i-noeuds à 9961532-9961533 (bg #304 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10420224-10452991
+ I-noeuds libres : 10177-10208
+Groupe 319 : (Blocs 10452992-10485759) csum 0xad22 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 9961487 (bg #304 + 15)
+  Bitmap d'i-noeuds à 9961503 (bg #304 + 31)
+ Table d'i-noeuds à 9961534-9961535 (bg #304 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10452992-10485759
+ I-noeuds libres : 10209-10240
+Groupe 320 : (Blocs 10485760-10518527) csum 0xa269 [ITABLE_ZEROED]
+ Bitmap de blocs à 10485760 (+0)
+  Bitmap d'i-noeuds à 10485776 (+16)
+ Table d'i-noeuds à 10485792-10485793 (+32)
+  32701 blocs libres, 29 i-noeuds libres, 3 répertoires, 29 i-noeuds non utilisés
+ Blocs libres : 10485827-10518527
+ I-noeuds libres : 10244-10272
+Groupe 321 : (Blocs 10518528-10551295) csum 0x6c91 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485761 (bg #320 + 1)
+  Bitmap d'i-noeuds à 10485777 (bg #320 + 17)
+ Table d'i-noeuds à 10485794-10485795 (bg #320 + 34)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10518528-10551295
+ I-noeuds libres : 10273-10304
+Groupe 322 : (Blocs 10551296-10584063) csum 0x9cb9 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485762 (bg #320 + 2)
+  Bitmap d'i-noeuds à 10485778 (bg #320 + 18)
+ Table d'i-noeuds à 10485796-10485797 (bg #320 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10551296-10584063
+ I-noeuds libres : 10305-10336
+Groupe 323 : (Blocs 10584064-10616831) csum 0xcca1 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485763 (bg #320 + 3)
+  Bitmap d'i-noeuds à 10485779 (bg #320 + 19)
+ Table d'i-noeuds à 10485798-10485799 (bg #320 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10584064-10616831
+ I-noeuds libres : 10337-10368
+Groupe 324 : (Blocs 10616832-10649599) csum 0x3cea [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485764 (bg #320 + 4)
+  Bitmap d'i-noeuds à 10485780 (bg #320 + 20)
+ Table d'i-noeuds à 10485800-10485801 (bg #320 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10616832-10649599
+ I-noeuds libres : 10369-10400
+Groupe 325 : (Blocs 10649600-10682367) csum 0x6cf2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485765 (bg #320 + 5)
+  Bitmap d'i-noeuds à 10485781 (bg #320 + 21)
+ Table d'i-noeuds à 10485802-10485803 (bg #320 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10649600-10682367
+ I-noeuds libres : 10401-10432
+Groupe 326 : (Blocs 10682368-10715135) csum 0x9cda [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485766 (bg #320 + 6)
+  Bitmap d'i-noeuds à 10485782 (bg #320 + 22)
+ Table d'i-noeuds à 10485804-10485805 (bg #320 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10682368-10715135
+ I-noeuds libres : 10433-10464
+Groupe 327 : (Blocs 10715136-10747903) csum 0xccc2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485767 (bg #320 + 7)
+  Bitmap d'i-noeuds à 10485783 (bg #320 + 23)
+ Table d'i-noeuds à 10485806-10485807 (bg #320 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10715136-10747903
+ I-noeuds libres : 10465-10496
+Groupe 328 : (Blocs 10747904-10780671) csum 0x3c4f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485768 (bg #320 + 8)
+  Bitmap d'i-noeuds à 10485784 (bg #320 + 24)
+ Table d'i-noeuds à 10485808-10485809 (bg #320 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10747904-10780671
+ I-noeuds libres : 10497-10528
+Groupe 329 : (Blocs 10780672-10813439) csum 0x6c57 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485769 (bg #320 + 9)
+  Bitmap d'i-noeuds à 10485785 (bg #320 + 25)
+ Table d'i-noeuds à 10485810-10485811 (bg #320 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10780672-10813439
+ I-noeuds libres : 10529-10560
+Groupe 330 : (Blocs 10813440-10846207) csum 0x9c7f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485770 (bg #320 + 10)
+  Bitmap d'i-noeuds à 10485786 (bg #320 + 26)
+ Table d'i-noeuds à 10485812-10485813 (bg #320 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10813440-10846207
+ I-noeuds libres : 10561-10592
+Groupe 331 : (Blocs 10846208-10878975) csum 0xcc67 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485771 (bg #320 + 11)
+  Bitmap d'i-noeuds à 10485787 (bg #320 + 27)
+ Table d'i-noeuds à 10485814-10485815 (bg #320 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10846208-10878975
+ I-noeuds libres : 10593-10624
+Groupe 332 : (Blocs 10878976-10911743) csum 0x3c2c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485772 (bg #320 + 12)
+  Bitmap d'i-noeuds à 10485788 (bg #320 + 28)
+ Table d'i-noeuds à 10485816-10485817 (bg #320 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10878976-10911743
+ I-noeuds libres : 10625-10656
+Groupe 333 : (Blocs 10911744-10944511) csum 0x6c34 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485773 (bg #320 + 13)
+  Bitmap d'i-noeuds à 10485789 (bg #320 + 29)
+ Table d'i-noeuds à 10485818-10485819 (bg #320 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10911744-10944511
+ I-noeuds libres : 10657-10688
+Groupe 334 : (Blocs 10944512-10977279) csum 0x9c1c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485774 (bg #320 + 14)
+  Bitmap d'i-noeuds à 10485790 (bg #320 + 30)
+ Table d'i-noeuds à 10485820-10485821 (bg #320 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10944512-10977279
+ I-noeuds libres : 10689-10720
+Groupe 335 : (Blocs 10977280-11010047) csum 0xcc04 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 10485775 (bg #320 + 15)
+  Bitmap d'i-noeuds à 10485791 (bg #320 + 31)
+ Table d'i-noeuds à 10485822-10485823 (bg #320 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 10977280-11010047
+ I-noeuds libres : 10721-10752
+Groupe 336 : (Blocs 11010048-11042815) csum 0xb4bf [ITABLE_ZEROED]
+ Bitmap de blocs à 11010048 (+0)
+  Bitmap d'i-noeuds à 11010064 (+16)
+ Table d'i-noeuds à 11010080-11010081 (+32)
+  32701 blocs libres, 28 i-noeuds libres, 3 répertoires, 28 i-noeuds non utilisés
+ Blocs libres : 11010115-11042815
+ I-noeuds libres : 10757-10784
+Groupe 337 : (Blocs 11042816-11075583) csum 0x09d7 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010049 (bg #336 + 1)
+  Bitmap d'i-noeuds à 11010065 (bg #336 + 17)
+ Table d'i-noeuds à 11010082-11010083 (bg #336 + 34)
+  32767 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11042817-11075583
+ I-noeuds libres : 10785-10816
+Groupe 338 : (Blocs 11075584-11108351) csum 0x8a03 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010050 (bg #336 + 2)
+  Bitmap d'i-noeuds à 11010066 (bg #336 + 18)
+ Table d'i-noeuds à 11010084-11010085 (bg #336 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11075584-11108351
+ I-noeuds libres : 10817-10848
+Groupe 339 : (Blocs 11108352-11141119) csum 0xda1b [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010051 (bg #336 + 3)
+  Bitmap d'i-noeuds à 11010067 (bg #336 + 19)
+ Table d'i-noeuds à 11010086-11010087 (bg #336 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11108352-11141119
+ I-noeuds libres : 10849-10880
+Groupe 340 : (Blocs 11141120-11173887) csum 0x2a50 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010052 (bg #336 + 4)
+  Bitmap d'i-noeuds à 11010068 (bg #336 + 20)
+ Table d'i-noeuds à 11010088-11010089 (bg #336 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11141120-11173887
+ I-noeuds libres : 10881-10912
+Groupe 341 : (Blocs 11173888-11206655) csum 0x7a48 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010053 (bg #336 + 5)
+  Bitmap d'i-noeuds à 11010069 (bg #336 + 21)
+ Table d'i-noeuds à 11010090-11010091 (bg #336 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11173888-11206655
+ I-noeuds libres : 10913-10944
+Groupe 342 : (Blocs 11206656-11239423) csum 0x8a60 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010054 (bg #336 + 6)
+  Bitmap d'i-noeuds à 11010070 (bg #336 + 22)
+ Table d'i-noeuds à 11010092-11010093 (bg #336 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11206656-11239423
+ I-noeuds libres : 10945-10976
+Groupe 343 : (Blocs 11239424-11272191) csum 0x91db [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ superbloc Secours à 11239424, Descripteurs de groupes à 11239425-11239432
+  Blocs réservés GDT à 11239433-11240456
+ Bitmap de blocs à 11010055 (bg #336 + 7)
+  Bitmap d'i-noeuds à 11010071 (bg #336 + 23)
+ Table d'i-noeuds à 11010094-11010095 (bg #336 + 46)
+  31735 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11240457-11272191
+ I-noeuds libres : 10977-11008
+Groupe 344 : (Blocs 11272192-11304959) csum 0x2af5 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010056 (bg #336 + 8)
+  Bitmap d'i-noeuds à 11010072 (bg #336 + 24)
+ Table d'i-noeuds à 11010096-11010097 (bg #336 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11272192-11304959
+ I-noeuds libres : 11009-11040
+Groupe 345 : (Blocs 11304960-11337727) csum 0x7aed [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010057 (bg #336 + 9)
+  Bitmap d'i-noeuds à 11010073 (bg #336 + 25)
+ Table d'i-noeuds à 11010098-11010099 (bg #336 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11304960-11337727
+ I-noeuds libres : 11041-11072
+Groupe 346 : (Blocs 11337728-11370495) csum 0x8ac5 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010058 (bg #336 + 10)
+  Bitmap d'i-noeuds à 11010074 (bg #336 + 26)
+ Table d'i-noeuds à 11010100-11010101 (bg #336 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11337728-11370495
+ I-noeuds libres : 11073-11104
+Groupe 347 : (Blocs 11370496-11403263) csum 0xdadd [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010059 (bg #336 + 11)
+  Bitmap d'i-noeuds à 11010075 (bg #336 + 27)
+ Table d'i-noeuds à 11010102-11010103 (bg #336 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11370496-11403263
+ I-noeuds libres : 11105-11136
+Groupe 348 : (Blocs 11403264-11436031) csum 0x2a96 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010060 (bg #336 + 12)
+  Bitmap d'i-noeuds à 11010076 (bg #336 + 28)
+ Table d'i-noeuds à 11010104-11010105 (bg #336 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11403264-11436031
+ I-noeuds libres : 11137-11168
+Groupe 349 : (Blocs 11436032-11468799) csum 0x7a8e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010061 (bg #336 + 13)
+  Bitmap d'i-noeuds à 11010077 (bg #336 + 29)
+ Table d'i-noeuds à 11010106-11010107 (bg #336 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11436032-11468799
+ I-noeuds libres : 11169-11200
+Groupe 350 : (Blocs 11468800-11501567) csum 0x8aa6 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010062 (bg #336 + 14)
+  Bitmap d'i-noeuds à 11010078 (bg #336 + 30)
+ Table d'i-noeuds à 11010108-11010109 (bg #336 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11468800-11501567
+ I-noeuds libres : 11201-11232
+Groupe 351 : (Blocs 11501568-11534335) csum 0xdabe [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11010063 (bg #336 + 15)
+  Bitmap d'i-noeuds à 11010079 (bg #336 + 31)
+ Table d'i-noeuds à 11010110-11010111 (bg #336 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11501568-11534335
+ I-noeuds libres : 11233-11264
+Groupe 352 : (Blocs 11534336-11567103) csum 0x8e75 [ITABLE_ZEROED]
+ Bitmap de blocs à 11534336 (+0)
+  Bitmap d'i-noeuds à 11534352 (+16)
+ Table d'i-noeuds à 11534368-11534369 (+32)
+  32701 blocs libres, 27 i-noeuds libres, 3 répertoires, 27 i-noeuds non utilisés
+ Blocs libres : 11534403-11567103
+ I-noeuds libres : 11270-11296
+Groupe 353 : (Blocs 11567104-11599871) csum 0xeff5 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534337 (bg #352 + 1)
+  Bitmap d'i-noeuds à 11534353 (bg #352 + 17)
+ Table d'i-noeuds à 11534370-11534371 (bg #352 + 34)
+  32766 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11567106-11599871
+ I-noeuds libres : 11297-11328
+Groupe 354 : (Blocs 11599872-11632639) csum 0xb1cd [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534338 (bg #352 + 2)
+  Bitmap d'i-noeuds à 11534354 (bg #352 + 18)
+ Table d'i-noeuds à 11534372-11534373 (bg #352 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11599872-11632639
+ I-noeuds libres : 11329-11360
+Groupe 355 : (Blocs 11632640-11665407) csum 0xe1d5 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534339 (bg #352 + 3)
+  Bitmap d'i-noeuds à 11534355 (bg #352 + 19)
+ Table d'i-noeuds à 11534374-11534375 (bg #352 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11632640-11665407
+ I-noeuds libres : 11361-11392
+Groupe 356 : (Blocs 11665408-11698175) csum 0x119e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534340 (bg #352 + 4)
+  Bitmap d'i-noeuds à 11534356 (bg #352 + 20)
+ Table d'i-noeuds à 11534376-11534377 (bg #352 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11665408-11698175
+ I-noeuds libres : 11393-11424
+Groupe 357 : (Blocs 11698176-11730943) csum 0x4186 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534341 (bg #352 + 5)
+  Bitmap d'i-noeuds à 11534357 (bg #352 + 21)
+ Table d'i-noeuds à 11534378-11534379 (bg #352 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11698176-11730943
+ I-noeuds libres : 11425-11456
+Groupe 358 : (Blocs 11730944-11763711) csum 0xb1ae [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534342 (bg #352 + 6)
+  Bitmap d'i-noeuds à 11534358 (bg #352 + 22)
+ Table d'i-noeuds à 11534380-11534381 (bg #352 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11730944-11763711
+ I-noeuds libres : 11457-11488
+Groupe 359 : (Blocs 11763712-11796479) csum 0xe1b6 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534343 (bg #352 + 7)
+  Bitmap d'i-noeuds à 11534359 (bg #352 + 23)
+ Table d'i-noeuds à 11534382-11534383 (bg #352 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11763712-11796479
+ I-noeuds libres : 11489-11520
+Groupe 360 : (Blocs 11796480-11829247) csum 0x113b [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534344 (bg #352 + 8)
+  Bitmap d'i-noeuds à 11534360 (bg #352 + 24)
+ Table d'i-noeuds à 11534384-11534385 (bg #352 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11796480-11829247
+ I-noeuds libres : 11521-11552
+Groupe 361 : (Blocs 11829248-11862015) csum 0x4123 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534345 (bg #352 + 9)
+  Bitmap d'i-noeuds à 11534361 (bg #352 + 25)
+ Table d'i-noeuds à 11534386-11534387 (bg #352 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11829248-11862015
+ I-noeuds libres : 11553-11584
+Groupe 362 : (Blocs 11862016-11894783) csum 0xb10b [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534346 (bg #352 + 10)
+  Bitmap d'i-noeuds à 11534362 (bg #352 + 26)
+ Table d'i-noeuds à 11534388-11534389 (bg #352 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11862016-11894783
+ I-noeuds libres : 11585-11616
+Groupe 363 : (Blocs 11894784-11927551) csum 0xe113 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534347 (bg #352 + 11)
+  Bitmap d'i-noeuds à 11534363 (bg #352 + 27)
+ Table d'i-noeuds à 11534390-11534391 (bg #352 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11894784-11927551
+ I-noeuds libres : 11617-11648
+Groupe 364 : (Blocs 11927552-11960319) csum 0x1158 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534348 (bg #352 + 12)
+  Bitmap d'i-noeuds à 11534364 (bg #352 + 28)
+ Table d'i-noeuds à 11534392-11534393 (bg #352 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11927552-11960319
+ I-noeuds libres : 11649-11680
+Groupe 365 : (Blocs 11960320-11993087) csum 0x4140 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534349 (bg #352 + 13)
+  Bitmap d'i-noeuds à 11534365 (bg #352 + 29)
+ Table d'i-noeuds à 11534394-11534395 (bg #352 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11960320-11993087
+ I-noeuds libres : 11681-11712
+Groupe 366 : (Blocs 11993088-12025855) csum 0xb168 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534350 (bg #352 + 14)
+  Bitmap d'i-noeuds à 11534366 (bg #352 + 30)
+ Table d'i-noeuds à 11534396-11534397 (bg #352 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 11993088-12025855
+ I-noeuds libres : 11713-11744
+Groupe 367 : (Blocs 12025856-12058623) csum 0xe170 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 11534351 (bg #352 + 15)
+  Bitmap d'i-noeuds à 11534367 (bg #352 + 31)
+ Table d'i-noeuds à 11534398-11534399 (bg #352 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12025856-12058623
+ I-noeuds libres : 11745-11776
+Groupe 368 : (Blocs 12058624-12091391) csum 0x98cf [ITABLE_ZEROED]
+ Bitmap de blocs à 12058624 (+0)
+  Bitmap d'i-noeuds à 12058640 (+16)
+ Table d'i-noeuds à 12058656-12058657 (+32)
+  32701 blocs libres, 27 i-noeuds libres, 3 répertoires, 27 i-noeuds non utilisés
+ Blocs libres : 12058691-12091391
+ I-noeuds libres : 11782-11808
+Groupe 369 : (Blocs 12091392-12124159) csum 0xf94f [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058625 (bg #368 + 1)
+  Bitmap d'i-noeuds à 12058641 (bg #368 + 17)
+ Table d'i-noeuds à 12058658-12058659 (bg #368 + 34)
+  32766 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12091394-12124159
+ I-noeuds libres : 11809-11840
+Groupe 370 : (Blocs 12124160-12156927) csum 0xa777 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058626 (bg #368 + 2)
+  Bitmap d'i-noeuds à 12058642 (bg #368 + 18)
+ Table d'i-noeuds à 12058660-12058661 (bg #368 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12124160-12156927
+ I-noeuds libres : 11841-11872
+Groupe 371 : (Blocs 12156928-12189695) csum 0xf76f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058627 (bg #368 + 3)
+  Bitmap d'i-noeuds à 12058643 (bg #368 + 19)
+ Table d'i-noeuds à 12058662-12058663 (bg #368 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12156928-12189695
+ I-noeuds libres : 11873-11904
+Groupe 372 : (Blocs 12189696-12222463) csum 0x0724 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058628 (bg #368 + 4)
+  Bitmap d'i-noeuds à 12058644 (bg #368 + 20)
+ Table d'i-noeuds à 12058664-12058665 (bg #368 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12189696-12222463
+ I-noeuds libres : 11905-11936
+Groupe 373 : (Blocs 12222464-12255231) csum 0x573c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058629 (bg #368 + 5)
+  Bitmap d'i-noeuds à 12058645 (bg #368 + 21)
+ Table d'i-noeuds à 12058666-12058667 (bg #368 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12222464-12255231
+ I-noeuds libres : 11937-11968
+Groupe 374 : (Blocs 12255232-12287999) csum 0xa714 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058630 (bg #368 + 6)
+  Bitmap d'i-noeuds à 12058646 (bg #368 + 22)
+ Table d'i-noeuds à 12058668-12058669 (bg #368 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12255232-12287999
+ I-noeuds libres : 11969-12000
+Groupe 375 : (Blocs 12288000-12320767) csum 0xf70c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058631 (bg #368 + 7)
+  Bitmap d'i-noeuds à 12058647 (bg #368 + 23)
+ Table d'i-noeuds à 12058670-12058671 (bg #368 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12288000-12320767
+ I-noeuds libres : 12001-12032
+Groupe 376 : (Blocs 12320768-12353535) csum 0x0781 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058632 (bg #368 + 8)
+  Bitmap d'i-noeuds à 12058648 (bg #368 + 24)
+ Table d'i-noeuds à 12058672-12058673 (bg #368 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12320768-12353535
+ I-noeuds libres : 12033-12064
+Groupe 377 : (Blocs 12353536-12386303) csum 0x5799 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058633 (bg #368 + 9)
+  Bitmap d'i-noeuds à 12058649 (bg #368 + 25)
+ Table d'i-noeuds à 12058674-12058675 (bg #368 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12353536-12386303
+ I-noeuds libres : 12065-12096
+Groupe 378 : (Blocs 12386304-12419071) csum 0xa7b1 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058634 (bg #368 + 10)
+  Bitmap d'i-noeuds à 12058650 (bg #368 + 26)
+ Table d'i-noeuds à 12058676-12058677 (bg #368 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12386304-12419071
+ I-noeuds libres : 12097-12128
+Groupe 379 : (Blocs 12419072-12451839) csum 0xf7a9 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058635 (bg #368 + 11)
+  Bitmap d'i-noeuds à 12058651 (bg #368 + 27)
+ Table d'i-noeuds à 12058678-12058679 (bg #368 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12419072-12451839
+ I-noeuds libres : 12129-12160
+Groupe 380 : (Blocs 12451840-12484607) csum 0x07e2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058636 (bg #368 + 12)
+  Bitmap d'i-noeuds à 12058652 (bg #368 + 28)
+ Table d'i-noeuds à 12058680-12058681 (bg #368 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12451840-12484607
+ I-noeuds libres : 12161-12192
+Groupe 381 : (Blocs 12484608-12517375) csum 0x57fa [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058637 (bg #368 + 13)
+  Bitmap d'i-noeuds à 12058653 (bg #368 + 29)
+ Table d'i-noeuds à 12058682-12058683 (bg #368 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12484608-12517375
+ I-noeuds libres : 12193-12224
+Groupe 382 : (Blocs 12517376-12550143) csum 0xa7d2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058638 (bg #368 + 14)
+  Bitmap d'i-noeuds à 12058654 (bg #368 + 30)
+ Table d'i-noeuds à 12058684-12058685 (bg #368 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12517376-12550143
+ I-noeuds libres : 12225-12256
+Groupe 383 : (Blocs 12550144-12582911) csum 0xf7ca [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12058639 (bg #368 + 15)
+  Bitmap d'i-noeuds à 12058655 (bg #368 + 31)
+ Table d'i-noeuds à 12058686-12058687 (bg #368 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12550144-12582911
+ I-noeuds libres : 12257-12288
+Groupe 384 : (Blocs 12582912-12615679) csum 0x3835 [ITABLE_ZEROED]
+ Bitmap de blocs à 12582912 (+0)
+  Bitmap d'i-noeuds à 12582928 (+16)
+ Table d'i-noeuds à 12582944-12582945 (+32)
+  32701 blocs libres, 18 i-noeuds libres, 3 répertoires, 17 i-noeuds non utilisés
+ Blocs libres : 12582979-12615679
+ I-noeuds libres : 12302, 12304-12320
+Groupe 385 : (Blocs 12615680-12648447) csum 0x24e7 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582913 (bg #384 + 1)
+  Bitmap d'i-noeuds à 12582929 (bg #384 + 17)
+ Table d'i-noeuds à 12582946-12582947 (bg #384 + 34)
+  32757 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12615686-12615687, 12615692-12616191, 12616193-12648447
+ I-noeuds libres : 12321-12352
+Groupe 386 : (Blocs 12648448-12681215) csum 0x7381 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582914 (bg #384 + 2)
+  Bitmap d'i-noeuds à 12582930 (bg #384 + 18)
+ Table d'i-noeuds à 12582948-12582949 (bg #384 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12648448-12681215
+ I-noeuds libres : 12353-12384
+Groupe 387 : (Blocs 12681216-12713983) csum 0x2399 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582915 (bg #384 + 3)
+  Bitmap d'i-noeuds à 12582931 (bg #384 + 19)
+ Table d'i-noeuds à 12582950-12582951 (bg #384 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12681216-12713983
+ I-noeuds libres : 12385-12416
+Groupe 388 : (Blocs 12713984-12746751) csum 0xd3d2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582916 (bg #384 + 4)
+  Bitmap d'i-noeuds à 12582932 (bg #384 + 20)
+ Table d'i-noeuds à 12582952-12582953 (bg #384 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12713984-12746751
+ I-noeuds libres : 12417-12448
+Groupe 389 : (Blocs 12746752-12779519) csum 0x83ca [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582917 (bg #384 + 5)
+  Bitmap d'i-noeuds à 12582933 (bg #384 + 21)
+ Table d'i-noeuds à 12582954-12582955 (bg #384 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12746752-12779519
+ I-noeuds libres : 12449-12480
+Groupe 390 : (Blocs 12779520-12812287) csum 0x73e2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582918 (bg #384 + 6)
+  Bitmap d'i-noeuds à 12582934 (bg #384 + 22)
+ Table d'i-noeuds à 12582956-12582957 (bg #384 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12779520-12812287
+ I-noeuds libres : 12481-12512
+Groupe 391 : (Blocs 12812288-12845055) csum 0x23fa [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582919 (bg #384 + 7)
+  Bitmap d'i-noeuds à 12582935 (bg #384 + 23)
+ Table d'i-noeuds à 12582958-12582959 (bg #384 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12812288-12845055
+ I-noeuds libres : 12513-12544
+Groupe 392 : (Blocs 12845056-12877823) csum 0xd377 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582920 (bg #384 + 8)
+  Bitmap d'i-noeuds à 12582936 (bg #384 + 24)
+ Table d'i-noeuds à 12582960-12582961 (bg #384 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12845056-12877823
+ I-noeuds libres : 12545-12576
+Groupe 393 : (Blocs 12877824-12910591) csum 0x836f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582921 (bg #384 + 9)
+  Bitmap d'i-noeuds à 12582937 (bg #384 + 25)
+ Table d'i-noeuds à 12582962-12582963 (bg #384 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12877824-12910591
+ I-noeuds libres : 12577-12608
+Groupe 394 : (Blocs 12910592-12943359) csum 0x7347 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582922 (bg #384 + 10)
+  Bitmap d'i-noeuds à 12582938 (bg #384 + 26)
+ Table d'i-noeuds à 12582964-12582965 (bg #384 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12910592-12943359
+ I-noeuds libres : 12609-12640
+Groupe 395 : (Blocs 12943360-12976127) csum 0x235f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582923 (bg #384 + 11)
+  Bitmap d'i-noeuds à 12582939 (bg #384 + 27)
+ Table d'i-noeuds à 12582966-12582967 (bg #384 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12943360-12976127
+ I-noeuds libres : 12641-12672
+Groupe 396 : (Blocs 12976128-13008895) csum 0xd314 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582924 (bg #384 + 12)
+  Bitmap d'i-noeuds à 12582940 (bg #384 + 28)
+ Table d'i-noeuds à 12582968-12582969 (bg #384 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 12976128-13008895
+ I-noeuds libres : 12673-12704
+Groupe 397 : (Blocs 13008896-13041663) csum 0x830c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582925 (bg #384 + 13)
+  Bitmap d'i-noeuds à 12582941 (bg #384 + 29)
+ Table d'i-noeuds à 12582970-12582971 (bg #384 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13008896-13041663
+ I-noeuds libres : 12705-12736
+Groupe 398 : (Blocs 13041664-13074431) csum 0x7324 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582926 (bg #384 + 14)
+  Bitmap d'i-noeuds à 12582942 (bg #384 + 30)
+ Table d'i-noeuds à 12582972-12582973 (bg #384 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13041664-13074431
+ I-noeuds libres : 12737-12768
+Groupe 399 : (Blocs 13074432-13107199) csum 0x233c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 12582927 (bg #384 + 15)
+  Bitmap d'i-noeuds à 12582943 (bg #384 + 31)
+ Table d'i-noeuds à 12582974-12582975 (bg #384 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13074432-13107199
+ I-noeuds libres : 12769-12800
+Groupe 400 : (Blocs 13107200-13139967) csum 0x46b6 [ITABLE_ZEROED]
+ Bitmap de blocs à 13107200 (+0)
+  Bitmap d'i-noeuds à 13107216 (+16)
+ Table d'i-noeuds à 13107232-13107233 (+32)
+  32701 blocs libres, 0 i-noeuds libres, 1 répertoires
+ Blocs libres : 13107267-13139967
+ I-noeuds libres : 
+Groupe 401 : (Blocs 13139968-13172735) csum 0xde6e [ITABLE_ZEROED]
+ Bitmap de blocs à 13107201 (bg #400 + 1)
+  Bitmap d'i-noeuds à 13107217 (bg #400 + 17)
+ Table d'i-noeuds à 13107234-13107235 (bg #400 + 34)
+  32206 blocs libres, 0 i-noeuds libres, 0 répertoires
+ Blocs libres : 13140151-13140479, 13140657-13140991, 13141068-13141503, 13141630-13172735
+ I-noeuds libres : 
+Groupe 402 : (Blocs 13172736-13205503) csum 0x9af8 [ITABLE_ZEROED]
+ Bitmap de blocs à 13107202 (bg #400 + 2)
+  Bitmap d'i-noeuds à 13107218 (bg #400 + 18)
+ Table d'i-noeuds à 13107236-13107237 (bg #400 + 36)
+  32768 blocs libres, 0 i-noeuds libres, 0 répertoires
+ Blocs libres : 13172736-13205503
+ I-noeuds libres : 
+Groupe 403 : (Blocs 13205504-13238271) csum 0xcae0 [ITABLE_ZEROED]
+ Bitmap de blocs à 13107203 (bg #400 + 3)
+  Bitmap d'i-noeuds à 13107219 (bg #400 + 19)
+ Table d'i-noeuds à 13107238-13107239 (bg #400 + 38)
+  32768 blocs libres, 0 i-noeuds libres, 0 répertoires
+ Blocs libres : 13205504-13238271
+ I-noeuds libres : 
+Groupe 404 : (Blocs 13238272-13271039) csum 0x3aab [ITABLE_ZEROED]
+ Bitmap de blocs à 13107204 (bg #400 + 4)
+  Bitmap d'i-noeuds à 13107220 (bg #400 + 20)
+ Table d'i-noeuds à 13107240-13107241 (bg #400 + 40)
+  32768 blocs libres, 0 i-noeuds libres, 0 répertoires
+ Blocs libres : 13238272-13271039
+ I-noeuds libres : 
+Groupe 405 : (Blocs 13271040-13303807) csum 0x6ab3 [ITABLE_ZEROED]
+ Bitmap de blocs à 13107205 (bg #400 + 5)
+  Bitmap d'i-noeuds à 13107221 (bg #400 + 21)
+ Table d'i-noeuds à 13107242-13107243 (bg #400 + 42)
+  32768 blocs libres, 0 i-noeuds libres, 0 répertoires
+ Blocs libres : 13271040-13303807
+ I-noeuds libres : 
+Groupe 406 : (Blocs 13303808-13336575) csum 0x9a9b [ITABLE_ZEROED]
+ Bitmap de blocs à 13107206 (bg #400 + 6)
+  Bitmap d'i-noeuds à 13107222 (bg #400 + 22)
+ Table d'i-noeuds à 13107244-13107245 (bg #400 + 44)
+  32768 blocs libres, 0 i-noeuds libres, 0 répertoires
+ Blocs libres : 13303808-13336575
+ I-noeuds libres : 
+Groupe 407 : (Blocs 13336576-13369343) csum 0xca83 [ITABLE_ZEROED]
+ Bitmap de blocs à 13107207 (bg #400 + 7)
+  Bitmap d'i-noeuds à 13107223 (bg #400 + 23)
+ Table d'i-noeuds à 13107246-13107247 (bg #400 + 46)
+  32768 blocs libres, 0 i-noeuds libres, 0 répertoires
+ Blocs libres : 13336576-13369343
+ I-noeuds libres : 
+Groupe 408 : (Blocs 13369344-13402111) csum 0x39b6 [ITABLE_ZEROED]
+ Bitmap de blocs à 13107208 (bg #400 + 8)
+  Bitmap d'i-noeuds à 13107224 (bg #400 + 24)
+ Table d'i-noeuds à 13107248-13107249 (bg #400 + 48)
+  32768 blocs libres, 10 i-noeuds libres, 0 répertoires, 10 i-noeuds non utilisés
+ Blocs libres : 13369344-13402111
+ I-noeuds libres : 13079-13088
+Groupe 409 : (Blocs 13402112-13434879) csum 0x95d5 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13107209 (bg #400 + 9)
+  Bitmap d'i-noeuds à 13107225 (bg #400 + 25)
+ Table d'i-noeuds à 13107250-13107251 (bg #400 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13402112-13434879
+ I-noeuds libres : 13089-13120
+Groupe 410 : (Blocs 13434880-13467647) csum 0x65fd [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13107210 (bg #400 + 10)
+  Bitmap d'i-noeuds à 13107226 (bg #400 + 26)
+ Table d'i-noeuds à 13107252-13107253 (bg #400 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13434880-13467647
+ I-noeuds libres : 13121-13152
+Groupe 411 : (Blocs 13467648-13500415) csum 0x35e5 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13107211 (bg #400 + 11)
+  Bitmap d'i-noeuds à 13107227 (bg #400 + 27)
+ Table d'i-noeuds à 13107254-13107255 (bg #400 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13467648-13500415
+ I-noeuds libres : 13153-13184
+Groupe 412 : (Blocs 13500416-13533183) csum 0xc5ae [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13107212 (bg #400 + 12)
+  Bitmap d'i-noeuds à 13107228 (bg #400 + 28)
+ Table d'i-noeuds à 13107256-13107257 (bg #400 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13500416-13533183
+ I-noeuds libres : 13185-13216
+Groupe 413 : (Blocs 13533184-13565951) csum 0x95b6 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13107213 (bg #400 + 13)
+  Bitmap d'i-noeuds à 13107229 (bg #400 + 29)
+ Table d'i-noeuds à 13107258-13107259 (bg #400 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13533184-13565951
+ I-noeuds libres : 13217-13248
+Groupe 414 : (Blocs 13565952-13598719) csum 0x659e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13107214 (bg #400 + 14)
+  Bitmap d'i-noeuds à 13107230 (bg #400 + 30)
+ Table d'i-noeuds à 13107260-13107261 (bg #400 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13565952-13598719
+ I-noeuds libres : 13249-13280
+Groupe 415 : (Blocs 13598720-13631487) csum 0x3586 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13107215 (bg #400 + 15)
+  Bitmap d'i-noeuds à 13107231 (bg #400 + 31)
+ Table d'i-noeuds à 13107262-13107263 (bg #400 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13598720-13631487
+ I-noeuds libres : 13281-13312
+Groupe 416 : (Blocs 13631488-13664255) csum 0x61f9 [ITABLE_ZEROED]
+ Bitmap de blocs à 13631488 (+0)
+  Bitmap d'i-noeuds à 13631504 (+16)
+ Table d'i-noeuds à 13631520-13631521 (+32)
+  32701 blocs libres, 24 i-noeuds libres, 3 répertoires, 24 i-noeuds non utilisés
+ Blocs libres : 13631555-13664255
+ I-noeuds libres : 13321-13344
+Groupe 417 : (Blocs 13664256-13697023) csum 0x6c58 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631489 (bg #416 + 1)
+  Bitmap d'i-noeuds à 13631505 (bg #416 + 17)
+ Table d'i-noeuds à 13631522-13631523 (bg #416 + 34)
+  31971 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13665053-13697023
+ I-noeuds libres : 13345-13376
+Groupe 418 : (Blocs 13697024-13729791) csum 0x5ef5 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631490 (bg #416 + 2)
+  Bitmap d'i-noeuds à 13631506 (bg #416 + 18)
+ Table d'i-noeuds à 13631524-13631525 (bg #416 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13697024-13729791
+ I-noeuds libres : 13377-13408
+Groupe 419 : (Blocs 13729792-13762559) csum 0x0eed [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631491 (bg #416 + 3)
+  Bitmap d'i-noeuds à 13631507 (bg #416 + 19)
+ Table d'i-noeuds à 13631526-13631527 (bg #416 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13729792-13762559
+ I-noeuds libres : 13409-13440
+Groupe 420 : (Blocs 13762560-13795327) csum 0xfea6 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631492 (bg #416 + 4)
+  Bitmap d'i-noeuds à 13631508 (bg #416 + 20)
+ Table d'i-noeuds à 13631528-13631529 (bg #416 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13762560-13795327
+ I-noeuds libres : 13441-13472
+Groupe 421 : (Blocs 13795328-13828095) csum 0xaebe [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631493 (bg #416 + 5)
+  Bitmap d'i-noeuds à 13631509 (bg #416 + 21)
+ Table d'i-noeuds à 13631530-13631531 (bg #416 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13795328-13828095
+ I-noeuds libres : 13473-13504
+Groupe 422 : (Blocs 13828096-13860863) csum 0x5e96 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631494 (bg #416 + 6)
+  Bitmap d'i-noeuds à 13631510 (bg #416 + 22)
+ Table d'i-noeuds à 13631532-13631533 (bg #416 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13828096-13860863
+ I-noeuds libres : 13505-13536
+Groupe 423 : (Blocs 13860864-13893631) csum 0x0e8e [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631495 (bg #416 + 7)
+  Bitmap d'i-noeuds à 13631511 (bg #416 + 23)
+ Table d'i-noeuds à 13631534-13631535 (bg #416 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13860864-13893631
+ I-noeuds libres : 13537-13568
+Groupe 424 : (Blocs 13893632-13926399) csum 0xfe03 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631496 (bg #416 + 8)
+  Bitmap d'i-noeuds à 13631512 (bg #416 + 24)
+ Table d'i-noeuds à 13631536-13631537 (bg #416 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13893632-13926399
+ I-noeuds libres : 13569-13600
+Groupe 425 : (Blocs 13926400-13959167) csum 0xae1b [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631497 (bg #416 + 9)
+  Bitmap d'i-noeuds à 13631513 (bg #416 + 25)
+ Table d'i-noeuds à 13631538-13631539 (bg #416 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13926400-13959167
+ I-noeuds libres : 13601-13632
+Groupe 426 : (Blocs 13959168-13991935) csum 0x5e33 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631498 (bg #416 + 10)
+  Bitmap d'i-noeuds à 13631514 (bg #416 + 26)
+ Table d'i-noeuds à 13631540-13631541 (bg #416 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13959168-13991935
+ I-noeuds libres : 13633-13664
+Groupe 427 : (Blocs 13991936-14024703) csum 0x0e2b [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631499 (bg #416 + 11)
+  Bitmap d'i-noeuds à 13631515 (bg #416 + 27)
+ Table d'i-noeuds à 13631542-13631543 (bg #416 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 13991936-14024703
+ I-noeuds libres : 13665-13696
+Groupe 428 : (Blocs 14024704-14057471) csum 0xfe60 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631500 (bg #416 + 12)
+  Bitmap d'i-noeuds à 13631516 (bg #416 + 28)
+ Table d'i-noeuds à 13631544-13631545 (bg #416 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14024704-14057471
+ I-noeuds libres : 13697-13728
+Groupe 429 : (Blocs 14057472-14090239) csum 0xae78 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631501 (bg #416 + 13)
+  Bitmap d'i-noeuds à 13631517 (bg #416 + 29)
+ Table d'i-noeuds à 13631546-13631547 (bg #416 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14057472-14090239
+ I-noeuds libres : 13729-13760
+Groupe 430 : (Blocs 14090240-14123007) csum 0x5e50 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631502 (bg #416 + 14)
+  Bitmap d'i-noeuds à 13631518 (bg #416 + 30)
+ Table d'i-noeuds à 13631548-13631549 (bg #416 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14090240-14123007
+ I-noeuds libres : 13761-13792
+Groupe 431 : (Blocs 14123008-14155775) csum 0x0e48 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 13631503 (bg #416 + 15)
+  Bitmap d'i-noeuds à 13631519 (bg #416 + 31)
+ Table d'i-noeuds à 13631550-13631551 (bg #416 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14123008-14155775
+ I-noeuds libres : 13793-13824
+Groupe 432 : (Blocs 14155776-14188543) csum 0x77f7 [ITABLE_ZEROED]
+ Bitmap de blocs à 14155776 (+0)
+  Bitmap d'i-noeuds à 14155792 (+16)
+ Table d'i-noeuds à 14155808-14155809 (+32)
+  32701 blocs libres, 27 i-noeuds libres, 3 répertoires, 27 i-noeuds non utilisés
+ Blocs libres : 14155843-14188543
+ I-noeuds libres : 13830-13856
+Groupe 433 : (Blocs 14188544-14221311) csum 0x1677 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155777 (bg #432 + 1)
+  Bitmap d'i-noeuds à 14155793 (bg #432 + 17)
+ Table d'i-noeuds à 14155810-14155811 (bg #432 + 34)
+  32766 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14188546-14221311
+ I-noeuds libres : 13857-13888
+Groupe 434 : (Blocs 14221312-14254079) csum 0x484f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155778 (bg #432 + 2)
+  Bitmap d'i-noeuds à 14155794 (bg #432 + 18)
+ Table d'i-noeuds à 14155812-14155813 (bg #432 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14221312-14254079
+ I-noeuds libres : 13889-13920
+Groupe 435 : (Blocs 14254080-14286847) csum 0x1857 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155779 (bg #432 + 3)
+  Bitmap d'i-noeuds à 14155795 (bg #432 + 19)
+ Table d'i-noeuds à 14155814-14155815 (bg #432 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14254080-14286847
+ I-noeuds libres : 13921-13952
+Groupe 436 : (Blocs 14286848-14319615) csum 0xe81c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155780 (bg #432 + 4)
+  Bitmap d'i-noeuds à 14155796 (bg #432 + 20)
+ Table d'i-noeuds à 14155816-14155817 (bg #432 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14286848-14319615
+ I-noeuds libres : 13953-13984
+Groupe 437 : (Blocs 14319616-14352383) csum 0xb804 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155781 (bg #432 + 5)
+  Bitmap d'i-noeuds à 14155797 (bg #432 + 21)
+ Table d'i-noeuds à 14155818-14155819 (bg #432 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14319616-14352383
+ I-noeuds libres : 13985-14016
+Groupe 438 : (Blocs 14352384-14385151) csum 0x482c [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155782 (bg #432 + 6)
+  Bitmap d'i-noeuds à 14155798 (bg #432 + 22)
+ Table d'i-noeuds à 14155820-14155821 (bg #432 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14352384-14385151
+ I-noeuds libres : 14017-14048
+Groupe 439 : (Blocs 14385152-14417919) csum 0x1834 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155783 (bg #432 + 7)
+  Bitmap d'i-noeuds à 14155799 (bg #432 + 23)
+ Table d'i-noeuds à 14155822-14155823 (bg #432 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14385152-14417919
+ I-noeuds libres : 14049-14080
+Groupe 440 : (Blocs 14417920-14450687) csum 0xe8b9 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155784 (bg #432 + 8)
+  Bitmap d'i-noeuds à 14155800 (bg #432 + 24)
+ Table d'i-noeuds à 14155824-14155825 (bg #432 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14417920-14450687
+ I-noeuds libres : 14081-14112
+Groupe 441 : (Blocs 14450688-14483455) csum 0xb8a1 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155785 (bg #432 + 9)
+  Bitmap d'i-noeuds à 14155801 (bg #432 + 25)
+ Table d'i-noeuds à 14155826-14155827 (bg #432 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14450688-14483455
+ I-noeuds libres : 14113-14144
+Groupe 442 : (Blocs 14483456-14516223) csum 0x4889 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155786 (bg #432 + 10)
+  Bitmap d'i-noeuds à 14155802 (bg #432 + 26)
+ Table d'i-noeuds à 14155828-14155829 (bg #432 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14483456-14516223
+ I-noeuds libres : 14145-14176
+Groupe 443 : (Blocs 14516224-14548991) csum 0x1891 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155787 (bg #432 + 11)
+  Bitmap d'i-noeuds à 14155803 (bg #432 + 27)
+ Table d'i-noeuds à 14155830-14155831 (bg #432 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14516224-14548991
+ I-noeuds libres : 14177-14208
+Groupe 444 : (Blocs 14548992-14581759) csum 0xe8da [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155788 (bg #432 + 12)
+  Bitmap d'i-noeuds à 14155804 (bg #432 + 28)
+ Table d'i-noeuds à 14155832-14155833 (bg #432 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14548992-14581759
+ I-noeuds libres : 14209-14240
+Groupe 445 : (Blocs 14581760-14614527) csum 0xb8c2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155789 (bg #432 + 13)
+  Bitmap d'i-noeuds à 14155805 (bg #432 + 29)
+ Table d'i-noeuds à 14155834-14155835 (bg #432 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14581760-14614527
+ I-noeuds libres : 14241-14272
+Groupe 446 : (Blocs 14614528-14647295) csum 0x48ea [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155790 (bg #432 + 14)
+  Bitmap d'i-noeuds à 14155806 (bg #432 + 30)
+ Table d'i-noeuds à 14155836-14155837 (bg #432 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14614528-14647295
+ I-noeuds libres : 14273-14304
+Groupe 447 : (Blocs 14647296-14680063) csum 0x18f2 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14155791 (bg #432 + 15)
+  Bitmap d'i-noeuds à 14155807 (bg #432 + 31)
+ Table d'i-noeuds à 14155838-14155839 (bg #432 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14647296-14680063
+ I-noeuds libres : 14305-14336
+Groupe 448 : (Blocs 14680064-14712831) csum 0x13c5 [ITABLE_ZEROED]
+ Bitmap de blocs à 14680064 (+0)
+  Bitmap d'i-noeuds à 14680080 (+16)
+ Table d'i-noeuds à 14680096-14680097 (+32)
+  32701 blocs libres, 0 i-noeuds libres, 3 répertoires
+ Blocs libres : 14680131-14712831
+ I-noeuds libres : 
+Groupe 449 : (Blocs 14712832-14745599) csum 0x634b [ITABLE_ZEROED]
+ Bitmap de blocs à 14680065 (bg #448 + 1)
+  Bitmap d'i-noeuds à 14680081 (bg #448 + 17)
+ Table d'i-noeuds à 14680098-14680099 (bg #448 + 34)
+  32698 blocs libres, 31 i-noeuds libres, 0 répertoires, 31 i-noeuds non utilisés
+ Blocs libres : 14712902-14745599
+ I-noeuds libres : 14370-14400
+Groupe 450 : (Blocs 14745600-14778367) csum 0x2969 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680066 (bg #448 + 2)
+  Bitmap d'i-noeuds à 14680082 (bg #448 + 18)
+ Table d'i-noeuds à 14680100-14680101 (bg #448 + 36)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14745600-14778367
+ I-noeuds libres : 14401-14432
+Groupe 451 : (Blocs 14778368-14811135) csum 0x7971 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680067 (bg #448 + 3)
+  Bitmap d'i-noeuds à 14680083 (bg #448 + 19)
+ Table d'i-noeuds à 14680102-14680103 (bg #448 + 38)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14778368-14811135
+ I-noeuds libres : 14433-14464
+Groupe 452 : (Blocs 14811136-14843903) csum 0x893a [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680068 (bg #448 + 4)
+  Bitmap d'i-noeuds à 14680084 (bg #448 + 20)
+ Table d'i-noeuds à 14680104-14680105 (bg #448 + 40)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14811136-14843903
+ I-noeuds libres : 14465-14496
+Groupe 453 : (Blocs 14843904-14876671) csum 0xd922 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680069 (bg #448 + 5)
+  Bitmap d'i-noeuds à 14680085 (bg #448 + 21)
+ Table d'i-noeuds à 14680106-14680107 (bg #448 + 42)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14843904-14876671
+ I-noeuds libres : 14497-14528
+Groupe 454 : (Blocs 14876672-14909439) csum 0x290a [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680070 (bg #448 + 6)
+  Bitmap d'i-noeuds à 14680086 (bg #448 + 22)
+ Table d'i-noeuds à 14680108-14680109 (bg #448 + 44)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14876672-14909439
+ I-noeuds libres : 14529-14560
+Groupe 455 : (Blocs 14909440-14942207) csum 0x7912 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680071 (bg #448 + 7)
+  Bitmap d'i-noeuds à 14680087 (bg #448 + 23)
+ Table d'i-noeuds à 14680110-14680111 (bg #448 + 46)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14909440-14942207
+ I-noeuds libres : 14561-14592
+Groupe 456 : (Blocs 14942208-14974975) csum 0x899f [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680072 (bg #448 + 8)
+  Bitmap d'i-noeuds à 14680088 (bg #448 + 24)
+ Table d'i-noeuds à 14680112-14680113 (bg #448 + 48)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14942208-14974975
+ I-noeuds libres : 14593-14624
+Groupe 457 : (Blocs 14974976-15007743) csum 0xd987 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680073 (bg #448 + 9)
+  Bitmap d'i-noeuds à 14680089 (bg #448 + 25)
+ Table d'i-noeuds à 14680114-14680115 (bg #448 + 50)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 14974976-15007743
+ I-noeuds libres : 14625-14656
+Groupe 458 : (Blocs 15007744-15040511) csum 0x29af [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680074 (bg #448 + 10)
+  Bitmap d'i-noeuds à 14680090 (bg #448 + 26)
+ Table d'i-noeuds à 14680116-14680117 (bg #448 + 52)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15007744-15040511
+ I-noeuds libres : 14657-14688
+Groupe 459 : (Blocs 15040512-15073279) csum 0x79b7 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680075 (bg #448 + 11)
+  Bitmap d'i-noeuds à 14680091 (bg #448 + 27)
+ Table d'i-noeuds à 14680118-14680119 (bg #448 + 54)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15040512-15073279
+ I-noeuds libres : 14689-14720
+Groupe 460 : (Blocs 15073280-15106047) csum 0x89fc [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680076 (bg #448 + 12)
+  Bitmap d'i-noeuds à 14680092 (bg #448 + 28)
+ Table d'i-noeuds à 14680120-14680121 (bg #448 + 56)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15073280-15106047
+ I-noeuds libres : 14721-14752
+Groupe 461 : (Blocs 15106048-15138815) csum 0xd9e4 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680077 (bg #448 + 13)
+  Bitmap d'i-noeuds à 14680093 (bg #448 + 29)
+ Table d'i-noeuds à 14680122-14680123 (bg #448 + 58)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15106048-15138815
+ I-noeuds libres : 14753-14784
+Groupe 462 : (Blocs 15138816-15171583) csum 0x29cc [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680078 (bg #448 + 14)
+  Bitmap d'i-noeuds à 14680094 (bg #448 + 30)
+ Table d'i-noeuds à 14680124-14680125 (bg #448 + 60)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15138816-15171583
+ I-noeuds libres : 14785-14816
+Groupe 463 : (Blocs 15171584-15204351) csum 0x79d4 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 14680079 (bg #448 + 15)
+  Bitmap d'i-noeuds à 14680095 (bg #448 + 31)
+ Table d'i-noeuds à 14680126-14680127 (bg #448 + 62)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15171584-15204351
+ I-noeuds libres : 14817-14848
+Groupe 464 : (Blocs 15204352-15237119) csum 0x72e6 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204352 (+0)
+  Bitmap d'i-noeuds à 15204360 (+8)
+ Table d'i-noeuds à 15204368-15204369 (+16)
+  32736 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15204384-15237119
+ I-noeuds libres : 14849-14880
+Groupe 465 : (Blocs 15237120-15269887) csum 0xb13b [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204353 (bg #464 + 1)
+  Bitmap d'i-noeuds à 15204361 (bg #464 + 9)
+ Table d'i-noeuds à 15204370-15204371 (bg #464 + 18)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15237120-15269887
+ I-noeuds libres : 14881-14912
+Groupe 466 : (Blocs 15269888-15302655) csum 0x4113 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204354 (bg #464 + 2)
+  Bitmap d'i-noeuds à 15204362 (bg #464 + 10)
+ Table d'i-noeuds à 15204372-15204373 (bg #464 + 20)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15269888-15302655
+ I-noeuds libres : 14913-14944
+Groupe 467 : (Blocs 15302656-15335423) csum 0x110b [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204355 (bg #464 + 3)
+  Bitmap d'i-noeuds à 15204363 (bg #464 + 11)
+ Table d'i-noeuds à 15204374-15204375 (bg #464 + 22)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15302656-15335423
+ I-noeuds libres : 14945-14976
+Groupe 468 : (Blocs 15335424-15368191) csum 0xe140 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204356 (bg #464 + 4)
+  Bitmap d'i-noeuds à 15204364 (bg #464 + 12)
+ Table d'i-noeuds à 15204376-15204377 (bg #464 + 24)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15335424-15368191
+ I-noeuds libres : 14977-15008
+Groupe 469 : (Blocs 15368192-15400959) csum 0xb158 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204357 (bg #464 + 5)
+  Bitmap d'i-noeuds à 15204365 (bg #464 + 13)
+ Table d'i-noeuds à 15204378-15204379 (bg #464 + 26)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15368192-15400959
+ I-noeuds libres : 15009-15040
+Groupe 470 : (Blocs 15400960-15433727) csum 0x4170 [INODE_UNINIT, BLOCK_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204358 (bg #464 + 6)
+  Bitmap d'i-noeuds à 15204366 (bg #464 + 14)
+ Table d'i-noeuds à 15204380-15204381 (bg #464 + 28)
+  32768 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15400960-15433727
+ I-noeuds libres : 15041-15072
+Groupe 471 : (Blocs 15433728-15433973) csum 0x4699 [INODE_UNINIT, ITABLE_ZEROED]
+ Bitmap de blocs à 15204359 (bg #464 + 7)
+  Bitmap d'i-noeuds à 15204367 (bg #464 + 15)
+ Table d'i-noeuds à 15204382-15204383 (bg #464 + 30)
+  246 blocs libres, 32 i-noeuds libres, 0 répertoires, 32 i-noeuds non utilisés
+ Blocs libres : 15433728-15433973
+ I-noeuds libres : 15073-15104

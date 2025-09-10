@@ -1,0 +1,127 @@
+- Overview
+After mounting crafted image and running the attached program, I got this segmentation fault while running attached program.
+I also tried to reproduce on vm, but it only failed on lkl.
+
+- Produces
+./lkl/tools/lkl/ext4-combined -t ext4 -i tmp.img -p poc_01.c.raw -v
+(poc_01.c shows it's internal programs)
+
+- Messages
+./lkl/tools/lkl/ext4-combined -t ext4 -i tmp.img -p tmp.c.raw -v
+./lkl/tools/lkl/ext4-combined -t ext4 -i tmp.img -p poc_01.c.raw -v
+[    0.000000] Linux version 5.0.0-rc6+ (jungyeon@copper) (gcc version 7.3.0 (Ubuntu 7.3.0-27ubuntu1~18.04)) #1 Mon Mar 11 14:49:22 EDT 2019
+[    0.000000] memblock address range: 0x7face0000000 - 0x7face7fff000
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 32319
+[    0.000000] Kernel command line: mem=128M virtio_mmio.device=316@0x1000000:1
+[    0.000000] Dentry cache hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.000000] Inode-cache hash table entries: 8192 (order: 4, 65536 bytes)
+[    0.000000] Memory available: 129044k/131068k RAM
+[    0.000000] SLUB: HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS: 4096
+[    0.000000] lkl: irqs initialized
+[    0.000000] clocksource: lkl: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000004] lkl: time and timers initialized (irq2)
+[    0.000011] pid_max: default: 4096 minimum: 301
+[    0.000074] Mount-cache hash table entries: 512 (order: 0, 4096 bytes)
+[    0.000084] Mountpoint-cache hash table entries: 512 (order: 0, 4096 bytes)
+[    0.002643] printk: console [lkl_console0] enabled
+[    0.002673] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.004396] clocksource: Switched to clocksource lkl
+[    0.004672] virtio-mmio: Registering device virtio-mmio.0 at 0x1000000-0x100013b, IRQ 1.
+[    0.005205] workingset: timestamp_bits=62 max_order=15 bucket_order=0
+[    0.015834] virtio-mmio virtio-mmio.0: Failed to enable 64-bit or 32-bit DMA.  Trying to continue, but this might not work.
+[    0.016070] virtio_blk virtio0: [vda] 32768 512-byte logical blocks (16.8 MB/16.0 MiB)
+[    0.016903] random: get_random_bytes called from init_oops_id+0x35/0x40 with crng_init=0
+[    0.017356] Warning: unable to open an initial console.
+[    0.017395] This architecture does not have kernel memory protection.
+[    0.017402] Run /init as init process
+[    0.019260] EXT4-fs (vda): barriers disabled
+[    0.019867] [EXT4 FS bs=1024, gc=2, bpg=8192, ipg=2048, mo=e000c42c, mo2=0002]
+[    0.019890] System zones: 1-2, 66-581, 8193-8194
+[    0.020020] EXT4-fs (vda): mounting with "discard" option, but the device does not support discard
+[    0.020030] EXT4-fs (vda): mounted filesystem with journalled data mode. Opts: errors=remount-ro
+	v13 = syscall(SYS_open, (long)v2, 65536, 0);
+	syscall(SYS_getdents64, (long)v13, (long)v1, 2344);
+	syscall(SYS_fsync, (long)v13);
+	syscall(SYS_fsync, (long)v13);
+	syscall(SYS_readlink, (long)v10, (long)v1, 8192);
+	v15 = syscall(SYS_open, (long)v14, 66, 438);
+	syscall(SYS_write, (long)v15, (long)v1, 2229);
+	syscall(SYS_write, (long)v15, (long)v1, 3563);
+	syscall(SYS_ftruncate, (long)v15, 7336);
+	syscall(SYS_getdents64, (long)v13, (long)v1, 4633);
+	syscall(SYS_mkdir, (long)v16, 511);
+	syscall(SYS_fsync, (long)v13);
+	syscall(SYS_fsync, (long)v15);
+	syscall(SYS_unlink, (long)v8);
+	syscall(SYS_write, (long)v15, (long)v1, 7178);
+	syscall(SYS_readlink, (long)v14, (long)v1, 8192);
+	syscall(SYS_utimes, (long)v11, (long)v1);
+	syscall(SYS_ftruncate, (long)v15, 4018);
+	syscall(SYS_utimes, (long)v10, (long)v1);
+	syscall(SYS_ftruncate, (long)v15, 6005);
+	syscall(SYS_fsync, (long)v15);
+	syscall(SYS_rmdir, (long)v12);
+	syscall(SYS_pwrite64, (long)v15, (long)v1, 7752, 4527);
+	syscall(SYS_getdents64, (long)v13, (long)v1, 3796);
+	syscall(SYS_mkdir, (long)v17, 511);
+	syscall(SYS_removexattr, (long)v3, (long)v18);
+	syscall(SYS_ftruncate, (long)v15, 53);
+	syscall(SYS_listxattr, (long)v5, (long)v1, 4138);
+	syscall(SYS_pwrite64, (long)v15, (long)v1, 7728, 1584);
+	syscall(SYS_fsync, (long)v15);
+	syscall(SYS_fsync, (long)v15);
+	syscall(SYS_write, (long)v15, (long)v1, 1974);
+	syscall(SYS_unlink, (long)v14);
+	syscall(SYS_write, (long)v15, (long)v1, 1752);
+	syscall(SYS_getdents64, (long)v13, (long)v1, 1582);
+	syscall(SYS_pwrite64, (long)v15, (long)v1, 5142, 5178);
+	syscall(SYS_removexattr, (long)v16, (long)v19);
+	v20 = syscall(SYS_open, (long)v3, 65536, 0);
+	syscall(SYS_fsync, (long)v15);
+	syscall(SYS_symlink, (long)v5, (long)v21);
+	syscall(SYS_link, (long)v10, (long)v22);
+	v23 = syscall(SYS_open, (long)v7, 2, 0);
+	syscall(SYS_ftruncate, (long)v15, 2545);
+	syscall(SYS_write, (long)v23, (long)v1, 2067);
+	syscall(SYS_fdatasync, (long)v23);
+	syscall(SYS_link, (long)v10, (long)v24);
+	syscall(SYS_symlink, (long)v9, (long)v25);
+	syscall(SYS_fsync, (long)v15);
+	syscall(SYS_mkdir, (long)v26, 511);
+[    0.084492] random: fast init done
+	syscall(SYS_fdatasync, (long)v23);
+	syscall(SYS_write, (long)v23, (long)v1, 969);
+	syscall(SYS_readlink, (long)v2, (long)v1, 8192);
+	syscall(SYS_chmod, (long)v25, 3072);
+	syscall(SYS_fdatasync, (long)v23);
+	syscall(SYS_pwrite64, (long)v23, (long)v1, 1520, 1423);
+	syscall(SYS_fallocate, (long)v15, 65, 5353, 6797);
+	syscall(SYS_fsync, (long)v23);
+	syscall(SYS_listxattr, (long)v22, (long)v1, 1808);
+	syscall(SYS_pwrite64, (long)v23, (long)v1, 4742, 7814);
+	syscall(SYS_newlstat, (long)v21, (long)v1);
+	syscall(SYS_fsync, (long)v20);
+Segmentation fault (core dumped)
+
+- Stack dump
+[    0.089081] BUG: failure at fs/jbd2/journal.c:2538/__journal_remove_journal_head()!
+[    0.089096] Kernel panic - not syncing: BUG!
+[    0.089101] Call Trace:
+[    0.089110] (____ptrval____):  [<55555559bc94>] .LC81+0x5f/0xfb
+[    0.089118] (____ptrval____):  [<5555555c6025>] major_names+0x75/0x80
+[    0.089125] (____ptrval____):  [<5555555978f4>] .LC11+0x14/0x20
+[    0.089133] (____ptrval____):  [<5555556b1e40>] submit_bh+0x40/0x50
+[    0.089141] (____ptrval____):  [<55555580286d>] jbd2_journal_put_journal_head+0x6cd/0x6d0
+[    0.089147] (____ptrval____):  [<5555557ec6e8>] __jbd2_journal_refile_buffer+0x2d8/0x3c0
+[    0.089153] (____ptrval____):  [<5555557f641a>] __jbd2_journal_remove_checkpoint+0x17a/0x2f0
+[    0.089164] (____ptrval____):  [<5555557eff12>] jbd2_journal_commit_transaction+0x2fc2/0x3fc0
+[    0.089173] (____ptrval____):  [<555555597353>] .LC18+0x3/0x10
+[    0.089181] (____ptrval____):  [<5555555b8fb9>] try_to_wake_up+0x169/0x190
+[    0.089190] (____ptrval____):  [<5555558031be>] kjournald2+0x34e/0x400
+[    0.089199] (____ptrval____):  [<5555555bfd30>] autoremove_wake_function+0x0/0x40
+[    0.089206] (____ptrval____):  [<5555555978f4>] .LC11+0x14/0x20
+[    0.089214] (____ptrval____):  [<5555555b3acb>] kthread+0x15b/0x170
+[    0.089221] (____ptrval____):  [<555555802e70>] kjournald2+0x0/0x400
+[    0.089228] (____ptrval____):  [<5555555b3970>] kthread+0x0/0x170
+[    0.089237] (____ptrval____):  [<5555555970ab>] uidhash_table+0x3b/0x40
